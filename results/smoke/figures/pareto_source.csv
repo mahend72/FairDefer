@@ -1,0 +1,9 @@
+alert_rate,lambda,grouping,capacity_regime,batch_size,experts,method,normalized_cost_increase,fairness_improvement,paired_trials,pareto_efficient
+0.15,0.057,age,balanced,50,3,Pareto-d0-c0-a0.5,0.1879551820728291,0.07919997276525066,2,False
+0.15,0.057,age,balanced,50,3,Pareto-d0-c0-a1.0,-0.09215686274509807,0.20199437198581927,2,True
+0.15,0.057,age,balanced,50,3,Pareto-d0-c0.1-a0.5,0.023949579831932827,0.12839482734760665,2,False
+0.15,0.057,age,balanced,50,3,Pareto-d0-c0.1-a1.0,0.023949579831932827,0.12839482734760665,2,False
+0.15,0.057,age,balanced,50,3,Pareto-d0.1-c0-a0.5,0.4121848739495797,-0.4556835970513444,2,False
+0.15,0.057,age,balanced,50,3,Pareto-d0.1-c0-a1.0,0.14803921568627448,-0.0538216377404959,2,False
+0.15,0.057,age,balanced,50,3,Pareto-d0.1-c0.1-a0.5,0.015966386554621792,0.14071804276904953,2,False
+0.15,0.057,age,balanced,50,3,Pareto-d0.1-c0.1-a1.0,0.015966386554621792,0.14071804276904953,2,False

@@ -1,0 +1,15 @@
+{
+  "authorized_utc": "2026-09-29T23:37:48Z",
+  "authorization": "User explicitly authorized the remaining predefined scientific validation after accepting the sealed main stage.",
+  "action": "Release the operational hold; continue the existing controller without restarting experiments.",
+  "preserved_hold_record": "audit/main_stage_user_hold.released_20260929.json",
+  "main_manifest_sha256": "0836fe30f18d1e1731dc00c306cca4523c11fe9ed0652f049bab7845090c2d34",
+  "sealed_raw_issues": [],
+  "changed_main_audit_files": [],
+  "experimental_source_unchanged": true,
+  "configuration_unchanged": true,
+  "main_outputs_policy": "Read only: main raw results, certified aggregates, pairing, solver, slack and claim audits. No main rerun or regeneration authorized.",
+  "empirical_manuscript_update_authorized": false,
+  "publication_requirement": "Complete and seal the full study; pass final tests and full verification/claim audits before empirical manuscript replacement.",
+  "storage_note": "Approximately 11 GiB free; main raw artifacts occupy 376 MiB. Remaining storage estimate is not a guarantee; preserve artifacts and monitor capacity. No deletions authorized."
+}

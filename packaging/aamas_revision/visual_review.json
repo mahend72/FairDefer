@@ -1,0 +1,17 @@
+{
+  "reviewed_utc": "2026-10-05 (post-hoc paired-fairness/HEM/capacity revision)",
+  "reviewer": "assistant, all nine rendered pages",
+  "render_scale": 1.6,
+  "pixel_sha256": {
+    "1": "7950b435625b6c4cf787cb8d549044df9ee12d713ea1dd58be2c9a270beb3bf7",
+    "2": "88489f423c47a9c7986db0aad5f30b5ba3b1c3f0fcf88994227dcf147c52c969",
+    "3": "325d87521dc89486ea7d4a5204459fd62ceb60f14d1a82f0ac2d1abaa48a3efc",
+    "4": "13b42b00ac50e9f38b54fb0a6ca712c5722ea7f397db6aed1467372b4d99be59",
+    "5": "48ca0b6ece0f27d4529ca08fd1cae6e0849279f7e9549f6f52e8bfd2c51224b9",
+    "6": "bd33812f6b6f37c9914a640a319980ce99f9558dbf4bd3a21b15615045c1fd36",
+    "7": "deb5a089c6a91ed84df726a740433b806aceca9d832318470474521632e4597d",
+    "8": "fdcd521465758499dd56244eff4054784d2a159dcc09599f6c4c5fdc0aa4318a",
+    "9": "ed54564752bc072089cf5dcc25e7b56d528e10c93171560364983c252b26c718"
+  },
+  "findings": "All nine rendered pages re-inspected after the post-hoc revision (changed pages 4-8): paired-difference table (Table 2) readable with no overflow; no overlap, clipping, missing symbols or anonymity leak; main text ends on page 8 and references start on page 9. The internal final-reference balancing warning remains and has no visible overflow."
+}

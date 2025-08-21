@@ -1,0 +1,16 @@
+{
+  "applied_utc": "2026-10-04T21:10:31Z",
+  "authorization": "Submission evidence seal and claim review completed; user requested reviewed evidence-based manuscript revisions",
+  "pre_update_manifest_verification": {"issues": [], "exit_code": 0},
+  "submission_manifest_sha256": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+  "original_manuscript_sha256": "474066e4ced49287e726289c74e8b1cbc2c941ad0bf65b02d8c6865e4254c26f",
+  "reviewed_plan_sha256": "63a2dfd490c2d2a5e4e15bc534ee96ca29c6d39c2add4baf3219aa8deaeef0c1",
+  "updated_manuscript_sha256": "67b4529a6e857a5c256a429adae7008d12efeb50503b3c36e9a004329cf080ab",
+  "difference_from_reviewed_plan": "Only one trailing blank line removed by patch application; scientific text is identical",
+  "preserved_original": "audit/submission_manuscript_before.tex",
+  "experimental_results_changed": false,
+  "sealed_reporting_artifacts_regenerated_in_place": false,
+  "pareto_status": "OMITTED FROM CURRENT SUBMISSION — computationally incomplete at submission freeze",
+  "pareto_results_used": false,
+  "post_update_tests": "Recorded separately in submission_postupdate_tests.xml and submission_finalization.json"
+}

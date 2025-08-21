@@ -1,0 +1,16 @@
+{
+  "audit_source_sha256": "d4c99ff537d674f7b0927d10166c057088c3c6ff9ec6e6964ece92f5d68be575",
+  "eligible_batches": 10216,
+  "excluded_batches": 264,
+  "exclusion_reasons": {
+    "fewer than two expected-mass-eligible groups": 264
+  },
+  "main_manifest_sha256": "0836fe30f18d1e1731dc00c306cca4523c11fe9ed0652f049bab7845090c2d34",
+  "new_filtering_or_pooling": false,
+  "overall_whole_test_ece": "Not available from retained frozen outputs",
+  "prediction_validation_sha256": "1749a27084459b2a289cb0dd6ba22fbeb73d5612eb7dd7621f8a05d19cebd12e",
+  "qualitative_reliability_claim_status": "CONTRADICTED",
+  "report_sha256": "cc6853406bdeb09860a0cbdccccd4b39211d7e18ad3cb5757894759684734aa9",
+  "same_population_as_sealed_main": true,
+  "total_batches": 10480
+}

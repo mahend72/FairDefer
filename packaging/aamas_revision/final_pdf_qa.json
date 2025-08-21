@@ -1,0 +1,290 @@
+{
+  "pdf_sha256": "5e4a87b2e61984ba5a3181ebbceeb9b97ec81c0e53403452555c88fef668da3b",
+  "source_sha256": "9d50bd5003b67f7ec045c6b83c2531c73d777e36dbd986ba3265bcb037348edb",
+  "main_text_pages": 8,
+  "total_pages": 9,
+  "references_start_page": 9,
+  "automated_anonymity_passed": true,
+  "metadata": {
+    "format": "PDF 1.5",
+    "title": "FairDefer: Fairness-Constrained Batchwise Task Allocation in Capacity-Limited Human\u2013AI Teams",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with aamas 2026/06/27 v2.19 Typesetting articles for the Association for Computing Machinery and hyperref 2022-02-21 v7.00n Hypertext links for LaTeX",
+    "producer": "XeTeX version 0.999994",
+    "creationDate": "D:20261005201211-00'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "visually_reviewed_pages_unchanged": true,
+  "embedded_fonts": {
+    "IHAIZV+LinBiolinumO-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "BZIVMZ+LinBiolinumOB-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "IXFAWU+LinLibertineO-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "TQTHRL+LinLibertineOB-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "YEUUOC+LinLibertineOI-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "AKHCZK+LibertinusMath-Regular-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "VDVGTR+LatinModernMath-Regular-Identity-H": {
+      "type": "Type0",
+      "embedded": true
+    },
+    "GCWXDV+DejaVuSans-Oblique": {
+      "type": "Type3",
+      "embedded": true
+    },
+    "BMQQDV+DejaVuSans": {
+      "type": "Type3",
+      "embedded": true
+    }
+  },
+  "page_geometry": [
+    {
+      "page": 1,
+      "text_left": 53.46651840209961,
+      "text_right": 559.8519287109375,
+      "last_text_bottom": 709.5533447265625
+    },
+    {
+      "page": 2,
+      "text_left": 53.367881774902344,
+      "text_right": 559.724365234375,
+      "last_text_bottom": 711.1337890625
+    },
+    {
+      "page": 3,
+      "text_left": 53.798255920410156,
+      "text_right": 559.7227783203125,
+      "last_text_bottom": 709.55322265625
+    },
+    {
+      "page": 4,
+      "text_left": 53.466529846191406,
+      "text_right": 559.7244873046875,
+      "last_text_bottom": 709.6370239257812
+    },
+    {
+      "page": 5,
+      "text_left": 53.367881774902344,
+      "text_right": 559.724365234375,
+      "last_text_bottom": 709.6370239257812
+    },
+    {
+      "page": 6,
+      "text_left": 53.484439849853516,
+      "text_right": 559.7254028320312,
+      "last_text_bottom": 709.5533447265625
+    },
+    {
+      "page": 7,
+      "text_left": 52.54423522949219,
+      "text_right": 559.7254638671875,
+      "last_text_bottom": 709.6371459960938
+    },
+    {
+      "page": 8,
+      "text_left": 53.367881774902344,
+      "text_right": 558.2017211914062,
+      "last_text_bottom": 514.2852172851562
+    },
+    {
+      "page": 9,
+      "text_left": 53.79827117919922,
+      "text_right": 559.3787231445312,
+      "last_text_bottom": 273.44659423828125
+    }
+  ],
+  "unresolved_citations_or_references": 0,
+  "overfull_horizontal_boxes": 0,
+  "warnings": [
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1509,
+      "message": "Underfull \\vbox (badness 7168) has occurred while \\output is active []",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1621,
+      "message": "Underfull \\vbox (badness 4096) has occurred while \\output is active []",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1726,
+      "message": "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1729,
+      "message": "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1732,
+      "message": "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1746,
+      "message": "Underfull \\hbox (badness 2197) in paragraph at lines 45--51",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1753,
+      "message": "Underfull \\hbox (badness 6675) in paragraph at lines 102--113",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1759,
+      "message": "Underfull \\hbox (badness 4872) in paragraph at lines 102--113",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1765,
+      "message": "Underfull \\hbox (badness 3601) in paragraph at lines 102--113",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1771,
+      "message": "Underfull \\hbox (badness 2547) in paragraph at lines 102--113",
+      "classification": "harmless",
+      "reason": "Stretch/justification diagnostic; all affected pages and bibliography visually checked. No overlap or clipping."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1786,
+      "message": "Class aamas Warning: CCS concepts are mandatory for papers over two pages.",
+      "classification": "harmless",
+      "reason": "Inherited ACM-class advisory; the official AAMAS kit sample has no CCS block and the AAMAS instructions do not require one. No class warning suppressed."
+    },
+    {
+      "source": "AAMAS-manuscript.log",
+      "line": 1789,
+      "message": "Overfull \\vbox (1.541pt too high) has occurred while \\output is active []",
+      "classification": "harmless",
+      "reason": "Internal final-reference column balancing; inspected PDF has no page-edge overflow or clipping. No layout parameter changed."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 6,
+      "message": "Warning--empty address in jesus2022turning",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 7,
+      "message": "Warning--empty address in ke2017lightgbm",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 8,
+      "message": "Warning--page numbers missing in both pages and numpages fields in ke2017lightgbm",
+      "classification": "should fix",
+      "reason": "Optional page metadata remains unverified; title, authors, venue, year and primary URL render. Not a missing citation."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 9,
+      "message": "Warning--empty address in keswani2021unbiased",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 10,
+      "message": "Warning--empty address in madras2018predict",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 11,
+      "message": "Warning--page numbers missing in both pages and numpages fields in madras2018predict",
+      "classification": "should fix",
+      "reason": "Optional page metadata remains unverified; title, authors, venue, year and primary URL render. Not a missing citation."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 12,
+      "message": "Warning--empty address in mozannar2020consistent",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 13,
+      "message": "Warning--empty address in narasimhan2022posthoc",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 14,
+      "message": "Warning--no number and no volume in pearson2026uncertainty",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 15,
+      "message": "Warning--page numbers missing in both pages and numpages fields in pearson2026uncertainty",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 16,
+      "message": "Warning--empty address in perron2023ortool",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    },
+    {
+      "source": "AAMAS-manuscript.blg",
+      "line": 17,
+      "message": "Warning--empty address in verma2023defermulti",
+      "classification": "harmless",
+      "reason": "Optional publisher address omitted, or volume/page fields inapplicable to the linked TMLR article. No metadata invented."
+    }
+  ],
+  "manual_review": "All nine rendered pages inspected by the assistant; final-build render identity checked separately. Table 1 is compact but readable; Table 2 and all six EO panels are readable. No overlap/clipping. Extra whitespace on page 8 is the unforced content remainder before the requested reference-page break.",
+  "scope_limitation": "This check covers the main PDF. The anonymous supplementary package is checked separately in supplement_qa.json and supplement_visual_review.md; both main-paper promises are fulfilled there."
+}

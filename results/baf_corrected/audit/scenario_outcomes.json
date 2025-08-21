@@ -1,0 +1,23 @@
+{
+  "expected_scenarios": 13400,
+  "observed_scenarios": 0,
+  "complete_scenarios": 0,
+  "failed_scenarios": 0,
+  "missing_scenarios": 13400,
+  "solver_batches": 0,
+  "skipped_scenarios": 0,
+  "infeasible_batches": 0,
+  "infeasible_scenarios": 0,
+  "timeout_by_runtime_rule_batches": 0,
+  "timeout_by_runtime_rule_scenarios": 0,
+  "termination_reason_unknown_batches": 0,
+  "termination_reason_unknown_scenarios": 0,
+  "nonoptimal_feasible_batches": 0,
+  "nonoptimal_feasible_scenarios": 0,
+  "slack_used_batches": 0,
+  "slack_used_scenarios": 0,
+  "continuous_violation_batches": 0,
+  "continuous_violation_scenarios": 0,
+  "skipped_definition": "No scenario-exclusion or intentional-skip rule exists; absent artifacts are MISSING, not assumed skipped",
+  "timeout_definition": "FEASIBLE/UNKNOWN with recorded solver wall time >= configured limit; exact termination reason is not saved by the frozen router"
+}

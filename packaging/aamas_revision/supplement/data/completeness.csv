@@ -1,0 +1,6 @@
+phase,planned_scenarios,accounted_scenarios,complete_scenarios,failed_scenarios
+main,1200,1200,1200,0
+ablation,750,750,745,5
+groups,600,600,600,0
+capacities,600,600,600,0
+scalability,500,500,500,0

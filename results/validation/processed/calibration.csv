@@ -1,0 +1,17 @@
+trial,seed,alert_rate,lambda,experts,grouping,scope,group,n,ece,brier,source_artifact
+0,754979668,0.15,0.057,3,age,all_test,0,194,0.1021079531267912,0.1779413323646351,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,age,all_test,1,206,0.0539856132180071,0.1987002969535927,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,age,alerts,0,31,0.1500497091817831,0.2405195331369701,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,age,alerts,1,26,0.1726404977916177,0.2461460570939345,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,synthetic,all_test,0,337,0.0580187560080803,0.1859099728246052,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,synthetic,all_test,1,63,0.1438598074896831,0.2031939493537677,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,synthetic,alerts,0,49,0.1605247742916542,0.2326116483666175,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+0,754979668,0.15,0.057,3,synthetic,alerts,1,8,0.2253138819743717,0.3072415302155143,results/validation/models/t00_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,age,all_test,0,194,0.0732403276873411,0.1831415187522745,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,age,all_test,1,206,0.0713013149460999,0.2012896374054143,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,age,alerts,0,30,0.1862651294172981,0.2520271392674862,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,age,alerts,1,30,0.1388402843046546,0.2618386838151006,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,synthetic,all_test,0,337,0.0434416138084421,0.1955979389105341,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,synthetic,all_test,1,63,0.1516629997598208,0.1758510242953431,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,synthetic,alerts,0,54,0.1055630249395281,0.2619263748959112,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv
+1,1525640088,0.15,0.057,3,synthetic,alerts,1,6,0.4250515083423368,0.2119917413497337,results/validation/models/t01_ar0.15_l0.057_j3/calibration.csv

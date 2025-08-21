@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "zip_bytes": 2698627,
+  "zip_sha256": "c3c85627c04bafe7beb63caba4d8fea96992ef5bb3b662f1045f197afcc398bd",
+  "pdf_sha256": "b3583cedac5c1abb58ef3fe640ee8cd8c8f1d2c3e1267e54d7164d4bb6eeb76f",
+  "pages": 21,
+  "allowlisted_files": 54,
+  "copied_csv_files": 30,
+  "copied_cell_equality": true,
+  "deterministic_table_replay": true,
+  "anonymity_scan_passed": true,
+  "manifest_unchanged": true,
+  "main_manuscript_matches_receipt": true,
+  "manuscript_promises": [
+    {
+      "line": 327,
+      "text": "reported in the supplementary material.",
+      "fulfilled_by": "Section 1.3: exact F3/C_ref/scaling/slack"
+    },
+    {
+      "line": 732,
+      "text": "supplement.}",
+      "fulfilled_by": "Section 3, Tables 1\u20135: all main metrics, CIs, n and paired differences"
+    },
+    {
+      "line": 799,
+      "text": "median AUROC 0.72 and 0.78 (supplement). Thus weak expected--realised EO agreement is not explained",
+      "fulfilled_by": "Section 9.2: post-hoc HEM-FN/FP diagnostics"
+    }
+  ],
+  "latex_warnings": [],
+  "rendered_pages": [
+    {
+      "page": 1,
+      "pixel_sha256": "904ec38d332c132544ae9141256edae0c41fff6ae23d63dcab2bd0f9e658d777"
+    },
+    {
+      "page": 2,
+      "pixel_sha256": "35b7b338bf011fe140dbb72db63471d7deebb3816e3c4062c96bb9bde9d2dcdc"
+    },
+    {
+      "page": 3,
+      "pixel_sha256": "81fca5ed5793eb0f43a0fd4da1f1e304a58568f9fd499005fc60af75b7c240bd"
+    },
+    {
+      "page": 4,
+      "pixel_sha256": "a4332e3f06d239cab30a05678aa2a0b5cb00e224204540406be2f431593c5cf7"
+    },
+    {
+      "page": 5,
+      "pixel_sha256": "81f19ddcf48a33d52242f1a1eb86f4286b2929f2ca04ff6844f52f71746df74c"
+    },
+    {
+      "page": 6,
+      "pixel_sha256": "5b45c733293a4a8f87c95cbc4017abc9d88c2ef7cff9881d0aaa31413a43dbb3"
+    },
+    {
+      "page": 7,
+      "pixel_sha256": "3c7a1c0811f896a8fab81e8714b2b83cb66984f01dca8dd29a70102f327d11ac"
+    },
+    {
+      "page": 8,
+      "pixel_sha256": "8edde41f1a45a1ea97445cbcc8ea5c43668feffdc926d70d3f28958225e11771"
+    },
+    {
+      "page": 9,
+      "pixel_sha256": "932d848ccb432b4baf93c2cb240dd9f1c724a7039d047be1976f610d8dd0aea7"
+    },
+    {
+      "page": 10,
+      "pixel_sha256": "96c662adb5c138e39066671a6e498dc21806294e07ac918a26d6f413f7d1007b"
+    },
+    {
+      "page": 11,
+      "pixel_sha256": "a43bf6db8467d76b394d902268ac16efa7802b97b3339b19d34be145544a7a47"
+    },
+    {
+      "page": 12,
+      "pixel_sha256": "c0828648ffc4fa781b03dd2438e4b1f7bb94563f8eaf777ebebd290025165f53"
+    },
+    {
+      "page": 13,
+      "pixel_sha256": "4b37780c5450f140c995eed07d6c725825d3609e8badee18747dd97b85741fe5"
+    },
+    {
+      "page": 14,
+      "pixel_sha256": "057500f97771bf8f5a4cd1c51e22aece6ef5c05da86e15dc1c24d0734432f38e"
+    },
+    {
+      "page": 15,
+      "pixel_sha256": "919e74356ff1c7d6942e013701d895cbb79f022650f683564531be15c0183a73"
+    },
+    {
+      "page": 16,
+      "pixel_sha256": "82e300f9611227dfcbac2fbd69e65bf54990f32178b8cd064ee9c11f6b6f60f6"
+    },
+    {
+      "page": 17,
+      "pixel_sha256": "b7392c85845e5710d3ac93a89c96e9bd49f45190422e43eac4bc9f73a1cc35d2"
+    },
+    {
+      "page": 18,
+      "pixel_sha256": "7919598f4c03ad26a125df84ddac4dc8e41ec92f8ba7a6000e12c1eb4dac084e"
+    },
+    {
+      "page": 19,
+      "pixel_sha256": "692530b55b5c3b288e6898223374fd7eb26908239d67aa6adbb8a554124060a7"
+    },
+    {
+      "page": 20,
+      "pixel_sha256": "86e3327a5a0bd394a1306662516cc9b21b18d4cb07ad5aded1f6a4f0b5bf5efb"
+    },
+    {
+      "page": 21,
+      "pixel_sha256": "ff867f6ca2f1b3a7a2dbaaee93e66e8b2548e8fcfc78a90f10c0600dc31a42f2"
+    }
+  ],
+  "ai_disclosure_limitations": "Historical exact model versions and complete prompt archive unavailable; explicitly disclosed, retained excerpts included; no information reconstructed."
+}

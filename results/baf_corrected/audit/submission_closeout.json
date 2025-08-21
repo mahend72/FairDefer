@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-10-04T21:24:37.566245+00:00",
+  "frozen_source_files_verified": 11,
+  "source_issues": [],
+  "artifact_sha256": {
+    "results/baf_corrected/submission_evidence_manifest.json": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+    "results/baf_corrected/audit/main_results_manifest.json": "0836fe30f18d1e1731dc00c306cca4523c11fe9ed0652f049bab7845090c2d34",
+    "results/baf_corrected/audit/prediction_validation/manifest.json": "1749a27084459b2a289cb0dd6ba22fbeb73d5612eb7dd7621f8a05d19cebd12e",
+    "results/baf_corrected/audit/submission_finalization.json": "52a2e31d00f65d78a5970487b765fe356e485bc67292e09f7d7ed37ee8d39e44",
+    "results/baf_corrected/audit/submission_controller_shutdown.json": "51b8cef3a6caa8814c85edea26a766fb1687456c6f0ab6681a12bd67e6384af6",
+    "results/baf_corrected/audit/submission_manuscript_update.json": "bd31c2fee9d98f1254ea3c822b3b16b0050b54d3778df83edf9c9edd6f681d5c",
+    "results/baf_corrected/audit/submission_postupdate_tests.xml": "92ad54cc305e270e17fe2e0254a0095859e03eb994765a9812828ef57f996abd",
+    "results/baf_corrected/audit/submission_consistency_postupdate.json": "71195148efebe523477fb6d8eedb55025cbf2fa9622001f111765da6936fb54e",
+    "results/baf_corrected/audit/BAF_verification_report.md": "d1b2cc2bfa78028a27ed18a8b5f9ebb14d69f00acfe7720c230dd1e95e7be665",
+    "Fairdefer-manuscript.tex": "67b4529a6e857a5c256a429adae7008d12efeb50503b3c36e9a004329cf080ab",
+    "configs/manuscript.yaml": "eb64872dc8d1f2f23eaeae6b5a409d5c1ac6ea44b2e01bc42668aec534ad27e8"
+  },
+  "scope": "deadline_amended_submission",
+  "pareto_status": "OMITTED FROM CURRENT SUBMISSION — computationally incomplete at submission freeze",
+  "pareto_trials_produced": 0,
+  "experimental_workers_running": false,
+  "original_full_study_complete": false,
+  "scientific_checks_passed": true,
+  "submission_ready": false,
+  "packaging_limitation": "Missing authentic IJCAI style/bibliography assets and LaTeX tooling; venue/page-limit/bibliography review unresolved",
+  "experiments_retried_or_reconfigured": false,
+  "stale_value_search": "No matching obsolete split/frontier/EO correlation/cost-leadership assertions in active manuscript and generated Results; historical audits, archived manuscripts and detection code intentionally preserved"
+}

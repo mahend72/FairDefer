@@ -1,0 +1,501 @@
+experiment,alert_rate,lambda,grouping,capacity_regime,batch_size,experts,method,trial,batch,n,included,reason,expected_eo,realised_eo,eligible_group_count
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,0,0,1000,True,included,0.0106734469745719,0.0342857142857142,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,0,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,0,0,200,True,included,0.0168909088265079,0.1999999999999999,2
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,0,0,500,True,included,0.0147444614455896,0.125,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,0,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,0,0,1000,True,included,0.049947299111641,0.0457142857142857,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,0,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,0,0,200,True,included,0.0497813135224454,0.1999999999999999,2
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,0,0,500,True,included,0.0497571214699998,0.0416666666666666,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,0,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,0,0,1000,True,included,0.0499406078974475,0.0057142857142856,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,0,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,0,0,200,True,included,0.0497140963175013,0.1999999999999999,2
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,0,0,500,True,included,0.0499292438970507,0.0416666666666666,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,0,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,0,0,1000,True,included,0.0426616161635221,0.1028571428571428,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,0,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,0,0,200,True,included,0.0351257721280133,0.0999999999999999,2
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,0,0,500,True,included,0.0375737313757367,0.1458333333333333,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,0,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,1,0,1000,True,included,0.0480205263852967,0.1511701454775458,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,1,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,1,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,1,0,500,True,included,0.0500619039551553,0.125,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,1,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,1,0,1000,True,included,0.0499605582158155,0.079696394686907,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,1,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,1,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,1,0,500,True,included,0.0499814390653382,0.1583333333333333,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,1,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,1,0,1000,True,included,0.050017545500585,0.0082226438962681,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,1,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,1,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,1,0,500,True,included,0.0499816029441588,0.0749999999999999,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,1,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,1,0,1000,True,included,0.041331140716611,0.0853889943074004,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,1,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,1,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,1,0,500,True,included,0.0455435862297127,0.0416666666666666,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,1,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,2,0,1000,True,included,0.0386578110791224,0.1108225108225108,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,2,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,2,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,2,0,500,True,included,0.0493184682476205,0.0840336134453781,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,2,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,2,0,1000,True,included,0.0499911727335612,0.0948051948051947,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,2,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,2,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,2,0,500,True,included,0.0500026351535515,0.0554621848739496,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,2,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,2,0,1000,True,included,0.0474555721935617,0.1428571428571429,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,2,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,2,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,2,0,500,True,included,0.0497216733880774,0.1142857142857143,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,2,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,2,0,1000,True,included,0.049379664793963,0.083982683982684,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,2,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,2,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,2,0,500,True,included,0.0495880324020793,0.0840336134453781,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,2,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,3,0,1000,True,included,0.0498886586175025,0.0757575757575756,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,3,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,3,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,3,0,500,True,included,0.0496010987476027,0.2431761786600496,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,3,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,3,0,1000,True,included,0.0398601408392058,0.1818181818181817,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,3,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,3,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,3,0,500,True,included,0.0484859116657065,0.2258064516129032,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,3,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,3,0,1000,True,included,0.0166056808874873,0.0030303030303029,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,3,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,3,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,3,0,500,True,included,0.0190880963361779,0.1042183622828784,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,3,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,3,0,1000,True,included,0.0500293426862876,0.1181818181818181,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,3,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,3,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,3,0,500,True,included,0.0497641828303342,0.0843672456575682,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,3,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,4,0,1000,True,included,0.0359893502275733,0.0056980056980057,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,4,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,4,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,4,0,500,True,included,0.0282035750951142,0.3333333333333333,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,4,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,4,0,1000,True,included,0.0435839100414857,0.0313390313390313,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,4,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,4,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,4,0,500,True,included,0.0453989047939661,0.2083333333333333,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,4,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,4,0,1000,True,included,0.0315155571815864,0.007122507122507,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,4,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,4,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,4,0,500,True,included,0.0286979904589799,0.1666666666666666,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,4,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,4,0,1000,True,included,0.0447387654817224,0.0619658119658119,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,4,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,4,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,4,0,500,True,included,0.0318538304224573,0.2083333333333333,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,4,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,5,0,1000,True,included,0.0463983229404121,0.0198113207547169,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,5,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,5,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,5,0,500,True,included,0.046871912594764,0.0092592592592593,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,5,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,5,0,1000,True,included,0.0499726741287109,0.0952830188679244,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,5,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,5,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,5,0,500,True,included,0.049327476293238,0.0925925925925926,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,5,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,5,0,1000,True,included,0.0443691130230187,0.030188679245283,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,5,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,5,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,5,0,500,True,included,0.023719482497978,0.0555555555555555,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,5,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,5,0,1000,True,included,0.0500068744855427,0.0113207547169811,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,5,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,5,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,5,0,500,True,included,0.0309055972192034,0.1111111111111111,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,5,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,6,0,1000,True,included,0.041781335664947,0.0284280936454849,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,6,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,6,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,6,0,500,True,included,0.0455150672230967,0.0594405594405594,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,6,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,6,0,1000,True,included,0.0290436955277433,0.0091973244147156,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,6,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,6,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,6,0,500,True,included,0.0341060153013182,0.0174825174825175,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,6,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,6,0,1000,True,included,0.049960487736839,0.0911371237458193,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,6,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,6,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,6,0,500,True,included,0.0498515570252107,0.0909090909090909,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,6,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,6,0,1000,True,included,0.0290179012794881,0.0041806020066889,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,6,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,6,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,6,0,500,True,included,0.0344843607825792,0.0174825174825175,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,6,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,7,0,1000,True,included,0.025178530892911,0.0707070707070706,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,7,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,7,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,7,0,500,True,included,0.0363215629830524,0.0295566502463053,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,7,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,7,0,1000,True,included,0.0472028110654014,0.1629629629629628,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,7,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,7,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,7,0,500,True,included,0.0443472651216871,0.1009852216748768,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,7,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,7,0,1000,True,included,0.0375275604678122,0.0343434343434343,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,7,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,7,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,7,0,500,True,included,0.0407904017233918,0.1354679802955665,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,7,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,7,0,1000,True,included,0.0408761148174287,0.1454545454545455,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,7,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,7,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,7,0,500,True,included,0.042832521701998,0.2068965517241379,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,7,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,8,0,1000,True,included,0.0198777109252201,0.0188536953242836,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,8,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,8,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,8,0,500,True,included,0.0146859195490568,0.25,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,8,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,8,0,1000,True,included,0.0499949396006905,0.0188536953242836,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,8,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,8,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,8,0,500,True,included,0.0499235283552064,0.1875,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,8,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,8,0,1000,True,included,0.0482753566148527,0.1033182503770739,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,8,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,8,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,8,0,500,True,included,0.0497485171531313,0.044642857142857,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,8,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,8,0,1000,True,included,0.0349349419112986,0.0361990950226244,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,8,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,8,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,8,0,500,True,included,0.0327823618353598,0.1607142857142857,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,8,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,9,0,1000,True,included,0.0256936909806987,0.0208333333333333,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,9,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,9,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,9,0,500,True,included,0.0299381947154889,0.0889292196007259,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,9,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,9,0,1000,True,included,0.0256764291209375,0.0295138888888888,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,9,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,9,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,9,0,500,True,included,0.0438400373007001,0.1034482758620689,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,9,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,9,0,1000,True,included,0.0458351157890192,0.0138888888888888,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,9,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,9,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,9,0,500,True,included,0.0499579395627171,0.0018148820326678,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,9,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,9,0,1000,True,included,0.0179737486420002,0.0329861111111111,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,9,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,9,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,9,0,500,True,included,0.0203598458685154,0.0018148820326678,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,9,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,10,0,1000,True,included,0.0264401791849908,0.0422222222222221,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,10,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,10,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,10,0,500,True,included,0.0315778232160866,0.0419580419580419,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,10,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,10,0,1000,True,included,0.0135780689594087,0.1488888888888888,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,10,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,10,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,10,0,500,True,included,0.0175933523225594,0.2692307692307693,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,10,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,10,0,1000,True,included,0.0245538790453496,0.0022222222222222,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,10,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,10,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,10,0,500,True,included,0.044747600676963,0.1643356643356643,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,10,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,10,0,1000,True,included,0.0401966298103363,0.1088888888888888,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,10,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,10,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,10,0,500,True,included,0.0496184627345486,0.1923076923076923,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,10,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,11,0,1000,True,included,0.0499879319561313,0.0401310401310401,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,11,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,11,0,200,True,included,0.0499094140647291,0.125,2
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,11,0,500,True,included,0.0466761035316947,0.1235119047619047,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,11,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,11,0,1000,True,included,0.049943371640018,0.1101556101556101,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,11,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,11,0,200,True,included,0.0499019204468146,0.5,2
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,11,0,500,True,included,0.0494947485649863,0.1919642857142857,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,11,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,11,0,1000,True,included,0.0499954730150656,0.0409500409500409,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,11,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,11,0,200,True,included,0.0499589276503527,0.25,2
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,11,0,500,True,included,0.0493005467991771,0.0967261904761904,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,11,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,11,0,1000,True,included,0.0500248657964242,0.0466830466830466,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,11,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,11,0,200,True,included,0.0497096500083454,0.0833333333333333,2
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,11,0,500,True,included,0.0427037500674534,0.0342261904761904,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,11,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,12,0,1000,True,included,0.0348294854665962,0.049094097019287,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,12,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,12,0,200,True,included,0.0499062696924224,0.0181818181818181,2
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,12,0,500,True,included,0.0365315225835294,0.0301075268817204,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,12,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,12,0,1000,True,included,0.0499971322963973,0.1350087668030392,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,12,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,12,0,200,True,included,0.0499903753473488,0.0909090909090909,2
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,12,0,500,True,included,0.0500431938552233,0.1935483870967742,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,12,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,12,0,1000,True,included,0.0394097678891104,0.0999415546464056,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,12,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,12,0,200,True,included,0.0499670473100306,0.1818181818181817,2
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,12,0,500,True,included,0.0499862238829316,0.1268817204301076,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,12,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,12,0,1000,True,included,0.0500336342424937,0.0309760374050263,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,12,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,12,0,200,True,included,0.0499006409627834,0.0181818181818181,2
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,12,0,500,True,included,0.0499957510267252,0.0258064516129032,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,12,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,13,0,1000,True,included,0.0208794999169854,0.0511083743842364,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,13,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,13,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,13,0,500,True,included,0.0287309065523266,0.0120772946859903,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,13,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,13,0,1000,True,included,0.0284069072466353,0.0394088669950739,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,13,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,13,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,13,0,500,True,included,0.0248548886571404,0.0676328502415459,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,13,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,13,0,1000,True,included,0.026084324978809,0.0892857142857143,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,13,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,13,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,13,0,500,True,included,0.0195799213756638,0.0120772946859903,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,13,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,13,0,1000,True,included,0.028835865349454,0.0116995073891625,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,13,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,13,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,13,0,500,True,included,0.030557773634704,0.0483091787439613,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,13,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,14,0,1000,True,included,0.0466380808256542,0.0049261083743842,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,14,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,14,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,14,0,500,True,included,0.0350249071293358,0.0625,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,14,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,14,0,1000,True,included,0.0495127779744324,0.0942997888810696,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,14,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,14,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,14,0,500,True,included,0.0497468138782453,0.0,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,14,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,14,0,1000,True,included,0.0500300382372943,0.0190007037297678,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,14,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,14,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,14,0,500,True,included,0.0499597795938344,0.05,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,14,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,14,0,1000,True,included,0.0440933536709091,0.0394088669950739,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,14,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,14,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,14,0,500,True,included,0.0365062286866086,0.025,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,14,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,15,0,1000,True,included,0.0395829842958616,0.1038461538461538,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,15,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,15,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,15,0,500,True,included,0.0499226954446622,0.0193050193050192,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,15,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,15,0,1000,True,included,0.0268327678537915,0.1576923076923077,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,15,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,15,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,15,0,500,True,included,0.0309813810293797,0.1891891891891891,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,15,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,15,0,1000,True,included,0.0499691947518355,0.0423076923076922,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,15,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,15,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,15,0,500,True,included,0.0499208287272906,0.081081081081081,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,15,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,15,0,1000,True,included,0.0418838592611835,0.0076923076923076,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,15,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,15,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,15,0,500,True,included,0.0494686247999365,0.081081081081081,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,15,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,16,0,1000,True,included,0.0277352083541715,0.0151171579743007,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,16,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,16,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,16,0,500,True,included,0.012419059452712,0.0818181818181817,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,16,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,16,0,1000,True,included,0.0498696772702688,0.0521541950113377,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,16,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,16,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,16,0,500,True,included,0.0231463787558793,0.0272727272727273,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,16,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,16,0,1000,True,included,0.0493394500573795,0.1058201058201058,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,16,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,16,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,16,0,500,True,included,0.0258935543933552,0.0818181818181817,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,16,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,16,0,1000,True,included,0.0330653402993444,0.0483749055177626,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,16,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,16,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,16,0,500,True,included,0.020832008342202,0.0181818181818181,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,16,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,17,0,1000,True,included,0.0047566322041783,0.0703703703703703,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,17,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,17,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,17,0,500,True,included,0.00205882083782,0.0178571428571429,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,17,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,17,0,1000,True,included,0.0268582276368581,0.0851851851851852,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,17,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,17,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,17,0,500,True,included,0.0228071355978437,0.044642857142857,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,17,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,17,0,1000,True,included,0.0020773042720699,0.0185185185185184,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,17,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,17,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,17,0,500,True,included,0.0085730308023169,0.044642857142857,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,17,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,17,0,1000,True,included,0.0373230164630769,0.0481481481481481,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,17,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,17,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,17,0,500,True,included,0.0339198050910271,0.044642857142857,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,17,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,18,0,1000,True,included,0.0477011796963945,0.0923466160657811,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,18,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,18,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,18,0,500,True,included,0.0498562547419844,0.1818181818181817,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,18,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,18,0,1000,True,included,0.0043815526268015,0.0993042378241618,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,18,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,18,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,18,0,500,True,included,0.0068737419642614,0.1161616161616161,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,18,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,18,0,1000,True,included,0.0248095967872663,0.0012650221378873,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,18,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,18,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,18,0,500,True,included,0.0169686492137942,0.0353535353535353,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,18,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,18,0,1000,True,included,0.0203055396296082,0.047438330170778,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,18,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,18,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,18,0,500,True,included,0.019109802744473,0.1717171717171717,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,18,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,19,0,1000,True,included,0.0215395619398858,0.0336808340016038,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,19,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,19,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,19,0,500,True,included,0.002927847885196,0.043956043956044,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,19,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,19,0,1000,True,included,0.0305502930690985,0.0136327185244586,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,19,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,19,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,19,0,500,True,included,0.0168305160536792,0.065934065934066,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,19,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,19,0,1000,True,included,0.0113255298075362,0.1259021651964715,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,19,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,19,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,19,0,500,True,included,0.0123349493453248,0.2142857142857143,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,19,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,19,0,1000,True,included,0.0488307973361699,0.0352846832397755,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,19,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,19,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,19,0,500,True,included,0.0351903132668595,0.0329670329670329,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,19,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,20,0,1000,True,included,0.0301950069636455,0.0247234873129473,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,20,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,20,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,20,0,500,True,included,0.0084312427881085,0.0490196078431371,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,20,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,20,0,1000,True,included,0.0325628395805693,0.0195185426154846,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,20,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,20,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,20,0,500,True,included,0.0092331668660874,0.0751633986928104,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,20,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,20,0,1000,True,included,0.0141821899822945,0.0318802862719582,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,20,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,20,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,20,0,500,True,included,0.0030091071491445,0.0784313725490195,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,20,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,20,0,1000,True,included,0.0355783910372374,0.1132075471698113,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,20,0,100,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,20,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,20,0,500,True,included,0.0142506427854854,0.1764705882352941,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,20,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,21,0,1000,True,included,0.0317648925980016,0.0097222222222221,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,21,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,21,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,21,0,500,True,included,0.0465491494716452,0.1261538461538461,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,21,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,21,0,1000,True,included,0.0498569137811232,0.0305555555555555,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,21,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,21,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,21,0,500,True,included,0.0499933131079687,0.123076923076923,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,21,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,21,0,1000,True,included,0.0239066680543922,0.0451388888888888,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,21,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,21,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,21,0,500,True,included,0.0279826600075435,0.0461538461538461,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,21,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,21,0,1000,True,included,0.0370689368495411,0.0215277777777778,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,21,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,21,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,21,0,500,True,included,0.0439800220553152,0.0461538461538461,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,21,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,22,0,1000,True,included,0.0169943487178639,0.0109890109890109,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,22,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,22,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,22,0,500,True,included,0.0215862534338854,0.0926916221033867,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,22,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,22,0,1000,True,included,0.0334620965250127,0.0857142857142856,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,22,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,22,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,22,0,500,True,included,0.0346133294930318,0.124777183600713,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,22,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,22,0,1000,True,included,0.0294591565315562,0.0681318681318681,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,22,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,22,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,22,0,500,True,included,0.023077874821206,0.0926916221033867,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,22,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,22,0,1000,True,included,0.0265224007178979,0.0615384615384615,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,22,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,22,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,22,0,500,True,included,0.0245619696480309,0.0855614973262032,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,22,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,23,0,1000,True,included,0.0387317710570981,0.0929487179487179,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,23,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,23,0,200,True,included,0.0499844252716893,0.4230769230769231,2
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,23,0,500,True,included,0.0500131729943083,0.1810344827586206,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,23,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,23,0,1000,True,included,0.0499961153007256,0.032051282051282,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,23,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,23,0,200,True,included,0.0499191224844383,0.0961538461538461,2
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,23,0,500,True,included,0.0499855300517234,0.2025862068965517,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,23,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,23,0,1000,True,included,0.0500116353793149,0.125,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,23,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,23,0,200,True,included,0.0498968997138667,0.2692307692307693,2
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,23,0,500,True,included,0.049980150806544,0.0086206896551723,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,23,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,23,0,1000,True,included,0.0495053652092019,0.0128205128205127,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,23,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,23,0,200,True,included,0.0499195739896278,0.1538461538461538,2
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,23,0,500,True,included,0.0499370141419855,0.0689655172413793,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,23,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,24,0,1000,True,included,0.049962779304732,0.1948051948051947,2
+scalability,0.15,0.057,age,balanced,100,25,FairDefer-0.05,24,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,25,FairDefer-0.05,24,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,25,FairDefer-0.05,24,0,500,True,included,0.0494934330749627,0.0885780885780885,2
+scalability,0.15,0.057,age,balanced,50,25,FairDefer-0.05,24,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,5,FairDefer-0.05,24,0,1000,True,included,0.0499871789068461,0.1334776334776335,2
+scalability,0.15,0.057,age,balanced,100,5,FairDefer-0.05,24,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,5,FairDefer-0.05,24,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,5,FairDefer-0.05,24,0,500,True,included,0.0499286861380996,0.0582750582750583,2
+scalability,0.15,0.057,age,balanced,50,5,FairDefer-0.05,24,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,10,FairDefer-0.05,24,0,1000,True,included,0.0499849368614336,0.0404040404040404,2
+scalability,0.15,0.057,age,balanced,100,10,FairDefer-0.05,24,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,10,FairDefer-0.05,24,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,10,FairDefer-0.05,24,0,500,True,included,0.0499593509217543,0.0489510489510489,2
+scalability,0.15,0.057,age,balanced,50,10,FairDefer-0.05,24,0,50,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,1000,50,FairDefer-0.05,24,0,1000,True,included,0.0500379278637934,0.1471861471861472,2
+scalability,0.15,0.057,age,balanced,100,50,FairDefer-0.05,24,0,100,False,fewer than two expected-mass-eligible groups,,,0
+scalability,0.15,0.057,age,balanced,200,50,FairDefer-0.05,24,0,200,False,fewer than two expected-mass-eligible groups,,,1
+scalability,0.15,0.057,age,balanced,500,50,FairDefer-0.05,24,0,500,True,included,0.049750339440064,0.1818181818181817,2
+scalability,0.15,0.057,age,balanced,50,50,FairDefer-0.05,24,0,50,False,fewer than two expected-mass-eligible groups,,,0

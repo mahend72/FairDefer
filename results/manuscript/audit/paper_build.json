@@ -1,0 +1,12 @@
+{
+  "ready": false,
+  "issues": [
+    "No generated trial summary",
+    "Missing generated figure: pareto.pdf",
+    "Missing generated figure: eo_reliability.pdf",
+    "Missing original publication asset: ijcai19.sty",
+    "Missing original publication asset: named.bst",
+    "Missing original publication asset: ijcai19.bib",
+    "No latexmk or pdflatex installation"
+  ]
+}

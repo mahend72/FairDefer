@@ -1,0 +1,9 @@
+experiment,alert_rate,lambda,grouping,capacity_regime,batch_size,experts,method,n,pearson,spearman
+main,0.15,0.057,age,balanced,50,3,DeCCaF,2,,
+main,0.15,0.057,age,balanced,50,3,FR,2,,
+main,0.15,0.057,age,balanced,50,3,FairDefer-0.02,4,0.9999999999999994,1.0
+main,0.15,0.057,age,balanced,50,3,FairDefer-0.05,4,0.9999999999999994,1.0
+main,0.15,0.057,age,balanced,50,3,OC,2,,
+main,0.15,0.057,age,balanced,50,3,OvA,2,,
+main,0.15,0.057,age,balanced,50,3,Random,2,,
+main,0.15,0.057,age,balanced,50,3,WorkerRates,2,,

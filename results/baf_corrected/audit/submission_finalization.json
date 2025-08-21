@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": {
+    "Fairdefer-manuscript.tex": "67b4529a6e857a5c256a429adae7008d12efeb50503b3c36e9a004329cf080ab",
+    "results/baf_corrected/audit/BAF_verification_report.md": "d1b2cc2bfa78028a27ed18a8b5f9ebb14d69f00acfe7720c230dd1e95e7be665",
+    "results/baf_corrected/audit/submission_consistency_postupdate.json": "71195148efebe523477fb6d8eedb55025cbf2fa9622001f111765da6936fb54e",
+    "results/baf_corrected/audit/submission_packaging.json": "729c9802347ef99fe6f77aed5757437fb49ae09240b82ceb64db270f1bee435a",
+    "results/baf_corrected/audit/submission_postupdate_tests.xml": "92ad54cc305e270e17fe2e0254a0095859e03eb994765a9812828ef57f996abd"
+  },
+  "changed_sections": [
+    "Abstract",
+    "Introduction feasibility wording",
+    "F0 proxy caveat",
+    "Experimental setup",
+    "Temporal protocol/leakage wording",
+    "Implementation details",
+    "Results and generated tables",
+    "EO reliability/calibration",
+    "Ablation",
+    "Group and capacity sensitivity",
+    "Scalability",
+    "Limitations",
+    "Conclusion"
+  ],
+  "created_utc": "2026-10-04T21:23:30.164691+00:00",
+  "manifest_sha256": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+  "manuscript_sha256": "67b4529a6e857a5c256a429adae7008d12efeb50503b3c36e9a004329cf080ab",
+  "original_full_study_complete": false,
+  "packaging": {
+    "attempted": false,
+    "compiled": false,
+    "missing_assets": [
+      "ijcai19.sty",
+      "named.bst",
+      "ijcai19.bib"
+    ],
+    "missing_toolchain": "latexmk",
+    "note": "Target venue/track/page limit and bibliography authenticity require confirmation; no fabricated references or replacement style",
+    "page_limit_verified": false,
+    "venue_requirements_confirmed": false
+  },
+  "removed_unsupported_results": [
+    "Pareto frontier/fig2.png",
+    "original manual result tables",
+    "pooled EO correlation 0.91/0.89",
+    "uniform fairness improvement",
+    "universal realised-cost leadership",
+    "smooth runtime/near-optimality assurances",
+    "unexecuted denominator/eligibility sensitivity"
+  ],
+  "scientific_checks_passed": true,
+  "scope": "deadline_amended_submission",
+  "submission_readiness_reason": "Venue, bibliography, PDF/page-limit and final academic packaging review remain separate",
+  "submission_ready": false,
+  "tests": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 129,
+    "skipped": 0,
+    "tests": 129
+  }
+}

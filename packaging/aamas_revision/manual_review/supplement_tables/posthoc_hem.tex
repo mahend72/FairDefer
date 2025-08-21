@@ -1,0 +1,42 @@
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrlllrr}
+\caption{Post-hoc HEM-FN/FP diagnostics on the frozen held-out alert populations. Median [Q1, Q3] over 150 trial--regime records (min cases = smallest per-record case count); each record pools the 25 human experts (FN: fraud alerts, target = miss; FP: legitimate alerts, target = false alarm). ECE uses 10 equal-width bins. Records reuse the same BAF test cases and are descriptive, not independent samples; no p-values.}\\
+\toprule
+Head & Group & Min cases & Brier & ECE & AUROC & Mean pred. & Mean target\\\midrule
+\endfirsthead
+\toprule
+Head & Group & Min cases & Brier & ECE & AUROC & Mean pred. & Mean target\\\midrule
+\endhead
+\midrule\multicolumn{8}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+HEM-FN & age $<50$ & 400 & 0.191 [0.186, 0.200] & 0.032 [0.025, 0.042] & 0.710 [0.685, 0.723] & 0.316 & 0.314\\
+HEM-FN & age $\geq50$ & 268 & 0.183 [0.173, 0.193] & 0.032 [0.025, 0.040] & 0.746 [0.730, 0.765] & 0.318 & 0.323\\
+HEM-FN & all & 678 & 0.188 [0.182, 0.196] & 0.029 [0.022, 0.037] & 0.724 [0.703, 0.736] & 0.318 & 0.320\\
+HEM-FP & age $<50$ & 1908 & 0.112 [0.105, 0.119] & 0.012 [0.008, 0.015] & 0.773 [0.759, 0.792] & 0.156 & 0.160\\
+HEM-FP & age $\geq50$ & 1009 & 0.109 [0.102, 0.121] & 0.011 [0.008, 0.015] & 0.806 [0.790, 0.828] & 0.160 & 0.169\\
+HEM-FP & all & 2956 & 0.111 [0.104, 0.120] & 0.011 [0.007, 0.014] & 0.785 [0.771, 0.801] & 0.158 & 0.163\\
+\end{longtable}\endgroup
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lllrlll}
+\caption{Post-hoc HEM diagnostics by regime (all age groups); median [Q1, Q3] over 25 trials.}\\
+\toprule
+Head & ar & $\lambda$ & Trials & Brier & ECE & AUROC\\\midrule
+\endfirsthead
+\toprule
+Head & ar & $\lambda$ & Trials & Brier & ECE & AUROC\\\midrule
+\endhead
+\midrule\multicolumn{7}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+HEM-FN & 0.05 & 0.0114 & 25 & 0.189 [0.183, 0.196] & 0.031 [0.022, 0.038] & 0.721 [0.704, 0.732]\\
+HEM-FN & 0.05 & 0.0570 & 25 & 0.189 [0.182, 0.197] & 0.029 [0.022, 0.035] & 0.720 [0.696, 0.737]\\
+HEM-FN & 0.05 & 0.2850 & 25 & 0.190 [0.183, 0.199] & 0.029 [0.024, 0.037] & 0.718 [0.693, 0.735]\\
+HEM-FN & 0.15 & 0.0114 & 25 & 0.187 [0.182, 0.193] & 0.029 [0.020, 0.036] & 0.726 [0.706, 0.738]\\
+HEM-FN & 0.15 & 0.0570 & 25 & 0.186 [0.182, 0.195] & 0.031 [0.023, 0.034] & 0.732 [0.716, 0.736]\\
+HEM-FN & 0.15 & 0.2850 & 25 & 0.186 [0.180, 0.195] & 0.028 [0.020, 0.040] & 0.729 [0.708, 0.740]\\
+HEM-FP & 0.05 & 0.0114 & 25 & 0.114 [0.105, 0.123] & 0.012 [0.009, 0.015] & 0.772 [0.758, 0.793]\\
+HEM-FP & 0.05 & 0.0570 & 25 & 0.115 [0.105, 0.121] & 0.013 [0.011, 0.016] & 0.770 [0.764, 0.788]\\
+HEM-FP & 0.05 & 0.2850 & 25 & 0.115 [0.105, 0.123] & 0.011 [0.010, 0.014] & 0.772 [0.751, 0.789]\\
+HEM-FP & 0.15 & 0.0114 & 25 & 0.109 [0.104, 0.115] & 0.008 [0.007, 0.011] & 0.795 [0.776, 0.806]\\
+HEM-FP & 0.15 & 0.0570 & 25 & 0.110 [0.104, 0.116] & 0.008 [0.005, 0.010] & 0.796 [0.778, 0.808]\\
+HEM-FP & 0.15 & 0.2850 & 25 & 0.110 [0.104, 0.116] & 0.008 [0.006, 0.013] & 0.796 [0.778, 0.804]\\
+\end{longtable}\endgroup

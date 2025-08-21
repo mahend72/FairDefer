@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-10-04T20:57:52Z",
+  "authorization": "User explicitly requested graceful termination of the excluded Pareto stage",
+  "pareto_status": "OMITTED FROM CURRENT SUBMISSION — computationally incomplete at submission freeze",
+  "planned_pareto_evaluations": 9750,
+  "observed_pareto_trial_records": 0,
+  "evaluation_started": false,
+  "pre_shutdown_state": "PARKED_BEFORE_EXCLUDED_EXPERIMENT",
+  "action": "SIGTERM sent to verified controller PID 95917 first to prevent automatic advancement; parked child PID 2869425 exited during controller/wrapper shutdown without a separate signal",
+  "post_shutdown_process_check": "Controller and child absent; no experimental Python worker remained in host process inventory",
+  "retries_or_restarts": 0,
+  "experimental_artifacts_modified": false,
+  "partial_pareto_results_used": false,
+  "hold_artifact": "audit/submission_pareto_hold.json",
+  "hold_sha256": "9773bc7db9ae118df7adc72e3869eb5eba2f89caae88ca056658b544099b07e1",
+  "pareto_log_sha256": "78493aebe45d892271318a82e02b216215ea14e3081c34a7c92cbc7f3d06cf5f",
+  "submission_manifest_sha256": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+  "historical_status_note": "Existing controller status and hold artifacts remain unchanged; this receipt records terminal operational state separately"
+}

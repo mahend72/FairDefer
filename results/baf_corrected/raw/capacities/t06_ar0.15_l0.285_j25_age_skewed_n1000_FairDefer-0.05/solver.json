@@ -1,0 +1,1068 @@
+[
+  {
+    "batch": 0,
+    "capacities": [
+      29,
+      44,
+      12,
+      41,
+      18,
+      15,
+      23,
+      165,
+      16,
+      38,
+      68,
+      8,
+      65,
+      23,
+      27,
+      10,
+      17,
+      7,
+      18,
+      19,
+      257,
+      6,
+      18,
+      11,
+      6
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 72.66167137100001,
+    "total_runtime": 74.20865159109235,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000758525156,
+        "effective_penalty": 99.99999241474902
+      },
+      "def:0": {
+        "slack_step": 0.0001009549795361528,
+        "effective_penalty": 100.0445945945946
+      },
+      "def:1": {
+        "slack_step": 0.00010112359550561798,
+        "effective_penalty": 99.87777777777778
+      }
+    },
+    "objective": 24.3022,
+    "best_bound": 24.3022,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 24.30302692982709,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0014323683769056853
+  },
+  {
+    "batch": 1,
+    "capacities": [
+      50,
+      45,
+      19,
+      227,
+      14,
+      14,
+      29,
+      7,
+      33,
+      15,
+      25,
+      13,
+      17,
+      25,
+      16,
+      84,
+      56,
+      51,
+      63,
+      29,
+      41,
+      19,
+      8,
+      31,
+      30
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 73.72949414600001,
+    "total_runtime": 75.79902561602648,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.000100000028895589,
+        "effective_penalty": 99.99997110441934
+      },
+      "def:0": {
+        "slack_step": 0.0001002710027100271,
+        "effective_penalty": 99.72972972972973
+      },
+      "def:1": {
+        "slack_step": 0.00010305343511450381,
+        "effective_penalty": 99.94814814814815
+      }
+    },
+    "objective": 24.6244,
+    "best_bound": 24.6244,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 24.62519234116973,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 4.625383781024783e-05,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": false,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.001569401571538267
+  },
+  {
+    "batch": 2,
+    "capacities": [
+      5,
+      29,
+      15,
+      14,
+      36,
+      40,
+      10,
+      266,
+      12,
+      15,
+      50,
+      44,
+      110,
+      13,
+      33,
+      29,
+      77,
+      43,
+      15,
+      21,
+      18,
+      1,
+      3,
+      15,
+      47
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 76.141154466,
+    "total_runtime": 77.69692218396813,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000001163901652,
+        "effective_penalty": 99.99998836098483
+      },
+      "def:0": {
+        "slack_step": 0.0001002710027100271,
+        "effective_penalty": 99.72972972972973
+      },
+      "def:1": {
+        "slack_step": 0.00010305343511450381,
+        "effective_penalty": 99.94814814814815
+      }
+    },
+    "objective": 20.4578,
+    "best_bound": 20.4578,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 20.458589470494566,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 6.83342532419029e-06,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": false,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0015338124309293697
+  },
+  {
+    "batch": 3,
+    "capacities": [
+      95,
+      27,
+      22,
+      17,
+      13,
+      65,
+      31,
+      3,
+      13,
+      25,
+      17,
+      386,
+      14,
+      12,
+      3,
+      8,
+      13,
+      42,
+      11,
+      9,
+      17,
+      57,
+      7,
+      4,
+      50
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 36.490111646,
+    "total_runtime": 37.957551185041666,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000004149204,
+        "effective_penalty": 99.99999995850796
+      },
+      "def:0": {
+        "slack_step": 0.00010041265474552958,
+        "effective_penalty": 99.58904109589041
+      },
+      "def:1": {
+        "slack_step": 0.00010256410256410256,
+        "effective_penalty": 100.425
+      }
+    },
+    "objective": 18.2022,
+    "best_bound": 18.2022,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 18.2024164266392,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0015264667155998424
+  },
+  {
+    "batch": 4,
+    "capacities": [
+      12,
+      25,
+      33,
+      2,
+      132,
+      20,
+      51,
+      7,
+      86,
+      65,
+      30,
+      13,
+      32,
+      55,
+      2,
+      32,
+      34,
+      74,
+      44,
+      12,
+      40,
+      21,
+      105,
+      9,
+      25
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 59.82925473,
+    "total_runtime": 61.422197094070725,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.0001000000128940583,
+        "effective_penalty": 99.99998710594336
+      },
+      "def:0": {
+        "slack_step": 0.00010096818810511757,
+        "effective_penalty": 100.03150684931506
+      },
+      "def:1": {
+        "slack_step": 0.00010108303249097474,
+        "effective_penalty": 99.91785714285714
+      }
+    },
+    "objective": 22.9065,
+    "best_bound": 22.9065,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 22.906040396865823,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0015150698310006543
+  },
+  {
+    "batch": 5,
+    "capacities": [
+      28,
+      7,
+      21,
+      42,
+      22,
+      80,
+      78,
+      96,
+      54,
+      20,
+      5,
+      30,
+      61,
+      20,
+      98,
+      54,
+      14,
+      19,
+      47,
+      50,
+      11,
+      39,
+      12,
+      51,
+      2
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 46.171542808000005,
+    "total_runtime": 48.13852349098306,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000638782132,
+        "effective_penalty": 99.99999361217908
+      },
+      "def:0": {
+        "slack_step": 0.00010121457489878542,
+        "effective_penalty": 99.788
+      },
+      "def:1": {
+        "slack_step": 0.00010038610038610039,
+        "effective_penalty": 99.61538461538461
+      }
+    },
+    "objective": 21.8486,
+    "best_bound": 21.8486,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 21.85004149115825,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0016084475548995697
+  },
+  {
+    "batch": 6,
+    "capacities": [
+      25,
+      7,
+      32,
+      13,
+      33,
+      12,
+      97,
+      7,
+      37,
+      18,
+      59,
+      70,
+      84,
+      2,
+      18,
+      13,
+      35,
+      8,
+      29,
+      41,
+      19,
+      5,
+      48,
+      54,
+      195
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 36.278287732,
+    "total_runtime": 37.75504678301513,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000119120094,
+        "effective_penalty": 99.99999880879908
+      },
+      "def:0": {
+        "slack_step": 0.0001009549795361528,
+        "effective_penalty": 100.0445945945946
+      },
+      "def:1": {
+        "slack_step": 0.00010112359550561798,
+        "effective_penalty": 99.87777777777778
+      }
+    },
+    "objective": 20.921,
+    "best_bound": 20.921,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 20.921482599002864,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0016195259585903387
+  },
+  {
+    "batch": 7,
+    "capacities": [
+      9,
+      31,
+      96,
+      5,
+      22,
+      34,
+      32,
+      27,
+      7,
+      33,
+      17,
+      17,
+      40,
+      16,
+      29,
+      5,
+      9,
+      5,
+      14,
+      23,
+      192,
+      230,
+      13,
+      48,
+      7
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 62.664013787,
+    "total_runtime": 64.33725291700102,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000858726126,
+        "effective_penalty": 99.99999141273948
+      },
+      "def:0": {
+        "slack_step": 0.00010013908205841446,
+        "effective_penalty": 99.86111111111111
+      },
+      "def:1": {
+        "slack_step": 0.00010320284697508897,
+        "effective_penalty": 99.80344827586207
+      }
+    },
+    "objective": 28.2126,
+    "best_bound": 28.2126,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 28.21228606587346,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0014176582664454183
+  },
+  {
+    "batch": 8,
+    "capacities": [
+      3,
+      34,
+      13,
+      42,
+      19,
+      11,
+      43,
+      77,
+      9,
+      108,
+      14,
+      92,
+      55,
+      25,
+      36,
+      24,
+      80,
+      44,
+      9,
+      110,
+      53,
+      19,
+      28,
+      8,
+      5
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 37.615088177000004,
+    "total_runtime": 39.0915912669152,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000067797768,
+        "effective_penalty": 99.99999932202232
+      },
+      "def:0": {
+        "slack_step": 0.0001,
+        "effective_penalty": 100.0
+      },
+      "def:1": {
+        "slack_step": 0.0001,
+        "effective_penalty": 100.0
+      }
+    },
+    "objective": 21.9957,
+    "best_bound": 21.9957,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 21.996210629095142,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 1.734723475976807e-17,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0015701191547921088
+  },
+  {
+    "batch": 9,
+    "capacities": [
+      20,
+      4,
+      14,
+      217,
+      47,
+      122,
+      123,
+      10,
+      15,
+      3,
+      9,
+      6,
+      23,
+      22,
+      31,
+      3,
+      4,
+      26,
+      65,
+      33,
+      90,
+      24,
+      37,
+      4,
+      9
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 53.825374839000006,
+    "total_runtime": 56.188010707031935,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000006102914486,
+        "effective_penalty": 99.99993897089237
+      },
+      "def:0": {
+        "slack_step": 0.00010068027210884353,
+        "effective_penalty": 100.31756756756756
+      },
+      "def:1": {
+        "slack_step": 0.00010188679245283018,
+        "effective_penalty": 100.11111111111111
+      }
+    },
+    "objective": 27.2488,
+    "best_bound": 27.2488,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 27.251960545797235,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0013556882421147595
+  },
+  {
+    "batch": 10,
+    "capacities": [
+      50,
+      51,
+      38,
+      49,
+      15,
+      43,
+      31,
+      165,
+      11,
+      6,
+      12,
+      1,
+      1,
+      41,
+      23,
+      260,
+      20,
+      50,
+      15,
+      23,
+      7,
+      32,
+      1,
+      13,
+      3
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 150.008623497,
+    "total_runtime": 151.57971278601326,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000000066378946,
+        "effective_penalty": 99.99999933621054
+      },
+      "def:0": {
+        "slack_step": 0.0001009421265141319,
+        "effective_penalty": 100.05733333333333
+      },
+      "def:1": {
+        "slack_step": 0.00010116731517509727,
+        "effective_penalty": 99.83461538461539
+      }
+    },
+    "objective": 23.0144,
+    "best_bound": 23.0144,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 23.01491582908292,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 3.7762830036730533e-06,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": false,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.001522487176353649
+  },
+  {
+    "batch": 11,
+    "capacities": [
+      20,
+      6,
+      11,
+      2,
+      16,
+      13,
+      101,
+      36,
+      34,
+      27,
+      12,
+      103,
+      5,
+      37,
+      23,
+      33,
+      59,
+      13,
+      10,
+      8,
+      14,
+      22,
+      39,
+      9,
+      308
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 53.137821369,
+    "total_runtime": 55.02550129592419,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000001070607563,
+        "effective_penalty": 99.99998929392552
+      },
+      "def:0": {
+        "slack_step": 0.0001011826544021025,
+        "effective_penalty": 99.81948051948052
+      },
+      "def:1": {
+        "slack_step": 0.000100418410041841,
+        "effective_penalty": 99.58333333333333
+      }
+    },
+    "objective": 20.7245,
+    "best_bound": 20.7245,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 20.72499911809637,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": true,
+    "cost_rounding_error_bound": 0.05,
+    "eo_rounding_error_bound": 0.0014846160690186057
+  },
+  {
+    "batch": 12,
+    "capacities": [
+      11,
+      22,
+      1,
+      17,
+      1,
+      6,
+      45,
+      13,
+      15,
+      8,
+      18,
+      5,
+      6,
+      11,
+      11,
+      22,
+      8,
+      3,
+      12,
+      42,
+      5,
+      15,
+      3,
+      4,
+      13
+    ],
+    "solver_status": "OPTIMAL",
+    "solver_runtime": 15.397416608,
+    "total_runtime": 15.93537857895717,
+    "optimal": true,
+    "feasible": true,
+    "scale": 10000,
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "slack_grid": {
+      "eo:0:1": {
+        "slack_step": 0.00010000004294535962,
+        "effective_penalty": 99.99995705465882
+      },
+      "def:0": {
+        "slack_step": 0.0001044932079414838,
+        "effective_penalty": 99.528
+      },
+      "def:1": {
+        "slack_step": 0.00012368583797155226,
+        "effective_penalty": 100.254
+      }
+    },
+    "objective": 7.7197,
+    "best_bound": 7.7197,
+    "optimality_gap": 0.0,
+    "expected_assignment_cost": 7.719533615312949,
+    "slack_values": {
+      "eo:0:1": 0.0,
+      "def:0": 0.0,
+      "def:1": 0.0
+    },
+    "actual_violations": {
+      "eo:0:1": 2.4137927822007188e-05,
+      "def:0": 0.0,
+      "conc:0": 0.0,
+      "def:1": 0.0,
+      "conc:1": 0.0
+    },
+    "fairness_satisfied_without_slack": false,
+    "cost_rounding_error_bound": 0.0165,
+    "eo_rounding_error_bound": 0.0016070462319015405
+  }
+]

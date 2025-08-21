@@ -1,0 +1,49 @@
+experiment,alert_rate,lambda,grouping,capacity_regime,batch_size,experts,method,n,pearson,spearman,total_batches,excluded_batches,exclusion_reasons,correlation_status
+main,0.05,0.0114,age,balanced,1000,25,DeCCaF,104,0.2338495456939173,0.18608058545520928,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.0114,age,balanced,1000,25,FR,104,,,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",insufficient batches or constant input
+main,0.05,0.0114,age,balanced,1000,25,FairDefer-0.02,104,0.09075421504892818,0.13008622947740558,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.0114,age,balanced,1000,25,FairDefer-0.05,104,0.06715162954817622,0.10399744438429066,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.0114,age,balanced,1000,25,OC,104,,,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",insufficient batches or constant input
+main,0.05,0.0114,age,balanced,1000,25,OvA,104,0.2217980539948749,0.09847629350884793,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.0114,age,balanced,1000,25,Random,104,0.1868535841127818,0.14680465165902062,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.0114,age,balanced,1000,25,WorkerRates,104,0.24217943377536416,0.2458226778829821,109,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,DeCCaF,111,0.07425029007823464,0.09224289224289224,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,FR,111,,,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",insufficient batches or constant input
+main,0.05,0.057,age,balanced,1000,25,FairDefer-0.02,111,-0.08074509903206818,0.05626535626535627,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,FairDefer-0.05,111,0.012180796454240559,0.17743945243945242,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,OC,111,0.5471208899232157,0.19453774435490095,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,OvA,111,-0.06215826401626288,-0.07975622972165058,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,Random,111,0.09803801504796163,0.09428746928746928,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.057,age,balanced,1000,25,WorkerRates,111,0.06643247570161233,0.02550900646945079,116,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.05,0.285,age,balanced,1000,25,DeCCaF,117,0.2031777969582195,0.12085450104152616,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.05,0.285,age,balanced,1000,25,FR,117,,,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",insufficient batches or constant input
+main,0.05,0.285,age,balanced,1000,25,FairDefer-0.02,117,-0.05612233465478073,-0.18921004814399503,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.05,0.285,age,balanced,1000,25,FairDefer-0.05,117,0.02620882563514157,-0.015252017960767146,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.05,0.285,age,balanced,1000,25,OC,117,0.46265815203107147,0.4847217851309026,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.05,0.285,age,balanced,1000,25,OvA,117,0.30390426888761185,0.2351226603126077,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.05,0.285,age,balanced,1000,25,Random,117,0.08451879051329489,0.1186967411036661,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.05,0.285,age,balanced,1000,25,WorkerRates,117,0.1652020207728896,0.18830643348469178,123,6,"{""fewer than two expected-mass-eligible groups"": 6}",defined
+main,0.15,0.0114,age,balanced,1000,25,DeCCaF,307,0.026892984625216044,0.017006668293021453,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.0114,age,balanced,1000,25,FR,307,,,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",insufficient batches or constant input
+main,0.15,0.0114,age,balanced,1000,25,FairDefer-0.02,307,0.01131072400011126,0.027849152766455745,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.0114,age,balanced,1000,25,FairDefer-0.05,307,0.023164898702636615,0.018160702057448658,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.0114,age,balanced,1000,25,OC,307,0.13949872569935587,0.1463374205237695,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.0114,age,balanced,1000,25,OvA,307,0.07185453821990108,0.02845688330298311,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.0114,age,balanced,1000,25,Random,307,0.16196913969002466,0.14498307774919167,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.0114,age,balanced,1000,25,WorkerRates,307,0.03387201808923593,0.03896368861511206,315,8,"{""fewer than two expected-mass-eligible groups"": 8}",defined
+main,0.15,0.057,age,balanced,1000,25,DeCCaF,315,-0.012969923230358246,-0.005652056897210145,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.057,age,balanced,1000,25,FR,315,,,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",insufficient batches or constant input
+main,0.15,0.057,age,balanced,1000,25,FairDefer-0.02,315,-0.15437202272610193,-0.03661674527035266,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.057,age,balanced,1000,25,FairDefer-0.05,315,-0.03518453529057292,-0.031545006767293576,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.057,age,balanced,1000,25,OC,315,0.15074720877123188,0.14680742664154506,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.057,age,balanced,1000,25,OvA,315,-0.01729062586320137,-0.0038765638640132975,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.057,age,balanced,1000,25,Random,315,0.08306370150029958,0.09611239072458375,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.057,age,balanced,1000,25,WorkerRates,315,0.14656609098339826,0.1035835059747801,319,4,"{""fewer than two expected-mass-eligible groups"": 4}",defined
+main,0.15,0.285,age,balanced,1000,25,DeCCaF,323,0.217223843684768,0.21992514671534266,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.15,0.285,age,balanced,1000,25,FR,323,,,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",insufficient batches or constant input
+main,0.15,0.285,age,balanced,1000,25,FairDefer-0.02,323,-0.04146381546690849,-0.038378387810451414,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.15,0.285,age,balanced,1000,25,FairDefer-0.05,323,0.04346913094206096,0.050067846929654714,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.15,0.285,age,balanced,1000,25,OC,323,0.4856043844543073,0.4401483925550876,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.15,0.285,age,balanced,1000,25,OvA,323,0.19237084739537366,0.1937666050874656,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.15,0.285,age,balanced,1000,25,Random,323,0.07376754665601976,-0.010523968308444202,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined
+main,0.15,0.285,age,balanced,1000,25,WorkerRates,323,0.25378358136344237,0.26216864423686215,328,5,"{""fewer than two expected-mass-eligible groups"": 5}",defined

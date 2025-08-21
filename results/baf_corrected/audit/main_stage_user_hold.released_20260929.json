@@ -1,0 +1,7 @@
+{
+  "hold": true,
+  "scope": "all experimental phases after main",
+  "reason": "User explicitly requested: stop at the main-stage gate and report validated main results before proceeding to later experimental phases.",
+  "release_policy": "Do not release automatically. Await explicit user authorization after reporting main-stage validation.",
+  "experimental_configuration_changed": false
+}

@@ -1,0 +1,23 @@
+{
+  "dataset_kind": "baf",
+  "expected_scenarios": 500,
+  "audit_scope": "scalability",
+  "observed_scenarios": 500,
+  "missing_scenarios": [],
+  "unexpected_scenarios": [],
+  "complete_scenarios": 500,
+  "failed_scenarios": 0,
+  "errors": [],
+  "inputs_verified": true,
+  "study_complete": true,
+  "all_scenarios_accounted_for": true,
+  "test_evaluation_started": true,
+  "verified_pair_groups": 500,
+  "solver_status_counts": {
+    "OPTIMAL": 459,
+    "FEASIBLE": 41
+  },
+  "pairing_definition": "Shared cases/order/groups/seed/bundle/expert parameters/observations/capacities; assignments need not match",
+  "baseline_exceptions": "WorkerRates intentionally changes error estimator, not observations; FR changes automated decision rule",
+  "evidence_sha256": "4cd60d8746ff143f46c82727fae0c1d6b54dce4f7578e5bee583d7e57665bdf4"
+}

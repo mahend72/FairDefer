@@ -1,0 +1,322 @@
+%%%% ijcai19-multiauthor.tex
+
+\typeout{IJCAI-19 Multiple authors example}
+
+% These are the instructions for authors for IJCAI-19.
+
+\documentclass{article}
+\pdfpagewidth=8.5in
+\pdfpageheight=11in
+% The file ijcai19.sty is NOT the same than previous years'
+\usepackage{ijcai19}
+
+% Use the postscript times font!
+\usepackage{times}
+\usepackage{soul}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage[small]{caption}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\urlstyle{same}
+\usepackage{amsmath,amssymb}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{listings}
+\usepackage{multirow}
+\usepackage{natbib}
+
+\title{\textsc{FairDefer}: Fairness-Aware Defer-and-Route with Multi-Level Constraints}
+
+%\author{
+%Mahender Kumar$^1$\footnote{Contact Author}\and
+%Ruby Rani $^2$ \and
+%Gregory Epiphaniou$^1$\and
+%Carsten Maple$^{1,3}$\\
+%\affiliations
+%$^1$WMG, University of Warwick, UK\\
+%$^2$NewCastle University, UK\\
+%$^3$The Alan Turing Institute\\
+%\emails
+%\{Mahender.Kumar, Gregory.Epiphaniou, CM\}@Warwick.ac.uk,
+%Ruby.Rani@newcastel.ac.uk
+%}
+
+\input{results/baf_corrected/submission/facts.tex}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Fairness-aware human--AI routing must allocate shared expert capacity while ground-truth labels are unavailable. FairDefer formulates alert handling as a batchwise cost-sensitive assignment with heterogeneous workers, capacity limits, expected equal-opportunity constraints and routing safeguards. We evaluate the frozen pipeline on a held-out temporal period of BAF using simulated experts and two pre-specified EO settings. Relative to capacity-only DeCCaF, these settings lower mean realised EO in \FDEOLowerTight{} and \FDEOLowerLoose{} of six operating regimes and lower deferral disparity in all six; realised cost disparity and consultation concentration have mixed outcomes. Expected EO is weakly or negatively correlated with realised EO within the evaluated batch strata, despite aggregate EO improvements. Measured solver behaviour includes nonoptimal incumbents and UNKNOWN outcomes. The findings support dimension-specific fairness--utility analysis rather than uniform fairness or deployment-assurance claims.
+\end{abstract}
+
+\section{Introduction}
+
+Machine learning systems are increasingly deployed in high-stakes screening and triage tasks such as fraud detection, risk scoring, and compliance monitoring. In these settings, fully automated decision-making is often inappropriate: errors have asymmetric costs, edge cases require contextual judgment, and organisations must satisfy operational and governance requirements. Consequently, many real deployments follow an \emph{alert--review} workflow in which an upstream model filters a large stream and forwards a limited subset of alerts to downstream decision-makers under constrained review capacity \citep{leitao2022l2d,keswani2022closed}.
+
+A standard paradigm for combining human and model strengths is \emph{learning to defer}, where a model chooses whether to predict or delegate an instance to a human expert \citep{madras2018predict,mozannar2020consistent}. However, much of the deferral literature assumes a single (or homogeneous) expert and makes \emph{pointwise} defer-or-predict decisions, with limited treatment of operational constraints. Real review teams are instead \emph{heterogeneous} (analysts differ in accuracy, domain expertise, and decision thresholds), \emph{capacity-limited} (per shift/day throughput constraints), and \emph{dynamic} (availability varies across batches). These properties fundamentally couple routing decisions: allocating one case to an expert reduces their capacity for others, and myopic instance-level deferral can overload high-performing reviewers, induce spillover to weaker decision-makers, and create unstable system behaviour across batches.
+
+From a \emph{human-centred AI} perspective, routing is more than a technical allocation step. Routing decisions shape analyst workload and fatigue, determine which customers receive manual scrutiny, and can concentrate particular demographic groups on specific reviewers or vendors---creating allocative and procedural harms even when the upstream classifier appears fair in isolation. Fairness therefore becomes an \emph{end-to-end} property of the human--AI pipeline: disparities can arise through unequal deferral rates, group-specific capacity saturation, or concentration of protected groups on particular reviewers \citep{hardt2016equality,madras2018predict,leitao2022l2d}. Addressing these effects requires methods that are operationally feasible \emph{and} provide auditable, policy-aligned controls over both outcomes and routing behaviour.
+
+\paragraph{Problem setting.}
+We consider a batchwise alert--review workflow. For each batch of alerted cases, a router must assign every alert to exactly one decision-maker: either an automated model or one of several human experts. Each human expert has limited batch capacity, experts are heterogeneous in performance, and each case belongs to a protected group (e.g., age bin). Our objective is to compute a \emph{single batch-level routing plan} that minimises expected cost-sensitive error while enforcing fairness constraints across groups. A key challenge is that ground-truth labels are unavailable at routing time; fairness must therefore be enforced using \emph{expected} quantities derived from calibrated risk estimates and models of expert error behaviour.
+
+\paragraph{Our approach.}
+We propose \textsc{FairDefer}, a fairness-aware defer-and-route framework that formulates routing as a \emph{batchwise global assignment} problem. For each incoming batch, \textsc{FairDefer} assigns every alert to exactly one worker (the model or a specific expert) to minimise expected cost under per-expert capacity constraints. To support human-centred governance requirements, \textsc{FairDefer} enforces \emph{multi-level fairness constraints} during routing: (i) \emph{equal opportunity in expectation} (TPR parity) to reduce outcome disparities, and routing safeguards such as (ii) \emph{deferral-rate parity} to prevent one group from being disproportionately deferred to manual review, and (iii) \emph{group-to-expert routing caps} to avoid concentrating a protected group on a single reviewer. When strict constraints are infeasible (e.g., small group sizes or tight capacities), \textsc{FairDefer} introduces nonnegative slack variables and penalises violations in the objective, yielding a controlled and transparent fairness--utility trade-off.
+\paragraph{Contributions.}
+We make three main contributions:
+(1) We formalise human--AI alert handling as a \emph{batchwise assignment} problem with heterogeneous, capacity-limited experts, capturing key operational realities of deployed review pipelines.
+(2) We introduce a \emph{system-level} fairness layer for routing, combining EO-in-expectation with routing safeguards (deferral parity and consultation concentration caps) and stabilisers for small groups.
+(3) We provide a practical CP-SAT (OR-Tools) implementation with slack-softened constraints that records slack, rounding discrepancies and solver outcomes under operational budgets \citep{perron2023ortool}, and we evaluate the resulting fairness--utility trade-offs on the BAF fraud setting under temporal drift.
+
+
+
+\section{Related Work}
+\label{Sec2:}
+\paragraph{Learning to defer and selective prediction.}
+Learning-to-defer (L2D) studies human--AI collaboration where a model may abstain and hand off a subset of instances to a (costly) expert in order to optimise an accuracy--cost trade-off. Recent work has highlighted that the training objective for deferral can materially affect both calibration and deferral behaviour, and proposed alternatives such as post-hoc training of the deferral policy on top of a fixed base model \citep{narasimhan2022posthoc}. Very recent work even questions whether deferral must be learned at all, proposing training-free deferral rules under certain conditions \citep{zhao2025noneed}. In parallel, uncertainty-aware collaboration systems analyse how model confidence and expert quality should drive hand-offs and evaluation \citep{uncertaintyaware2024collab}.
+
+
+\paragraph{Multi-expert deferral and workload constraints.}
+Most classical L2D formulations assume a single expert (or an oracle) and/or ignore operational constraints such as per-expert throughput limits, which are central in real alert--review pipelines. A closely related recent line extends deferral to \emph{multiple} experts and explicitly models \emph{workload constraints}, showing that capacity limitations change the optimal defer-and-route policy and require joint allocation rather than independent per-instance decisions \citep{pfrommer2024workload}. \textsc{FairDefer} builds on this operationally grounded setting but targets a different objective: we incorporate \emph{system-level fairness constraints} that couple assignments across protected groups, rather than focusing only on cost/accuracy under capacity.
+
+\paragraph{Benchmarks and datasets for deferral.}
+The need for both ground-truth labels and reliable expert predictions often hinders evaluation in L2D. To address this, new benchmark resources have been proposed to standardise evaluation across tasks and expert regimes, including an upgraded dataset and benchmarking framework for learning to defer in human--AI decision-making \citep{alves2025benchmark}.
+
+\paragraph{Fairness in deferral and human--AI pipelines.}
+Fairness work typically targets a single classifier’s predictions, whereas fairness in human--AI pipelines depends on \emph{who gets deferred} and \emph{to whom}. Prior work has shown that deferral itself can be used as a mechanism to improve fairness (e.g., by deferring instances for which the model is likely to be unfair), motivating fairness-aware L2D objectives \citep{madras2018predict}. However, these approaches usually do not model \emph{multiple heterogeneous experts} with \emph{hard capacity constraints} and do not enforce fairness at the level of an \emph{end-to-end routing plan}. \textsc{FairDefer} addresses this gap by imposing equal-opportunity constraints (TPR parity) \emph{in expectation} along with routing safeguards (deferral-rate parity, concentration caps, and optional cost parity) inside a global assignment.
+
+\paragraph{Global routing and optimisation-based orchestration.}
+Operational alert handling resembles constrained assignment/triage: decisions are coupled by shared expert capacities and by group-level fairness metrics computed over the entire batch. As a result, pointwise (local) defer-or-predict rules can be infeasible or unfair even when each component is well-calibrated. This motivates \textsc{FairDefer}’s batchwise global optimisation formulation, where feasibility and fairness are enforced jointly within one routing solve per batch.
+
+
+\section{FairDefer: Fairness-Aware Learning to Defer with Multi-Level Constraints}
+\label{sec:fairdefer}
+
+\subsection{Problem Formulation}
+\label{subsec:setup_fairdefer}
+
+We observe a stream $\{(x_j,y_j)\}_{j=1}^{N_{\mathrm{all}}}$ with $x_j\in\mathcal{X}$ and $y_j\in\{0,1\}$ ($y=1$ positive/fraud). An alerting model outputs $s(x)\in[0,1]$ and flags
+\begin{equation}
+\mathcal{A}=\{j\in\{1,\dots,N_{\mathrm{all}}\}: s(x_j)\ge\tau\},\qquad N=|\mathcal{A}|.
+\label{eq:alert_set_ijcai}
+\end{equation}
+Downstream decision-makers are $\mathcal{W}=\{0,1,\dots,J\}$, where $0$ denotes the automated model and $i\in\{1,\dots,J\}$ denote human experts.
+
+\paragraph{Batches, capacities, and groups.}
+Each alerted case $j\in\mathcal{A}$ belongs to a batch $b(j)\in\{1,\dots,B\}$ and a protected group $g(j)\in\mathcal{G}$. For batch $b$, let
+$\mathcal{A}^{(b)}=\{j\in\mathcal{A}: b(j)=b\}$ with $N^{(b)}=|\mathcal{A}^{(b)}|$,
+and for group $g$ within batch $b$ let
+$\mathcal{A}^{(b)}_g=\{j\in\mathcal{A}^{(b)}: g(j)=g\}$ with $N^{(b)}_g=|\mathcal{A}^{(b)}_g|$.
+Each human expert $i\in\{1,\dots,J\}$ has per-batch capacity $H_{b,i}\in\mathbb{Z}_{\ge 0}$ (worker $0$ is unconstrained or given a large capacity).
+
+\subsection{Cost-Sensitive Prediction Models}
+\label{subsec:models_fairdefer}
+FairDefer uses calibrated probabilities to (i) compute expected assignment costs and (ii) enforce equal-opportunity constraints \emph{in expectation} at routing time.
+
+\paragraph{Risk model.}
+For each alert $j$, a probabilistic classifier outputs $\hat p_j \approx \Pr(y=1\mid x_j)$. We use asymmetric costs $c_{\mathrm{FN}}=1$ and $c_{\mathrm{FP}}=\lambda$, and train with cost-weighted log-loss using
+\begin{equation}
+w_j=\mathbb{I}[y_j=1]+\lambda\,\mathbb{I}[y_j=0],
+\label{eq:cost_weights}
+\end{equation}
+so false-positive errors carry $\lambda$ times the false-negative cost.
+
+\paragraph{Worker error models.}
+For each decision-maker $i\in\mathcal{W}=\{0,1,\dots,J\}$ and case $j$, we estimate instance-conditional error-type probabilities
+
+\begin{align}
+\hat e^{\mathrm{FN}}_{i,j} &:= \Pr\!\big(\hat y_i(x_j)=0 \mid y=1,x_j\big),\\
+\hat e^{\mathrm{FP}}_{i,j} &:= \Pr\!\big(\hat y_i(x_j)=1 \mid y=0,x_j\big).
+\end{align}
+
+equivalently $\hat t_{i,j}=1-\hat e^{\mathrm{FN}}_{i,j}$ and $\hat f_{i,j}=\hat e^{\mathrm{FP}}_{i,j}$.
+
+
+\paragraph{Restricted labels (single observed expert).}
+In the synthetic restricted-label environment, each training case $j$ has one observed simulated expert decision, denoted $o(j)\in\{1,\dots,J\}$. To model how different experts make mistakes, we train two probability models that take the case features $x_j$ and the expert identity as input: one predicts the chance the expert misses a true positive (FN) using cases with $y_j=1$, and the other predicts the chance the expert incorrectly flags a true negative (FP) using cases with $y_j=0$ (with reweighting to handle rare errors). At test time, we can query these models for any candidate decision-maker $i\in\mathcal{W}$ to estimate $\hat e^{\mathrm{FN}}_{i,j}$ and $\hat e^{\mathrm{FP}}_{i,j}$; for $i=0$ these probabilities come from the automated model.
+
+\paragraph{Expected assignment cost.}
+Given $\hat p_j$ and worker-specific error probabilities, the expected cost of assigning case $j$ to worker $i$ is
+
+\begin{equation}
+\ell_{i,j}(\lambda)=\hat p_j\,\hat e^{\mathrm{FN}}_{i,j} + (1-\hat p_j)\,\lambda\,\hat e^{\mathrm{FP}}_{i,j},
+\label{eq:assign_cost_exact}
+\end{equation}
+
+which corresponds to the expected false-negative cost (incurred with probability $\hat p_j$) plus the expected false-positive cost (incurred with probability $1-\hat p_j$ and scaled by $\lambda$). These per-worker costs form the objective coefficients used in the batchwise global assignment in Section~\ref{subsec:cp_formulation_fairdefer}.
+
+\subsection{Fairness-Constrained Global Assignment}
+\label{subsec:cp_formulation_fairdefer}
+
+FairDefer computes routing decisions \emph{per batch} by solving a binary global assignment problem.
+For batch $b$ with alerts $\mathcal{A}^{(b)}$, we assign each case $j\in\mathcal{A}^{(b)}$ to exactly one worker $i\in\mathcal{W}=\{0,1,\dots,J\}$, where $0$ denotes the automated model and $1..J$ denote human experts. Let $a_{i,j}\in\{0,1\}$ indicate whether case $j$ is routed to worker $i$. Deferral is implicit: $d_j:=1-a_{0,j}$ equals $1$ iff $j$ is routed to a human.
+
+\paragraph{Operational constraints.}
+We enforce two operational requirements. First, \textbf{C(1) unique assignment} ensures that every alert $j\in\mathcal{A}^{(b)}$ is routed to exactly one decision-maker, i.e., $\sum_{i\in\mathcal{W}} a_{i,j}=1$. Second, \textbf{(C2) human capacity} limits each expert $i\in\{1,\dots,J\}$ to at most $H_{b,i}$ assigned cases within batch $b$, i.e., $\sum_{j\in\mathcal{A}^{(b)}} a_{i,j}\le H_{b,i}$, while the automated worker $0$ is treated as unconstrained (or given a sufficiently large capacity).
+
+
+\paragraph{Fairness constraints (in expectation).}
+Since ground-truth labels are unavailable at routing time, we impose fairness using expected quantities derived from calibrated risks $\hat p_j$ and worker hit probabilities $\hat t_{i,j}$. For each group $g$, we estimate its expected positive mass in batch $b$ as $\widehat{P}^{(b)}_g=\sum_{j\in\mathcal{A}^{(b)}_g}\hat p_j$ and its expected true positives under an assignment as $\widehat{\mathrm{TP}}^{(b)}_g=\sum_{j\in\mathcal{A}^{(b)}_g}\hat p_j\sum_{i\in\mathcal{W}} a_{i,j}\hat t_{i,j}$, yielding the expected true-positive rate $\widehat{\mathrm{TPR}}^{(b)}_g=\widehat{\mathrm{TP}}^{(b)}_g/\widetilde{P}^{(b)}_g$ with a denominator floor $\widetilde{P}^{(b)}_g=\max(\widehat{P}^{(b)}_g,\delta)$ to stabilize ratios for small groups. 
+
+\begin{itemize}
+\item \textbf{(F0) Equal opportunity (TPR parity) in expectation.}
+We enforce equal opportunity by requiring the expected true-positive rates of any two eligible groups to be close:
+$|\widehat{\mathrm{TPR}}^{(b)}_g-\widehat{\mathrm{TPR}}^{(b)}_{g'}|\le \epsilon_{\mathrm{EO}}$ for all $(g,g')\in\mathcal{E}^{(b)}$, where eligibility means both groups have sufficient expected positive mass (at least $m$). We implement this absolute-difference constraint as linear inequalities via cross-multiplication. Interpreting this proxy requires accurate group-conditional risks and worker-error estimates and attention to distribution shift. It does not provide a finite-sample guarantee on realised TPR gaps. We evaluate its batchwise predictive reliability separately from average realised-EO differences in Section~\ref{sec:eo_reliability_short}.
+
+\item \textbf{(F1) Deferral-rate parity.}
+Let $d_j=1-a_{0,j}$ indicate whether case $j$ is deferred to a human (rather than handled by the automated worker). We require each group’s deferral rate $\bar d^{(b)}_g=\frac{1}{N^{(b)}_g}\sum_{j\in\mathcal{A}^{(b)}_g} d_j$ to be close to the batch-average deferral rate $\bar d^{(b)}=\frac{1}{N^{(b)}}\sum_{j\in\mathcal{A}^{(b)}} d_j$, up to tolerance $\epsilon_{\mathrm{def}}$, i.e., $|\bar d^{(b)}_g-\bar d^{(b)}|\le \epsilon_{\mathrm{def}}$.
+
+
+\item \textbf{(F2) Group-to-Expert Routing Caps.}
+To avoid over-reliance on a single expert for any protected group, we cap the fraction of group-$g$ cases assigned to any expert $i\ge 1$ by enforcing $\sum_{j\in\mathcal{A}^{(b)}_g} a_{i,j}\le \alpha_{\mathrm{consult}}N^{(b)}_g$ for all groups $g$ and experts $i$. This routing safeguard prevents “expert dominance” for a particular group within a batch.
+
+\item \textbf{(F3) Average assignment-cost parity.}
+Optionally, we also enforce parity in \emph{expected assignment cost} across groups. Let $\mathrm{Cost}^{(b)}=\sum_{j\in\mathcal{A}^{(b)}}\sum_{i\in\mathcal{W}}\ell_{i,j}a_{i,j}$ denote the total expected cost in batch $b$, and $\mathrm{Cost}^{(b)}_g=\sum_{j\in\mathcal{A}^{(b)}_g}\sum_{i\in\mathcal{W}}\ell_{i,j}a_{i,j}$ the corresponding total for group $g$. We require the group-average cost to be close to the batch-average cost, i.e.,
+$\left|\mathrm{Cost}^{(b)}_g/N^{(b)}_g-\mathrm{Cost}^{(b)}/N^{(b)}\right|\le \epsilon_{\mathrm{cost}}C_{\mathrm{ref}}$,
+where $C_{\mathrm{ref}}$ is a fixed reference cost scale (chosen per scenario) that makes $\epsilon_{\mathrm{cost}}$ unitless. As in (F1), this absolute-difference constraint can be expressed as two linear inequalities via cross-multiplication:
+$N^{(b)}\mathrm{Cost}^{(b)}_g-N^{(b)}_g\mathrm{Cost}^{(b)}\le \epsilon_{\mathrm{cost}}C_{\mathrm{ref}}N^{(b)}N^{(b)}_g$
+and its negation.
+\end{itemize}
+
+
+\paragraph{Slack-softened objective.}
+In some batches, strict fairness constraints may be impossible to satisfy (e.g., when protected groups are small or human capacities are tight). To relax fairness restrictions, we optionally \emph{soften} the fairness constraints (F0)/(F1)/(F3) by introducing nonnegative slack variables $s$ that allow limited violations. We then penalize these violations in the objective, solving
+\begin{equation}
+\min_{a,s}\ \sum_{j\in\mathcal{A}^{(b)}}\sum_{i\in\mathcal{W}} \ell_{i,j}a_{i,j}
++ \rho_{\mathrm{EO}}\|s^{\mathrm{EO}}\|_1
++ \rho_{\mathrm{def}}\|s^{\mathrm{def}}\|_1
++ \rho_{\mathrm{cost}}\|s^{\mathrm{cost}}\|_1,
+\label{eq:objective_slack_ijcai}
+\end{equation}
+subject to (C1)--(C2) and the chosen fairness constraints. Larger weights
+$\rho_{\mathrm{EO}},\rho_{\mathrm{def}},\rho_{\mathrm{cost}}$ enforce stricter fairness by making constraint violations more expensive.
+
+\paragraph{Implementation (CP-SAT).}
+We solve the batch assignment problem using the CP-SAT solver, which requires integer coefficients. Therefore, we convert all real-valued quantities used in the objective and constraints (e.g., expected costs $\ell_{i,j}$ and expected true-positive contributions $\hat p_j\hat t_{i,j}$) into integers by multiplying them by a fixed scale factor $S$ (e.g., $10^4$) and rounding. Rounding bounds the coefficient approximation but can create ties and continuous-tolerance exceedances, which are recorded rather than treated as exact fairness satisfaction.
+
+\subsection{Orchestration: Alerting + Fairness-Constrained Defer-and-Route}
+\label{subsec:orchestration_fairdefer}
+
+At inference time, \textsc{FairDefer} follows a two-stage orchestration pipeline. 
+\textbf{Stage 1 (alerting).} An upstream triage model $s(\cdot)$ screens incoming instances and flags alerts
+$\mathcal{A}=\{j: s(x_j)\ge \tau\}$, which are grouped into operational batches via $b(j)\in\{1,\dots,B\}$, producing
+$\mathcal{A}^{(b)}=\{j\in\mathcal{A}: b(j)=b\}$.
+
+\textbf{Stage 2 (fair defer-and-route).} For each batch $b$, we compute the expected cost of assigning alert $j$ to worker
+$i\in\mathcal{W}$ using a calibrated risk estimate $\hat p_j\approx \Pr(y=1\mid x_j)$ and worker error models:
+$\ell_{i,j}(\lambda)=\hat p_j\,\hat e^{\mathrm{FN}}_{i,j}+(1-\hat p_j)\lambda\,\hat e^{\mathrm{FP}}_{i,j}$.
+We then solve a single batch-level optimization over binary assignments $a_{i,j}\in\{0,1\}$ (deferral $d_j=1-a_{0,j}$),
+minimizing total expected cost subject to capacity and fairness constraints.
+
+The alert score $s(\cdot)$ is designed for high-recall screening and workload control and need not be calibrated, whereas $\hat p(\cdot)$ provides calibrated probabilities required to compute expected costs and enforce EO-in-expectation. When the alerting model already outputs calibrated probabilities, we simply set $s(x)=\hat p(x)$.
+
+
+\subsection{Why Global Optimization}
+\label{subsec:discussion_fairdefer}
+
+FairDefer uses batchwise global optimization because both \emph{feasibility} and \emph{fairness} couple decisions across alerts. 
+First, expert capacities are shared constraints,
+$\sum_{j\in\mathcal{A}^{(b)}} a_{i,j}\le H_{b,i}$ for $i=1,\dots,J$,
+so myopic per-alert routing can quickly saturate high-performing experts and force later cases onto weaker workers, degrading overall utility.
+
+Second, fairness constraints are defined on \emph{batch-level group aggregates}. For example, EO-in-expectation depends on group totals such as
+$\widehat{\mathrm{TP}}^{(b)}_g$ and $\widehat{\mathrm{P}}^{(b)}_g$, and requires
+$|\widehat{\mathrm{TPR}}^{(b)}_g-\widehat{\mathrm{TPR}}^{(b)}_{g'}|\le \epsilon_{\mathrm{EO}}$.
+Since changing the assignment of even a single case can alter these aggregates, fairness cannot be guaranteed by pointwise rules that ignore global interactions.
+
+Therefore, \textsc{FairDefer} solves a single integrated assignment per batch to jointly satisfy capacity constraints and fairness objectives. When strict constraints are infeasible (e.g., small groups or tight capacities), slack-softened constraints relax selected fairness restrictions and quantify their slack. A time-limited search may still return no feasible incumbent; such outcomes are retained as unavailable results, not silently rerun.
+
+
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+\label{sec:exp_setup}
+
+\textbf{Dataset.} We use BAF Base v2, a synthetic bank-account application dataset derived from a real fraud-detection setting \citep{jesus2022turning}. It contains \FDDatasetCases{} cases, including \FDDatasetFrauds{} positives. The held-out month contains \FDTestCases{} cases and \FDTestFrauds{} frauds (\FDTestPrevalence{}\%). Features include applicant, application, velocity and device signals. Data checksum, monthly counts and group distributions are retained in the submission evidence.
+
+\textbf{Alert-review pipeline.} Six pre-specified regimes cross nominal $ar\in\{.05,.15\}$ with $\lambda\in\{.0114,.057,.285\}$ and $c_{\mathrm{FN}}=1$. For each trial/model, a numerical score threshold is the $(1-ar)$ quantile on the month-6 selection partition, with ties included. It is frozen for month 7, not adjusted to impose a test quota. Realised held-out alert rates range from \FDAlertLowMin{}\% to \FDAlertLowMax{}\% for nominal .05 and \FDAlertHighMin{}\% to \FDAlertHighMax{}\% for nominal .15. Per-trial thresholds, alerted counts, fraud counts and prevalence are retained. Main batches have at most $N_b=1000$ alerts, including a smaller final batch, and $J=25$ simulated experts plus the automated worker.
+
+\textbf{Groups and capacity.} Primary age groups are $<50$ and $\geq50$. The fixed stress grouping is a case-keyed Bernoulli draw with probability $0.03+0.20\,\mathbb{I}[\mathrm{age}\geq50]+0.08\,\mathbb{I}[\mathrm{income}<0.3]$. Total human capacity is $\lfloor N_bJ/(J+1)\rfloor$. Balanced capacities normalize Uniform$(.75,1.25)$ weights; skewed capacities normalize LogNormal$(0,1)$ weights to the same total, using largest remainders for integer allocation. The automated worker is unconstrained. EO eligibility uses expected positive mass $m=5$ and floor $\delta=1$; no additional sensitivity to these constants is claimed.
+
+\subsection{Baselines}
+All methods share the same alerted cases, simulated experts and observations, estimated worker errors, batches, groups and capacities within a paired trial/regime. OC uses the downstream classifier only; FR rejects every alert (positive decision). Random samples uniformly from workers with remaining capacity, including automation. The operational comparator labelled OvA greedily chooses the lowest estimated-cost available worker, with capacity fallback; it does not reproduce the surrogate-training algorithm of \citet{verma2023defermulti}. DeCCaF uses the same global assignment machinery with fairness disabled. WorkerRates changes only human error estimates to per-worker constants estimated from the same restricted training observations. These are implementations under a common frozen environment, not claims of reproducing each source paper's original empirical setup.
+
+\subsection{Training and Evaluation Protocol}
+\label{sec:protocol}
+
+\textbf{Temporal split.} BAF contains months 0--7. We use months 0--3 to train the upstream alert/risk model, months 4--5 to train the downstream automated worker and human-expertise models, month 6 for validation, and month 7 exclusively for final held-out evaluation. The frozen upstream model constructs the alerted training population in months 4--5 without being retrained on those months. Each model's preprocessing and categorical encoders are fitted only on its corresponding training data. Month 6 alone supplies hyperparameter tuning, calibration and operating-threshold selection; the fairness settings and sensitivity grids are specified before test evaluation. All models, thresholds, seeds and experiment configurations are frozen before final performance evaluation. Month-7 labels were parsed by the loader for validity checks, but excluded from all audited fitting, calibration, tuning, threshold, fairness-parameter and configuration-selection procedures. Each predeclared scenario is evaluated once; cached evaluation artifacts are reused for reporting and resumption, without selecting or refitting models using test outcomes.
+
+\textbf{Synthetic experts and capacities.} BAF has no real multi-expert labels. Synthetic FN/FP probabilities use logistic models over six standardized features: age, income, credit-risk score, name/email similarity, velocity and session length. Downstream-training statistics alone define standardization. Gaussian expert draws define heterogeneous intercepts, feature coefficients and opposing FN/FP threshold tendencies; keyed draws by case and expert make simulated decisions invariant to query order. One uniformly selected expert supplies each training observation. The router receives learned error estimates, not the simulator's true error rates, labels or realised test decisions. Exact generation parameters and trial seeds are stored with the frozen models.
+
+\subsection{Evaluation Metrics}
+\label{sec:metrics}
+
+We evaluate utility and fairness on the alerted population; full-stream cost is retained separately. \textbf{Utility} is the realized cost per 100 alerts under asymmetric costs, computed from the \emph{final} decision $\hat y$ (made by either the classifier or a routed expert):
+\begin{equation}
+\mathrm{Cost}/100
+=
+100\cdot \frac{1}{N}\sum_{i=1}^{N}
+\Big(
+\lambda\,\mathbb{I}[y_i=0 \wedge \hat y_i=1]
++
+\mathbb{I}[y_i=1 \wedge \hat y_i=0]
+\Big).
+\label{eq:cost_per100_metric}
+\end{equation}
+\textbf{Outcome fairness} is measured via \emph{equal opportunity} on test labels: for each group $g$, $\mathrm{TPR}(g)=\Pr(\hat y=1\mid y=1,g)$ and we report the gap
+\begin{equation}
+\Delta_{\mathrm{EO}}=\max_{g,g'}\left|\mathrm{TPR}(g)-\mathrm{TPR}(g')\right|.
+\label{eq:eo_gap_metric}
+\end{equation}
+We additionally report \textbf{routing-level safeguards}. Let $D_i=\mathbb{I}[\text{case $i$ is deferred to a human}]$ and $C_i=\lambda\,\mathbb{I}[y_i=0\wedge \hat y_i=1]+\mathbb{I}[y_i=1\wedge \hat y_i=0]$ denote per-instance deferral and realized cost. Then $\mathrm{DefRate}(g)=\mathbb{E}[D_i\mid g_i=g]$ and $\mathrm{Cost}(g)=\mathbb{E}[C_i\mid g_i=g]$, and we summarize disparities by
+
+\begin{align}
+\Delta_{\mathrm{def}}=\max_{g,g'}\left|\mathrm{DefRate}(g)-\mathrm{DefRate}(g')\right|, \\
+\Delta_{\mathrm{cost}}=\max_{g,g'}\left|\mathrm{Cost}(g)-\mathrm{Cost}(g')\right|.
+\label{eq:routing_disparities}
+\end{align}
+
+To quantify \textbf{expert concentration}, let $n_{g,i}$ be the number of group-$g$ cases assigned to expert $i\ge 1$ and $n_g=\sum_{i\ge 1} n_{g,i}$; we report
+
+\begin{equation}
+\Delta_{\mathrm{conc}}=\max_{g}\max_{i\ge 1}\frac{n_{g,i}}{n_g}.
+\label{eq:conc_metric}
+\end{equation}
+
+Finally, to assess the \textbf{reliability of EO-in-expectation}, we report group-wise calibration of the risk estimates $\hat p(x)$ (ECE and Brier score by group) and the agreement between expected and realized EO gaps across batches, summarized by correlation (Pearson/Spearman) and a scatter plot of $\widehat{\Delta\mathrm{EO}}^{(b)}$ vs.\ $\Delta\mathrm{EO}^{(b)}$.
+
+
+
+
+\subsection{Implementation Details}
+\label{sec:impl}
+
+\textbf{Predictive models.}
+We use LightGBM~\citep{ke2017lightgbm} for the upstream alert/risk model, the separate automated worker $h$, and the human-expertise models. The upstream model is fitted on months 0--3 and supplies $\hat p(x)$; the automated worker is fitted on months 4--5. Both use cost-weighted log-loss (Eq.~\eqref{eq:cost_weights}). We correct the class-weight-induced odds shift and fit an unweighted sigmoid calibrator using month 6, rather than treating weighted scores as calibrated posterior probabilities. Month 6 is split deterministically into disjoint selection and calibration halves. To estimate worker-dependent error rates, we train two LightGBM models on alerted training cases from months 4--5, conditioned on worker identity (categorical feature): \textsc{HEM-FN} on $y{=}1$ cases with target $\mathbb{I}[\hat y_{o(j)}(x_j)=0]$ to predict $\hat e^{FN}_{i,j}$, and \textsc{HEM-FP} on $y{=}0$ cases with target $\mathbb{I}[\hat y_{o(j)}(x_j)=1]$ to predict $\hat e^{FP}_{i,j}$. At inference, we query the human models for workers $i\geq1$; for the deterministic automated worker, $\hat e^{FN}_{0,j}=1-h(x_j)$ and $\hat e^{FP}_{0,j}=h(x_j)$. Hyperparameters are tuned only on the selection half of month 6 with Optuna~\citep{akiba2019optuna}, minimizing weighted log-loss. The upstream model is never refitted on downstream or test cases.
+
+\textbf{Preprocessing and leakage control.}
+Each model's numerical-median and categorical encoders use its own training partition and exclude the label and month fields. Unseen categories are treated as missing. Expert standardization uses downstream training data. The retrospective artifact/code audit verifies fitting and selection exclusions; it is not evidence that raw test labels were literally inaccessible.
+
+\textbf{Batchwise routing solver.}
+For each batch $b$, we compute expected assignment costs $\ell_{i,j}$ (Eq.~\eqref{eq:assign_cost_exact}) and solve the fairness- and capacity-constrained assignment using OR-Tools CP-SAT~\citep{perron2023ortool}. Since CP-SAT requires integers, we scale and round all real-valued coefficients by a factor $S$ (Sec.~\ref{subsec:cp_formulation_fairdefer}). We use $S=10^4$, one search worker and a 300\,s limit per batch. Main FairDefer uses $\epsilon_{\mathrm{EO}}\in\{.02,.05\}$, $\epsilon_{\mathrm{def}}=.02$, and $\alpha_{\mathrm{consult}}=.7$, with optional cost parity disabled; all enabled slack penalties are $\rho=100$. The ablation uses $\epsilon_{\mathrm{cost}}=.02$ where applicable and disables EO. A feasible incumbent is returned when available; UNKNOWN without an incumbent makes the full-trial metrics unavailable. Wall-clock-limited outcomes need not be bitwise identical across hardware.
+
+\textbf{Reproducibility.}
+The root seed is 20260924 with 25 purpose-derived trial seeds. Trials vary model/Optuna seeds, the month-6 partition, expert characteristics and restricted observations, groups where synthetic, batch permutation, capacities, random routing and solver search on the fixed BAF examples. All selected hyperparameters, model/config/source hashes and package versions are retained. Optuna uses 20 trials per model; the frozen search covers 60--200 trees, 7/15/31 leaves, learning rate .025--.15, minimum leaf size 20--100 and L2 penalty .01--10. Uncertainty is mean $\pm t_{.975,n-1}s/\sqrt n$ over available finite trial values, with planned/available counts explicit. These intervals do not represent independent-dataset sampling uncertainty.
+
+\textbf{Submission scope.} A timestamped deadline amendment excludes the entire unexecuted broad Pareto sweep. Main, ablation, group/capacity sensitivity, EO/calibration validation and the complete scalability grid are included without changing their definitions. The separate submission evidence manifest does not claim completion of the original full study. Empirical tables and prose facts are generated from sealed artifacts; no held-out result guided tuning or configuration selection.
+
+
+
+
+\input{results/baf_corrected/submission/results.tex}
+
+\bibliographystyle{named}
+\bibliography{ijcai19}
+
+\end{document}
+

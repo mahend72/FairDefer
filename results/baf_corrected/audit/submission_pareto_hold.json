@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-10-02T21:12:20.411532+00:00",
+  "evaluation_started": false,
+  "interpretation": "Operational entrypoint hold, not a solver failure or Pareto result",
+  "reason": "9,750 evaluations; approximately 34 compute days versus five-day deadline; zero results observed",
+  "scope_decision_sha256": "ed19d598ac4180d6989c6c857fddd8cee4a067550c75b4d84e273fd68793c93e",
+  "stage_command": "pareto",
+  "state": "PARKED_BEFORE_EXCLUDED_EXPERIMENT"
+}

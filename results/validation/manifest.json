@@ -1,0 +1,123 @@
+{
+  "config": {
+    "protocol": "synthetic_fixture_only",
+    "dataset_kind": "toy",
+    "data": "results/validation/TOY_NOT_BAF.csv",
+    "output": "results/validation",
+    "splits": {
+      "alert": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "downstream": [
+        4,
+        5,
+        6
+      ],
+      "validation": [
+        7
+      ],
+      "test": [
+        8
+      ]
+    },
+    "seed": 20260924,
+    "trials": 2,
+    "alert_rates": [
+      0.15
+    ],
+    "lambdas": [
+      0.057
+    ],
+    "batch_size": 50,
+    "experts": 3,
+    "capacity_regimes": [
+      "balanced",
+      "skewed"
+    ],
+    "groupings": [
+      "age",
+      "synthetic"
+    ],
+    "age_cutoff": 50,
+    "restricted_labels": true,
+    "optuna_trials": 1,
+    "model_threads": 1,
+    "solver": {
+      "time_limit": 20,
+      "workers": 1,
+      "scale": 10000
+    },
+    "fairness": {
+      "eo": 0.05,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 1,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "pareto": {
+      "deferral": [
+        0,
+        0.1
+      ],
+      "cost": [
+        0,
+        0.1
+      ],
+      "concentration": [
+        0.5,
+        1.0
+      ]
+    },
+    "scalability": {
+      "batch_sizes": [
+        50
+      ],
+      "experts": [
+        3
+      ]
+    }
+  },
+  "data_sha256": "ad77ca4c1cc2f547f9b10df4b938ce71bae95c97255042c24cdd32195d52ccf2",
+  "source_sha256": {
+    "src/fairdefer/__init__.py": "cfde200207695d2b94ef01af2835dcfb5518ae4223dd07cf794fa16e4507c4ea",
+    "src/fairdefer/baselines.py": "5c0674720ec28ed3a0bcef1b7d8959213871676d540320c14a6395e0e20342d9",
+    "src/fairdefer/data.py": "80a00628af5d80e89d13a1d8114b0f96d01a0b17ee3d7670604212bf34085b13",
+    "src/fairdefer/experiments.py": "9941b137a0791d66a3dd5d0ff31d99300985b65f7b83d4a0a8bf09d41707a8ab",
+    "src/fairdefer/experts.py": "cfbc3609380c4b605d0bb64f2bdc6d60ef68eb20f147387bac7cb05c504313c3",
+    "src/fairdefer/groups.py": "ac9f5cf21970bf71dc2e35b88251c01141991214eb435b5c07e221a1ebbcaf02",
+    "src/fairdefer/metrics.py": "a11be13147e4fc74c985cd8e2d5566567bd47d2c9f4d4d80b548826d754d9c0d",
+    "src/fairdefer/models.py": "1087e5c3a052cf7e0c12905631171a77b2bf054fe29d80f85d5bbf34c81b80e7",
+    "src/fairdefer/reporting.py": "553202c3cd737e3e96ccbeadf510c18b3d4e95f786feeda64f279f820c0fecfe",
+    "src/fairdefer/routing.py": "9462b16c041977a22c2647509799dc07c65a1301cb2691de55b6360363d67383",
+    "src/fairdefer/utils.py": "dc0a2d3005e46382226747601d1817804d3a1aab4d1ef1160a37c94573ca0a99"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31",
+    "packages": {
+      "numpy": "2.4.2",
+      "pandas": "3.0.1",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.8.0",
+      "lightgbm": "4.7.0",
+      "optuna": "5.0.0",
+      "ortools": "9.15.6755",
+      "pyarrow": "24.0.0",
+      "matplotlib": "3.10.9",
+      "joblib": "1.5.3",
+      "pytest": "9.0.2"
+    }
+  },
+  "ci_method": "Student t, two-sided 95%, independent trial means",
+  "trial_unit": "independent model/expert/capacity/batch seeds on fixed temporal data",
+  "expert_labels": "simulated conditional-error observations"
+}

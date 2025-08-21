@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-10-02T02:37:01.940367+00:00",
+  "pid": 2,
+  "original_controller_restarted": false,
+  "pareto_run": false,
+  "stages": [
+    {
+      "stage": "ablation",
+      "accounted": 750,
+      "failed": 5,
+      "integrity_passed": true
+    },
+    {
+      "stage": "groups",
+      "accounted": 600,
+      "failed": 0,
+      "integrity_passed": true
+    },
+    {
+      "stage": "capacities",
+      "accounted": 600,
+      "failed": 0,
+      "integrity_passed": true
+    },
+    {
+      "stage": "scalability",
+      "accounted": 500,
+      "failed": 0,
+      "integrity_passed": true
+    }
+  ],
+  "active_stage": "included_experiments_accounted_awaiting_submission_reconciliation",
+  "scalability_scope": {
+    "decision": "RUN_FULL_FROZEN_GRID",
+    "decision_utc": "2026-10-02T21:20:12.538748+00:00",
+    "deadline_utc": "2026-10-06T22:35:00+00:00",
+    "hours_remaining": 97.24651701444445,
+    "required_hours": 72,
+    "runtime_allowance_hours": 24,
+    "validation_reserve_hours": 48,
+    "uses_experimental_outcomes": false,
+    "reason": "Predeclared deadline/headroom rule; unchanged full grid or whole-class omission",
+    "deadline_confirmed": false,
+    "scope_decision_sha256": "ed19d598ac4180d6989c6c857fddd8cee4a067550c75b4d84e273fd68793c93e"
+  },
+  "scalability_returncode": 0,
+  "experiments_accounted_utc": "2026-10-02T23:00:50.465496+00:00",
+  "submission_ready": false
+}

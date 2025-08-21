@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-10-04T21:23:30.061231+00:00",
+  "passed": true,
+  "issues": [],
+  "trials": 3650,
+  "failed_trials": 5,
+  "claims_reviewed": 187,
+  "manuscript_sha256": "67b4529a6e857a5c256a429adae7008d12efeb50503b3c36e9a004329cf080ab",
+  "interpretation": "Exact derived-file replay, numeric source hashes and stale/structural checks; semantic claims additionally require documented human/agent review"
+}

@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-10-05T04:27:22.251244+00:00",
+  "scope": "packaging_only",
+  "issues": [],
+  "manifest_sha256": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+  "frozen_source_files_verified": 11,
+  "manuscript_body_unchanged_except_citation_keys_and_comments": true,
+  "citation_count": 15,
+  "bibliography_entries": 15,
+  "missing_citations": [],
+  "metadata_warnings": [
+    "hardt2016equality: publisher page range unavailable",
+    "ke2017lightgbm: publisher page range unavailable",
+    "madras2018predict: publisher page range unavailable"
+  ],
+  "tests": {
+    "tests": 129,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 129
+  },
+  "anonymity": {
+    "source_identity_matches": [],
+    "pdf_checked": false,
+    "venue_policy_confirmed": false
+  },
+  "figures": [
+    "results/baf_corrected/submission/figures/eo_reliability.pdf"
+  ],
+  "pareto_figure_references": [],
+  "tables_source_count": 8,
+  "compiled": false,
+  "build_blocker": "Missing ijcai19.sty; no PDF produced",
+  "venue_confirmed": false,
+  "page_counts": null,
+  "recommendation": "NOT READY \u2014 BLOCKING ISSUES REMAIN",
+  "sha256": {
+    "Fairdefer-manuscript.tex": "b7a38867662e370e7fd548d77749d324ea4bb267547e62d1990fb22adbe79264",
+    "ijcai19.bib": "27861579932a60b5c3c25a2200dacce65818c7eee1b842d67856d4ec193b82b8",
+    "named.bst": "72c53a0febca9745a9a6febdc1e49327d2b6ac4f161e1d7a210dd47e5f5dda40",
+    "results/baf_corrected/audit/packaging/tests.xml": "7d2a561cac060f02cfbce2626c79528f966495f6b7fe79918c893b52a48887a9",
+    "results/baf_corrected/audit/packaging/consistency.json": "139e763fbbde310670b29dddf2f265bc74efab9d09a2143fc36ca112cb86de39"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "pid": 2,
+  "config": "configs/manuscript.yaml",
+  "started": 1790278327.449773,
+  "stages": [
+    {
+      "stage": "main",
+      "returncode": 0,
+      "elapsed_seconds": 78848.92026948929
+    },
+    {
+      "stage": "ablation",
+      "returncode": 1,
+      "elapsed_seconds": 489853.2914249897
+    },
+    {
+      "stage": "groups",
+      "returncode": 0,
+      "elapsed_seconds": 69697.85995841026
+    },
+    {
+      "stage": "capacities",
+      "returncode": 0,
+      "elapsed_seconds": 58796.449380636215
+    }
+  ],
+  "active_stage": "pareto",
+  "stage_started": 1790975524.2071266
+}

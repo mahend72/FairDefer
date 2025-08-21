@@ -1,0 +1,64 @@
+\begingroup\small
+\begin{longtable}{llllllll}
+\caption{Full scalability grid: counts; time-limit flags are runtime based, separate from status.}\\
+\toprule
+$N$ & $J$ & Solves & Optimal & Feasible only & Unknown & Infeasible & At limit\\\midrule
+\endfirsthead
+\toprule
+$N$ & $J$ & Solves & Optimal & Feasible only & Unknown & Infeasible & At limit\\\midrule
+\endhead
+\midrule\multicolumn{8}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+50 & 5 & 25 & 25 & 0 & 0 & 0 & 0\\
+50 & 10 & 25 & 25 & 0 & 0 & 0 & 0\\
+50 & 25 & 25 & 16 & 9 & 0 & 0 & 9\\
+50 & 50 & 25 & 0 & 25 & 0 & 0 & 24\\
+100 & 5 & 25 & 25 & 0 & 0 & 0 & 0\\
+100 & 10 & 25 & 25 & 0 & 0 & 0 & 0\\
+100 & 25 & 25 & 25 & 0 & 0 & 0 & 0\\
+100 & 50 & 25 & 18 & 7 & 0 & 0 & 7\\
+200 & 5 & 25 & 25 & 0 & 0 & 0 & 0\\
+200 & 10 & 25 & 25 & 0 & 0 & 0 & 0\\
+200 & 25 & 25 & 25 & 0 & 0 & 0 & 0\\
+200 & 50 & 25 & 25 & 0 & 0 & 0 & 0\\
+500 & 5 & 25 & 25 & 0 & 0 & 0 & 0\\
+500 & 10 & 25 & 25 & 0 & 0 & 0 & 0\\
+500 & 25 & 25 & 25 & 0 & 0 & 0 & 0\\
+500 & 50 & 25 & 25 & 0 & 0 & 0 & 0\\
+1000 & 5 & 25 & 25 & 0 & 0 & 0 & 0\\
+1000 & 10 & 25 & 25 & 0 & 0 & 0 & 0\\
+1000 & 25 & 25 & 25 & 0 & 0 & 0 & 0\\
+1000 & 50 & 25 & 25 & 0 & 0 & 0 & 0\\
+\end{longtable}\endgroup
+\begingroup\small
+\begin{longtable}{lllllll}
+\caption{Scalability runtime in seconds; gaps are fractions, not percentages.}\\
+\toprule
+$N$ & $J$ & Median s & p95 s & Median gap & Max gap & Gap n\\\midrule
+\endfirsthead
+\toprule
+$N$ & $J$ & Median s & p95 s & Median gap & Max gap & Gap n\\\midrule
+\endhead
+\midrule\multicolumn{7}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+50 & 5 & 0.075 & 0.205 & 0.0000 & 0.0000 & 25\\
+50 & 10 & 0.122 & 0.288 & 0.0000 & 0.0000 & 25\\
+50 & 25 & 4.814 & 300.009 & 0.0000 & 0.3646 & 25\\
+50 & 50 & 300.006 & 300.025 & 0.4471 & 0.5652 & 25\\
+100 & 5 & 0.163 & 0.261 & 0.0000 & 0.0000 & 25\\
+100 & 10 & 0.306 & 0.457 & 0.0000 & 0.0000 & 25\\
+100 & 25 & 0.627 & 1.258 & 0.0000 & 0.0000 & 25\\
+100 & 50 & 2.307 & 300.015 & 0.0000 & 0.2637 & 25\\
+200 & 5 & 0.500 & 1.984 & 0.0000 & 0.0000 & 25\\
+200 & 10 & 0.941 & 2.732 & 0.0000 & 0.0000 & 25\\
+200 & 25 & 1.918 & 6.559 & 0.0000 & 0.0000 & 25\\
+200 & 50 & 4.417 & 14.161 & 0.0000 & 0.0000 & 25\\
+500 & 5 & 3.508 & 8.797 & 0.0000 & 0.0000 & 25\\
+500 & 10 & 7.455 & 8.715 & 0.0000 & 0.0000 & 25\\
+500 & 25 & 21.336 & 31.964 & 0.0000 & 0.0000 & 25\\
+500 & 50 & 52.185 & 62.956 & 0.0000 & 0.0000 & 25\\
+1000 & 5 & 12.891 & 22.203 & 0.0000 & 0.0000 & 25\\
+1000 & 10 & 23.498 & 33.097 & 0.0000 & 0.0000 & 25\\
+1000 & 25 & 61.993 & 102.907 & 0.0000 & 0.0000 & 25\\
+1000 & 50 & 123.448 & 183.364 & 0.0000 & 0.0000 & 25\\
+\end{longtable}\endgroup

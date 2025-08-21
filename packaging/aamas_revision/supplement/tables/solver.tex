@@ -1,0 +1,36 @@
+\begingroup\small
+\begin{longtable}{llllllll}
+\caption{Included solver counts. UNKNOWN is not INFEASIBLE; invalid-model counts are separate.}\\
+\toprule
+Phase & Solves & Optimal & Feasible only & Unknown & Infeasible & Invalid & At limit\\\midrule
+\endfirsthead
+\toprule
+Phase & Solves & Optimal & Feasible only & Unknown & Infeasible & Invalid & At limit\\\midrule
+\endhead
+\midrule\multicolumn{8}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+ablation & 6550 & 6515 & 21 & 14 & 0 & 0 & 33\\
+capacities & 5240 & 5179 & 61 & 0 & 0 & 0 & 59\\
+groups & 5240 & 5217 & 23 & 0 & 0 & 0 & 23\\
+main & 5240 & 5200 & 40 & 0 & 0 & 0 & 40\\
+scalability & 500 & 459 & 41 & 0 & 0 & 0 & 40\\
+all included & 22770 & 22570 & 186 & 14 & 0 & 0 & 195\\
+\end{longtable}\endgroup
+\begingroup\small
+\begin{longtable}{lllllll}
+\caption{Solver runtime and gaps; unknown-incumbent gaps remain unavailable.}\\
+\toprule
+Phase & Median s & p95 s & Max s & Median gap & Max gap & Gap NA\\\midrule
+\endfirsthead
+\toprule
+Phase & Median s & p95 s & Max s & Median gap & Max gap & Gap NA\\\midrule
+\endhead
+\midrule\multicolumn{7}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+ablation & 41.781 & 189.278 & 300.966 & 0.0000 & 0.2557 & 14\\
+capacities & 25.976 & 104.832 & 300.251 & 0.0000 & 0.5505 & 0\\
+groups & 36.078 & 130.962 & 300.173 & 0.0000 & 0.2557 & 0\\
+main & 25.991 & 91.326 & 300.142 & 0.0000 & 0.2557 & 0\\
+scalability & 4.051 & 300.006 & 300.176 & 0.0000 & 0.5652 & 0\\
+all included & 36.189 & 157.352 & 300.966 & 0.0000 & 0.5652 & 14\\
+\end{longtable}\endgroup

@@ -1,0 +1,2 @@
+batch_size,experts,trials,runtime_median,runtime_p95,gap_median,optimal_fraction,feasible_fraction
+50,3,2,0.023242889500000002,0.03106346965,0.0,1.0,1.0

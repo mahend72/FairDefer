@@ -1,0 +1,415 @@
+{
+  "TestCases": {
+    "value": 96843.0,
+    "rendered": "96843",
+    "artifact": "results/baf_corrected/submission/processed/monthly_counts.csv",
+    "artifact_sha256": "cd72cdbb2815a0255abc1a4e1dd4658504072fe103f1a95c6f0f281451164eda",
+    "selector": "TestCases"
+  },
+  "TestFrauds": {
+    "value": 1428.0,
+    "rendered": "1428",
+    "artifact": "results/baf_corrected/submission/processed/monthly_counts.csv",
+    "artifact_sha256": "cd72cdbb2815a0255abc1a4e1dd4658504072fe103f1a95c6f0f281451164eda",
+    "selector": "TestFrauds"
+  },
+  "DatasetCases": {
+    "value": 1000000.0,
+    "rendered": "1000000",
+    "artifact": "results/baf_corrected/submission/processed/monthly_counts.csv",
+    "artifact_sha256": "cd72cdbb2815a0255abc1a4e1dd4658504072fe103f1a95c6f0f281451164eda",
+    "selector": "DatasetCases"
+  },
+  "DatasetFrauds": {
+    "value": 11029.0,
+    "rendered": "11029",
+    "artifact": "results/baf_corrected/submission/processed/monthly_counts.csv",
+    "artifact_sha256": "cd72cdbb2815a0255abc1a4e1dd4658504072fe103f1a95c6f0f281451164eda",
+    "selector": "DatasetFrauds"
+  },
+  "TestPrevalence": {
+    "value": 1.47455159381679,
+    "rendered": "1.4746",
+    "artifact": "results/baf_corrected/submission/processed/monthly_counts.csv",
+    "artifact_sha256": "cd72cdbb2815a0255abc1a4e1dd4658504072fe103f1a95c6f0f281451164eda",
+    "selector": "month=7; prevalence*100"
+  },
+  "Planned": {
+    "value": 3650.0,
+    "rendered": "3650",
+    "artifact": "results/baf_corrected/submission/processed/completeness.csv",
+    "artifact_sha256": "62764f8a11976fcdeb5561657685e674271604cc56d41df3a8807e7065ab7b0b",
+    "selector": "sum planned_scenarios"
+  },
+  "Completed": {
+    "value": 3645.0,
+    "rendered": "3645",
+    "artifact": "results/baf_corrected/submission/processed/completeness.csv",
+    "artifact_sha256": "62764f8a11976fcdeb5561657685e674271604cc56d41df3a8807e7065ab7b0b",
+    "selector": "sum complete_scenarios"
+  },
+  "Failed": {
+    "value": 5.0,
+    "rendered": "5",
+    "artifact": "results/baf_corrected/submission/processed/completeness.csv",
+    "artifact_sha256": "62764f8a11976fcdeb5561657685e674271604cc56d41df3a8807e7065ab7b0b",
+    "selector": "sum failed_scenarios"
+  },
+  "DeCCaFLowest": {
+    "value": 4.0,
+    "rendered": "4",
+    "artifact": "results/baf_corrected/submission/processed/summary.csv",
+    "artifact_sha256": "03326198de6c02f93b0f4b0cbbcf5dd90e9bbd101d78d5eafe6e5763539b869a",
+    "selector": "main: DeCCaF lowest point mean including ties"
+  },
+  "EOLowerTight": {
+    "value": 6.0,
+    "rendered": "6",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF: delta_eo difference <0"
+  },
+  "DefLowerTight": {
+    "value": 6.0,
+    "rendered": "6",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF: delta_def difference <0"
+  },
+  "CostGapLowerTight": {
+    "value": 3.0,
+    "rendered": "3",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF: delta_cost difference <0"
+  },
+  "ConcLowerTight": {
+    "value": 5.0,
+    "rendered": "5",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF: delta_conc difference <0"
+  },
+  "CostDiffMinTight": {
+    "value": -0.0084325848335351,
+    "rendered": "-0.0084",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF absolute difference min"
+  },
+  "RelativeDiffMinTight": {
+    "value": -0.8430253099781401,
+    "rendered": "-0.8430",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF mean paired relative difference percent min"
+  },
+  "CostDiffMaxTight": {
+    "value": 0.0300700416860732,
+    "rendered": "0.0301",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF absolute difference max"
+  },
+  "RelativeDiffMaxTight": {
+    "value": 1.29707611884122,
+    "rendered": "1.2971",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.02 vs DeCCaF mean paired relative difference percent max"
+  },
+  "WinMinTight": {
+    "value": 0.52,
+    "rendered": "0.52",
+    "artifact": "results/baf_corrected/submission/processed/paired_comparisons.csv",
+    "artifact_sha256": "3c78e2e951868a535b27a7da45b0f0ea7e927aff01a0efdad98906114ea25390",
+    "selector": "FairDefer-0.02 vs OvA minimum strict-win fraction"
+  },
+  "WinMaxTight": {
+    "value": 1.0,
+    "rendered": "1.00",
+    "artifact": "results/baf_corrected/submission/processed/paired_comparisons.csv",
+    "artifact_sha256": "3c78e2e951868a535b27a7da45b0f0ea7e927aff01a0efdad98906114ea25390",
+    "selector": "FairDefer-0.02 vs OvA maximum strict-win fraction"
+  },
+  "EOLowerLoose": {
+    "value": 5.0,
+    "rendered": "5",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF: delta_eo difference <0"
+  },
+  "DefLowerLoose": {
+    "value": 6.0,
+    "rendered": "6",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF: delta_def difference <0"
+  },
+  "CostGapLowerLoose": {
+    "value": 3.0,
+    "rendered": "3",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF: delta_cost difference <0"
+  },
+  "ConcLowerLoose": {
+    "value": 5.0,
+    "rendered": "5",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF: delta_conc difference <0"
+  },
+  "CostDiffMinLoose": {
+    "value": -0.0085201073875154,
+    "rendered": "-0.0085",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF absolute difference min"
+  },
+  "RelativeDiffMinLoose": {
+    "value": -0.9110913296195001,
+    "rendered": "-0.9111",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF mean paired relative difference percent min"
+  },
+  "CostDiffMaxLoose": {
+    "value": 0.0151775635498736,
+    "rendered": "0.0152",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF absolute difference max"
+  },
+  "RelativeDiffMaxLoose": {
+    "value": 0.63052226340634,
+    "rendered": "0.6305",
+    "artifact": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+    "artifact_sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f",
+    "selector": "FairDefer-0.05 vs DeCCaF mean paired relative difference percent max"
+  },
+  "WinMinLoose": {
+    "value": 0.52,
+    "rendered": "0.52",
+    "artifact": "results/baf_corrected/submission/processed/paired_comparisons.csv",
+    "artifact_sha256": "3c78e2e951868a535b27a7da45b0f0ea7e927aff01a0efdad98906114ea25390",
+    "selector": "FairDefer-0.05 vs OvA minimum strict-win fraction"
+  },
+  "WinMaxLoose": {
+    "value": 1.0,
+    "rendered": "1.00",
+    "artifact": "results/baf_corrected/submission/processed/paired_comparisons.csv",
+    "artifact_sha256": "3c78e2e951868a535b27a7da45b0f0ea7e927aff01a0efdad98906114ea25390",
+    "selector": "FairDefer-0.05 vs OvA maximum strict-win fraction"
+  },
+  "EOEligible": {
+    "value": 10216.0,
+    "rendered": "10216",
+    "artifact": "results/baf_corrected/submission/processed/eo_correlations.csv",
+    "artifact_sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619",
+    "selector": "sum eligible all methods"
+  },
+  "EOExcluded": {
+    "value": 264.0,
+    "rendered": "264",
+    "artifact": "results/baf_corrected/submission/processed/eo_correlations.csv",
+    "artifact_sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619",
+    "selector": "sum excluded all methods"
+  },
+  "PearsonMin": {
+    "value": -0.1543720227261019,
+    "rendered": "-0.1544",
+    "artifact": "results/baf_corrected/submission/processed/eo_correlations.csv",
+    "artifact_sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619",
+    "selector": "FairDefer strata pearson min"
+  },
+  "PearsonMax": {
+    "value": 0.0907542150489281,
+    "rendered": "0.0908",
+    "artifact": "results/baf_corrected/submission/processed/eo_correlations.csv",
+    "artifact_sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619",
+    "selector": "FairDefer strata pearson max"
+  },
+  "SpearmanMin": {
+    "value": -0.189210048143995,
+    "rendered": "-0.1892",
+    "artifact": "results/baf_corrected/submission/processed/eo_correlations.csv",
+    "artifact_sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619",
+    "selector": "FairDefer strata spearman min"
+  },
+  "SpearmanMax": {
+    "value": 0.1774394524394524,
+    "rendered": "0.1774",
+    "artifact": "results/baf_corrected/submission/processed/eo_correlations.csv",
+    "artifact_sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619",
+    "selector": "FairDefer strata spearman max"
+  },
+  "Solves": {
+    "value": 22770.0,
+    "rendered": "22770",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included routing_solves"
+  },
+  "Optimal": {
+    "value": 22570.0,
+    "rendered": "22570",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included optimal"
+  },
+  "Feasible": {
+    "value": 186.0,
+    "rendered": "186",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included feasible_not_proven_optimal"
+  },
+  "Unknown": {
+    "value": 14.0,
+    "rendered": "14",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included unknown_without_incumbent"
+  },
+  "Infeasible": {
+    "value": 0.0,
+    "rendered": "0",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included infeasible"
+  },
+  "AtLimit": {
+    "value": 195.0,
+    "rendered": "195",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included timed_out_by_runtime_rule"
+  },
+  "LargeMedian": {
+    "value": 123.447751347,
+    "rendered": "123.448",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=1000, J=50: runtime_median"
+  },
+  "LargePninetyfive": {
+    "value": 183.3636872396,
+    "rendered": "183.364",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=1000, J=50: runtime_p95"
+  },
+  "LargeGap": {
+    "value": 0.0,
+    "rendered": "0.000",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=1000, J=50: gap_median"
+  },
+  "LargeOptimal": {
+    "value": 25.0,
+    "rendered": "25",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=1000, J=50: optimal"
+  },
+  "SmallHardMedian": {
+    "value": 300.006052488,
+    "rendered": "300.006",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=50, J=50: runtime_median"
+  },
+  "SmallHardPninetyfive": {
+    "value": 300.02531487280004,
+    "rendered": "300.025",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=50, J=50: runtime_p95"
+  },
+  "SmallHardGap": {
+    "value": 44.712673838887426,
+    "rendered": "44.713",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=50, J=50: gap_median"
+  },
+  "SmallHardOptimal": {
+    "value": 0.0,
+    "rendered": "0",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "N=50, J=50: optimal"
+  },
+  "ScalingOptimal": {
+    "value": 459.0,
+    "rendered": "459",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "sum optimal"
+  },
+  "ScalingFeasible": {
+    "value": 41.0,
+    "rendered": "41",
+    "artifact": "results/baf_corrected/submission/processed/scalability.csv",
+    "artifact_sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33",
+    "selector": "sum feasible nonoptimal"
+  },
+  "MaxGap": {
+    "value": 56.51829199229811,
+    "rendered": "56.518",
+    "artifact": "results/baf_corrected/submission/processed/solver_summary.csv",
+    "artifact_sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6",
+    "selector": "all included maximum gap percent"
+  },
+  "MainRoundingCount": {
+    "value": 257.0,
+    "rendered": "257",
+    "artifact": "results/baf_corrected/submission/processed/slack.csv",
+    "artifact_sha256": "c65d0c45e831b6a305434dd3c3f187be3e248d82271619d3142b47d9634404a1",
+    "selector": "main EO exceedances"
+  },
+  "MainRoundingMax": {
+    "value": 8.83666272698709e-05,
+    "rendered": "0.00008837",
+    "artifact": "results/baf_corrected/submission/processed/slack.csv",
+    "artifact_sha256": "c65d0c45e831b6a305434dd3c3f187be3e248d82271619d3142b47d9634404a1",
+    "selector": "main EO maximum continuous excess"
+  },
+  "PositiveSlack": {
+    "value": 0.0,
+    "rendered": "0",
+    "artifact": "results/baf_corrected/submission/processed/slack.csv",
+    "artifact_sha256": "c65d0c45e831b6a305434dd3c3f187be3e248d82271619d3142b47d9634404a1",
+    "selector": "sum positive constraint-batch slack counts"
+  },
+  "AlertLowMin": {
+    "value": 3.7565957271046897,
+    "rendered": "3.757",
+    "artifact": "results/baf_corrected/submission/processed/alert_summary.csv",
+    "artifact_sha256": "d29ad963c92cc05dbc68ca568e40f7a1bad5645a244ed90c00d8d6248dd32b3e",
+    "selector": "nominal 0.05 realised percentage min"
+  },
+  "AlertLowMax": {
+    "value": 4.53930588684778,
+    "rendered": "4.539",
+    "artifact": "results/baf_corrected/submission/processed/alert_summary.csv",
+    "artifact_sha256": "d29ad963c92cc05dbc68ca568e40f7a1bad5645a244ed90c00d8d6248dd32b3e",
+    "selector": "nominal 0.05 realised percentage max"
+  },
+  "AlertHighMin": {
+    "value": 11.62500129074894,
+    "rendered": "11.625",
+    "artifact": "results/baf_corrected/submission/processed/alert_summary.csv",
+    "artifact_sha256": "d29ad963c92cc05dbc68ca568e40f7a1bad5645a244ed90c00d8d6248dd32b3e",
+    "selector": "nominal 0.15 realised percentage min"
+  },
+  "AlertHighMax": {
+    "value": 13.743894757494079,
+    "rendered": "13.744",
+    "artifact": "results/baf_corrected/submission/processed/alert_summary.csv",
+    "artifact_sha256": "d29ad963c92cc05dbc68ca568e40f7a1bad5645a244ed90c00d8d6248dd32b3e",
+    "selector": "nominal 0.15 realised percentage max"
+  }
+}

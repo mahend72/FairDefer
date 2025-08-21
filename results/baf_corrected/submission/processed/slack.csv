@@ -1,0 +1,137 @@
+experiment,alert_rate,lambda,method,grouping,capacity_regime,batch_size,experts,constraint,nominal_tolerance,batch_records,feasible_batches,failed_batches,positive_slack_batches,positive_slack_fraction,slack_mean,slack_median,slack_max,continuous_tolerance_exceedances,continuous_excess_max
+ablation,0.05,0.0114,All,age,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.0114,All,age,balanced,1000,25,cost,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.0114,Only Cost,age,balanced,1000,25,cost,0.02,109,108,1,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.0114,Only Def,age,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.057,All,age,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.057,All,age,balanced,1000,25,cost,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.057,Only Cost,age,balanced,1000,25,cost,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.057,Only Def,age,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.285,All,age,balanced,1000,25,def,0.02,123,118,5,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.05,0.285,All,age,balanced,1000,25,cost,0.02,123,118,5,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.285,Only Cost,age,balanced,1000,25,cost,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.05,0.285,Only Def,age,balanced,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.15,0.0114,All,age,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.15,0.0114,All,age,balanced,1000,25,cost,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.15,0.0114,Only Cost,age,balanced,1000,25,cost,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.15,0.0114,Only Def,age,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.15,0.057,All,age,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.15,0.057,All,age,balanced,1000,25,cost,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.15,0.057,Only Cost,age,balanced,1000,25,cost,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.15,0.057,Only Def,age,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.15,0.285,All,age,balanced,1000,25,def,0.02,328,322,6,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+ablation,0.15,0.285,All,age,balanced,1000,25,cost,0.02,328,322,6,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.15,0.285,Only Cost,age,balanced,1000,25,cost,0.02,328,326,2,0,0.0,0.0,0.0,0.0,0,0.0
+ablation,0.15,0.285,Only Def,age,balanced,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.05,0.0114,FairDefer-0.05,age,balanced,1000,25,eo,0.05,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.0114,FairDefer-0.05,age,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.0114,FairDefer-0.05,age,skewed,1000,25,eo,0.05,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.0114,FairDefer-0.05,age,skewed,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.057,FairDefer-0.05,age,skewed,1000,25,eo,0.05,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.05,0.057,FairDefer-0.05,age,skewed,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.05,0.285,FairDefer-0.05,age,balanced,1000,25,eo,0.05,123,123,0,0,0.0,0.0,0.0,0.0,2,1.2270793874932795e-05
+capacities,0.05,0.285,FairDefer-0.05,age,balanced,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.05,0.285,FairDefer-0.05,age,skewed,1000,25,eo,0.05,123,123,0,0,0.0,0.0,0.0,0.0,6,4.183277830531462e-05
+capacities,0.05,0.285,FairDefer-0.05,age,skewed,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.15,0.0114,FairDefer-0.05,age,balanced,1000,25,eo,0.05,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.15,0.0114,FairDefer-0.05,age,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.15,0.0114,FairDefer-0.05,age,skewed,1000,25,eo,0.05,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+capacities,0.15,0.0114,FairDefer-0.05,age,skewed,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,319,319,0,0,0.0,0.0,0.0,0.0,12,4.876398005541904e-05
+capacities,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.15,0.057,FairDefer-0.05,age,skewed,1000,25,eo,0.05,319,319,0,0,0.0,0.0,0.0,0.0,14,4.029570000223248e-05
+capacities,0.15,0.057,FairDefer-0.05,age,skewed,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.15,0.285,FairDefer-0.05,age,balanced,1000,25,eo,0.05,328,328,0,0,0.0,0.0,0.0,0.0,39,5.794040215682805e-05
+capacities,0.15,0.285,FairDefer-0.05,age,balanced,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+capacities,0.15,0.285,FairDefer-0.05,age,skewed,1000,25,eo,0.05,328,328,0,0,0.0,0.0,0.0,0.0,36,6.782052519742343e-05
+capacities,0.15,0.285,FairDefer-0.05,age,skewed,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.05,0.0114,FairDefer-0.05,age,balanced,1000,25,eo,0.05,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.0114,FairDefer-0.05,age,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.0114,FairDefer-0.05,synthetic,balanced,1000,25,eo,0.05,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.0114,FairDefer-0.05,synthetic,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.057,FairDefer-0.05,synthetic,balanced,1000,25,eo,0.05,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.05,0.057,FairDefer-0.05,synthetic,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.05,0.285,FairDefer-0.05,age,balanced,1000,25,eo,0.05,123,123,0,0,0.0,0.0,0.0,0.0,2,1.2270793874932795e-05
+groups,0.05,0.285,FairDefer-0.05,age,balanced,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.05,0.285,FairDefer-0.05,synthetic,balanced,1000,25,eo,0.05,123,123,0,0,0.0,0.0,0.0,0.0,2,2.403105969832342e-05
+groups,0.05,0.285,FairDefer-0.05,synthetic,balanced,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.15,0.0114,FairDefer-0.05,age,balanced,1000,25,eo,0.05,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.15,0.0114,FairDefer-0.05,age,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.15,0.0114,FairDefer-0.05,synthetic,balanced,1000,25,eo,0.05,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.15,0.0114,FairDefer-0.05,synthetic,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,319,319,0,0,0.0,0.0,0.0,0.0,12,4.876398005541904e-05
+groups,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.15,0.057,FairDefer-0.05,synthetic,balanced,1000,25,eo,0.05,319,319,0,0,0.0,0.0,0.0,0.0,0,0.0
+groups,0.15,0.057,FairDefer-0.05,synthetic,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.15,0.285,FairDefer-0.05,age,balanced,1000,25,eo,0.05,328,328,0,0,0.0,0.0,0.0,0.0,39,5.794040215682805e-05
+groups,0.15,0.285,FairDefer-0.05,age,balanced,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+groups,0.15,0.285,FairDefer-0.05,synthetic,balanced,1000,25,eo,0.05,328,328,0,0,0.0,0.0,0.0,0.0,7,3.190113607147438e-05
+groups,0.15,0.285,FairDefer-0.05,synthetic,balanced,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.05,0.0114,FairDefer-0.02,age,balanced,1000,25,eo,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.0114,FairDefer-0.02,age,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.0114,FairDefer-0.05,age,balanced,1000,25,eo,0.05,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.0114,FairDefer-0.05,age,balanced,1000,25,def,0.02,109,109,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.057,FairDefer-0.02,age,balanced,1000,25,eo,0.02,116,116,0,0,0.0,0.0,0.0,0.0,9,1.1207059956070548e-05
+main,0.05,0.057,FairDefer-0.02,age,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,116,116,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.05,0.285,FairDefer-0.02,age,balanced,1000,25,eo,0.02,123,123,0,0,0.0,0.0,0.0,0.0,16,2.3612520373101492e-05
+main,0.05,0.285,FairDefer-0.02,age,balanced,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.05,0.285,FairDefer-0.05,age,balanced,1000,25,eo,0.05,123,123,0,0,0.0,0.0,0.0,0.0,2,1.2270793874932795e-05
+main,0.05,0.285,FairDefer-0.05,age,balanced,1000,25,def,0.02,123,123,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.15,0.0114,FairDefer-0.02,age,balanced,1000,25,eo,0.02,315,315,0,0,0.0,0.0,0.0,0.0,5,4.724805036162086e-05
+main,0.15,0.0114,FairDefer-0.02,age,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.15,0.0114,FairDefer-0.05,age,balanced,1000,25,eo,0.05,315,315,0,0,0.0,0.0,0.0,0.0,0,0.0
+main,0.15,0.0114,FairDefer-0.05,age,balanced,1000,25,def,0.02,315,315,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.15,0.057,FairDefer-0.02,age,balanced,1000,25,eo,0.02,319,319,0,0,0.0,0.0,0.0,0.0,82,6.140979014048267e-05
+main,0.15,0.057,FairDefer-0.02,age,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,319,319,0,0,0.0,0.0,0.0,0.0,12,4.876398005541904e-05
+main,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,319,319,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.15,0.285,FairDefer-0.02,age,balanced,1000,25,eo,0.02,328,328,0,0,0.0,0.0,0.0,0.0,92,8.83666272698709e-05
+main,0.15,0.285,FairDefer-0.02,age,balanced,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+main,0.15,0.285,FairDefer-0.05,age,balanced,1000,25,eo,0.05,328,328,0,0,0.0,0.0,0.0,0.0,39,5.794040215682805e-05
+main,0.15,0.285,FairDefer-0.05,age,balanced,1000,25,def,0.02,328,328,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,5,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,5,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,10,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,10,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,25,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,25,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,50,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,50,50,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,5,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,5,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,10,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,10,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,25,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,25,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,50,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,100,50,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,5,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,5,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,10,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,10,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,25,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,25,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,1.734723475976807e-17
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,50,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,200,50,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,5,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,2,4.3193855223375155e-05
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,5,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,10,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,10,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,25,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,2,6.190395515530411e-05
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,25,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,50,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,500,50,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,5,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,5,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,10,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,3,3.003823729434696e-05
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,10,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,25,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,50,eo,0.05,25,25,0,0,0.0,0.0,0.0,0.0,5,3.792786379346047e-05
+scalability,0.15,0.057,FairDefer-0.05,age,balanced,1000,50,def,0.02,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0

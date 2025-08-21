@@ -1,0 +1,13 @@
+{
+  "deadline_confirmed": false,
+  "deadline_utc": "2026-10-06T22:35:00+00:00",
+  "decision": "RUN_FULL_FROZEN_GRID",
+  "decision_utc": "2026-10-02T21:20:12.538748+00:00",
+  "hours_remaining": 97.24651701444445,
+  "reason": "Predeclared deadline/headroom rule; unchanged full grid or whole-class omission",
+  "required_hours": 72,
+  "runtime_allowance_hours": 24,
+  "scope_decision_sha256": "ed19d598ac4180d6989c6c857fddd8cee4a067550c75b4d84e273fd68793c93e",
+  "uses_experimental_outcomes": false,
+  "validation_reserve_hours": 48
+}

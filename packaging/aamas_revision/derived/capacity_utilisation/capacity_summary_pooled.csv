@@ -1,0 +1,2 @@
+n_batches,frac_batches_any_at_capacity,total_util_median,total_util_q25,total_util_q75,max_util_median,max_util_q25,max_util_q75,frac_experts_at_cap_mean,frac_experts_at_cap_median,method
+3930.0,0.9979643765903308,0.8228399828399828,0.6701352757544224,0.943609022556391,1.0,1.0,1.0,0.7094977490702682,0.72,all three

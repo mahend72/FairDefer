@@ -1,0 +1,46 @@
+{
+  "audit_created_utc": "2026-09-25T10:19:05.578738+00:00",
+  "audit_timing": "RETROSPECTIVE: generated after the existing gate opened; this is not a new pre-unlock audit",
+  "planned_model_scenarios": 225,
+  "statuses": {
+    "successfully_completed": 225
+  },
+  "artifact_checks_passed": true,
+  "checks": {
+    "training_encoder_ids_exclude_test": true,
+    "observations_use_only_downstream_or_validation": true,
+    "training_receipts_match_frozen_artifacts": true,
+    "source_matches_manifest": true,
+    "freeze_matches_manifest": true,
+    "freeze_records_no_test_labels_accessed": true,
+    "fairness_grid_predeclared": true
+  },
+  "splits": {
+    "alert": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "downstream": [
+      4,
+      5
+    ],
+    "validation": [
+      6
+    ],
+    "test": [
+      7
+    ]
+  },
+  "manifest_sha256": "8afe690297512f340f47578031868723d1b1e6395a5095d40fd0b536b3d2df69",
+  "frozen_sha256": "f891e7b758537e9f3d2d92fa9539f819b927c2a3c0c892a25f01851a18a2c629",
+  "model_inventory_sha256": "441635ef2e72a1f9398d88f4ba21fb919002b2cee7c2e0e0943ab9802d3e1463",
+  "leakage_control_limitations": [
+    "The access lock is cooperative Python role checking, not an OS-level barrier. Raw CSV labels, including month 7, are parsed and checked for binary validity during loading; no training fit or performance-based selection uses them in the inspected path.",
+    "The original gate waited for all predefined training calls, stored model/config hashes and then unlocked test labels. A separately saved comprehensive pre-unlock leakage audit was not produced.",
+    "Feature and expert fits use training roles; model/HEM tuning and calibration use month 6. Capacity/group rules and fairness grid are label-free and fixed. Assertions and frozen-source inspection are evidence of this path, not proof against every possible external data access.",
+    "Per-model wall times, warning streams and formal retry-attempt records were not recorded by the frozen training runner. Do not infer zero warnings or fabricate runtimes."
+  ],
+  "training_log": "results/baf_corrected/logs/main.log"
+}

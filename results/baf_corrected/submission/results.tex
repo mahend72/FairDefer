@@ -1,0 +1,110 @@
+% Generated from sealed inputs; scope is the deadline-amended submission.
+\section{Results}
+\label{sec:results}
+The deadline-amended evidence set accounts for \FDPlanned{} trial-policy evaluations: \FDCompleted{} completed and \FDFailed{} failed ablations. All failed observations are retained. The main study, group and capacity sensitivity, and the complete dedicated scalability grid are sealed. The unexecuted broad parameter sweep is not submission evidence. We report descriptive Student-t intervals over fixed-data model/simulation trials, not statistical significance or population-sampling uncertainty.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Realised Cost/100 alerts; mean $\pm$ Student-t 95\% CI over 25 predefined trials. All eight policies and six nominal operating regimes. No expected objective is substituted for held-out cost.}
+\label{tab:main_costs_merged}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/main_costs.tex}}
+\end{table*}
+
+\subsection{Utility and operating-point trade-off}
+\label{sec:results-capacity}
+Table~\ref{tab:main_costs_merged} reports realised cost per 100 alerts, not the expected CP-SAT objective. DeCCaF has the lowest point mean among evaluated methods in \FDDeCCaFLowest{} of six regimes, rather than every regime. Against OvA, strict paired cost-win fractions range from \FDWinMinTight{} to \FDWinMaxTight{} for FairDefer .02 and from \FDWinMinLoose{} to \FDWinMaxLoose{} for .05. The complete paired differences and intervals are retained in the submission artifacts. These comparisons concern the implemented greedy pointwise baseline; they are not evidence against every published OvA training procedure.
+
+Relative to DeCCaF, mean paired realised Cost/100 differences range from \FDCostDiffMinTight{} to \FDCostDiffMaxTight{} for .02 and from \FDCostDiffMinLoose{} to \FDCostDiffMaxLoose{} for .05. Mean paired relative changes range from \FDRelativeDiffMinTight{}\% to \FDRelativeDiffMaxTight{}\% and from \FDRelativeDiffMinLoose{}\% to \FDRelativeDiffMaxLoose{}\%, respectively. The two frozen EO settings constitute a limited operating-point comparison, not a Pareto frontier. Expected-cost minimisation does not guarantee the lowest realised held-out cost; worker estimation, integer rounding and finite search further separate these quantities.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Realised utility and separate fairness dimensions at both frozen EO operating points. All rows have 25 completed trials. This is not a Pareto analysis.}
+\label{tab:cost_fairness_tradeoff}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/operating_points.tex}}
+\end{table*}
+
+\subsection{Separate fairness dimensions}
+\label{sec:results-fairness}
+Against DeCCaF, FairDefer .02 has lower mean realised EO in \FDEOLowerTight{} of six regimes and .05 in \FDEOLowerLoose{}. Mean deferral disparity is lower in \FDDefLowerTight{} and \FDDefLowerLoose{} regimes, respectively. Realised cost disparity and consultation concentration do not improve uniformly. In particular, consultation concentration is higher than OvA in every main regime for both settings. Table~\ref{tab:cost_fairness_tradeoff} keeps the dimensions separate. A constraint on expected group cost is not a constraint on realised group cost; F2 also caps assignments relative to all group alerts, whereas the reported concentration denominator is human consultations.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Expected versus realised EO by FairDefer setting and regime. Counts are eligible/excluded batch records, not independent datasets. No pooled correlation.}
+\label{tab:eo_reliability_short}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/eo_reliability.tex}}
+\end{table*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Whole-test calibration by age group (0: younger than 50; 1: at least 50), across 25 trials. ECE uses ten equal-width bins. Overall whole-test ECE is unavailable.}
+\label{tab:calibration}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/calibration.tex}}
+\end{table*}
+
+\subsection{EO proxy reliability and calibration}
+\label{sec:eo_reliability_short}
+The sealed batch analysis retains \FDEOEligible{} eligible records and \FDEOExcluded{} exclusions across all main methods. Every exclusion has fewer than two groups meeting the frozen expected-positive-mass rule. Both gaps use the same eligible groups, with the original denominator floor and eligibility threshold. Correlations are computed separately by method and operating regime, not pooled across settings or filtered after observing outcomes.
+For the FairDefer strata, Pearson correlations range from \FDPearsonMin{} to \FDPearsonMax{} and Spearman correlations from \FDSpearmanMin{} to \FDSpearmanMax{} (Table~\ref{tab:eo_reliability_short}). This does not support batchwise predictive reliability of the expected-EO proxy. Reductions in mean realised EO relative to a baseline are a separate result: a proxy may influence aggregate routing outcomes without being a reliable batch-level assurance estimator. The descriptive correlations reuse BAF cases across trials and have no predefined correlation confidence interval.
+
+Table~\ref{tab:calibration} reports whole-test age-group ECE and Brier scores under the frozen ten-bin procedure. Whole-test overall ECE is not available from retained frozen outputs; averaging group ECE would be invalid. Whole-test overall Brier and alerted-set overall calibration are retained in machine-readable artifacts. No recalibration or rescoring was undertaken to fill the missing ECE.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Ablation at the predeclared illustrative regime ar=.15, $\lambda=.057$. All denotes Def, Cost and Conc, not EO. Full six-regime results retain failed trials and metric-specific n.}
+\label{tab:ablation}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/ablation_compact.tex}}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{results/baf_corrected/submission/figures/eo_reliability.pdf}
+\caption{All predefined eligible main-batch records, faceted by operating regime. Source data include excluded records and their reasons.}
+\label{fig:eo_reliability}
+\end{figure*}
+\subsection{Routing-constraint ablations}
+\label{sec:ablation}
+The ablation compares no fairness, Only Def, Only Cost, Only Conc and All; EO is disabled in this particular experiment. The compact example in Table~\ref{tab:ablation} uses the predeclared illustrative regime; all six regimes and metric-specific sample counts are in the evidence package. Individual constraints do not produce a uniform improvement across realised disparities. In this example, Only Conc does not reduce the reported consultation concentration, and adding all safeguards does not dominate the single-constraint policies on every metric.
+
+Five full-trial observations are unavailable after at least one required batch returned UNKNOWN without an incumbent. The All condition at nominal ar=.05, $\lambda=.285$ has $n=23$; All at ar=.15, $\lambda=.285$, Only Cost at ar=.15, $\lambda=.285$, and Only Cost at ar=.05, $\lambda=.0114$ have $n=24$. Their available-case intervals are explicitly descriptive and are not complete paired comparisons against $n=25$ policies. No trial metrics were imputed and no failed solve was retried to obtain a favourable outcome.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Group sensitivity at the predeclared illustrative regime ar=.15, $\lambda=.285$. All six regimes are retained in submission artifacts.}
+\label{tab:group_def}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/group_sensitivity_compact.tex}}
+\end{table*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Realised utility and fairness under balanced and skewed capacities; 25 trials per row, no failed records. Total capacity is held fixed for a given batch size.}
+\label{tab:capacity_sensitivity}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/capacity_sensitivity.tex}}
+\end{table*}
+
+\subsection{Group and capacity sensitivity}
+\label{sec:group_capacity}
+Age and the frozen imbalanced synthetic grouping are evaluated in all six regimes (Table~\ref{tab:group_def} illustrates the predeclared example). Deferral disparities are lower for FairDefer .05 than DeCCaF under both group definitions; effects on realised EO, cost disparity and consultation concentration are mixed. Synthetic-group EO worsens in one operating regime. These results do not establish uniform robustness to protected-group definitions.
+
+Both balanced and skewed capacities use the same total human budget, varying its allocation across experts. Table~\ref{tab:capacity_sensitivity} reports all regimes. Skewed allocations increase realised costs for both evaluated policies in each regime relative to balanced allocations. FairDefer .05 lowers deferral disparity relative to DeCCaF under both capacity regimes; other fairness dimensions remain regime-dependent. Per-worker capacities, loads, utilization and partial-final-batch sizes are retained in the audit, not inferred from nominal capacity alone.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Measured CP-SAT runtime and optimality under the full frozen grid. Optimal and feasible columns are fractions, gap columns are percentages. Every cell has 25 measured solves.}
+\label{tab:runtime_scaling}
+\resizebox{\textwidth}{!}{\input{results/baf_corrected/submission/tables/scalability.tex}}
+\end{table*}
+
+\subsection{Observed computational behaviour}
+\label{sec:runtime}
+The complete scalability grid contains 25 trials per batch/team-size cell, under nominal ar=.15, $\lambda=.057$ and FairDefer .05 (Table~\ref{tab:runtime_scaling}). Of its 500 solves, \FDScalingOptimal{} are proven optimal and \FDScalingFeasible{} return feasible incumbents without an optimality proof. Runtime is not monotonic in size: at $N_b=50,J=50$ the median is \FDSmallHardMedian{} seconds and the median gap is \FDSmallHardGap{}\%, while at $N_b=1000,J=50$ the median/p95 are \FDLargeMedian{}/\FDLargePninetyfive{} seconds and all \FDLargeOptimal{} solves are optimal. We do not infer a cause for this contrast from instance size alone.
+
+Across included phases there are \FDSolves{} routing solves: \FDOptimal{} OPTIMAL, \FDFeasible{} FEASIBLE, \FDUnknown{} UNKNOWN without incumbent, and \FDInfeasible{} INFEASIBLE. The maximum recorded relative gap is \FDMaxGap{}\%. The \FDAtLimit{} runtime-at-limit flags overlap these status counts; exact termination reasons were not separately recorded. Thus neither universal near-optimality nor guaranteed return of a feasible incumbent is supported.
+
+No feasible constrained batch uses positive recorded slack. Nevertheless, \FDMainRoundingCount{} main batches exceed the unrounded expected-EO tolerance, with maximum excess \FDMainRoundingMax{}, within their recorded integer-rounding bounds. Zero slack is not exact continuous or realised fairness satisfaction. Later-phase rounding discrepancies and all solver statuses remain in the combined audit.
+
+\subsection{Limitations and ethical considerations}
+The experts are simulated, not observed human reviewers. One fixed BAF dataset and one final temporal test month cannot establish performance across institutions or real expert teams. Student-t intervals measure model/simulation variability on shared examples rather than independent-dataset sampling. The worker error estimates and expected-fairness proxy may be misspecified; the weak/negative batchwise EO correlations limit assurance claims. Integer rounding, finite search, nonoptimal incumbents and UNKNOWN outcomes constrain operational deployment. The retrospective leakage audit supports fitting/selection exclusion, but the loader parsed test labels for schema validity and the lock is not an operating-system access barrier. Overall whole-test ECE and per-model training runtimes/warnings are not recoverable from retained artifacts. Broader parameter-frontier exploration and human-factor validation remain future work.
+
+\section{Conclusion}
+\label{sec:conclusion}
+FairDefer provides a batchwise assignment formulation with heterogeneous expert capacities and explicit expected-fairness controls. In the completed BAF simulation, realised EO and deferral disparity improve in specified comparisons, while realised cost disparity and consultation concentration have mixed outcomes. The expected-EO proxy is not supported as a reliable batchwise predictor of realised EO. The evaluation also exposes nonoptimal incumbents and time-limited failures. These findings support studying individual routing safeguards and their utility trade-offs, not a claim of uniform fairness improvement, universal superiority or deployment-level fairness guarantees.

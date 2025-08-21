@@ -1,0 +1,37 @@
+{
+  "scope": "post-hoc descriptive summary of retained decisions, not a new experiment",
+  "population": "25 humans on each of 150 main trial/regime alerted test populations",
+  "pool_n": 150,
+  "expert_population_records": 3750,
+  "tpr_range": [
+    0.14749262536873156,
+    0.9931129476584022
+  ],
+  "fpr_range": [
+    0.008206686930091186,
+    0.7598385469223007
+  ],
+  "accuracy_range": [
+    0.3373243102550755,
+    0.9772369836934028
+  ],
+  "cost_per100_range": [
+    0.47072410485933536,
+    26.53533966033934
+  ],
+  "median_within_pool_tpr_span": 0.6603240819955152,
+  "median_within_pool_fpr_span": 0.40161124292251177,
+  "median_pool_mean_pairwise_disagreement": 0.29336153013437055,
+  "pool_mean_pairwise_disagreement_range": [
+    0.24139463970470232,
+    0.3708491508491509
+  ],
+  "disagreement_definition": "Each pool: mean across all unordered human pairs and all its alerted cases; reported median across 150 pools. No IID inference.",
+  "eo": {
+    "all_eligible": 10216,
+    "all_excluded": 264,
+    "fairdefer_eligible": 2554,
+    "strata_n": 12,
+    "filter": "method in {FairDefer-0.02,FairDefer-0.05} AND original included flag; no additional exclusions"
+  }
+}

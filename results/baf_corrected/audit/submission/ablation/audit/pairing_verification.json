@@ -1,0 +1,24 @@
+{
+  "dataset_kind": "baf",
+  "expected_scenarios": 750,
+  "audit_scope": "ablation",
+  "observed_scenarios": 750,
+  "missing_scenarios": [],
+  "unexpected_scenarios": [],
+  "complete_scenarios": 745,
+  "failed_scenarios": 5,
+  "errors": [],
+  "inputs_verified": true,
+  "study_complete": false,
+  "all_scenarios_accounted_for": true,
+  "test_evaluation_started": true,
+  "verified_pair_groups": 150,
+  "solver_status_counts": {
+    "OPTIMAL": 6515,
+    "UNKNOWN": 14,
+    "FEASIBLE": 21
+  },
+  "pairing_definition": "Shared cases/order/groups/seed/bundle/expert parameters/observations/capacities; assignments need not match",
+  "baseline_exceptions": "WorkerRates intentionally changes error estimator, not observations; FR changes automated decision rule",
+  "evidence_sha256": "1041370e3ac439288c734f3b3027a56e3acbc4923ac474800b25935bcff8e63a"
+}

@@ -1,0 +1,17 @@
+{
+  "reviewed_utc": "2026-10-04T17:31:02+00:00",
+  "reviewer": "Codex primary agent; not an independent external peer review",
+  "scope": "deadline_amended_submission",
+  "all_empirical_claims_reviewed": true,
+  "unclassified_claims": 0,
+  "claim_rows": 187,
+  "claim_audit_sha256": "dc38243efa8e08b25592e12bfb67d3e2f8cf9b18ec2fd835ca03f1b7556fcb91",
+  "reviewed_manuscript_sha256": "474066e4ced49287e726289c74e8b1cbc2c941ad0bf65b02d8c6865e4254c26f",
+  "reviewed_replacement_plan_sha256": "63a2dfd490c2d2a5e4e15bc534ee96ca29c6d39c2add4baf3219aa8deaeef0c1",
+  "review_notes": "docs/submission_editorial_review.md",
+  "numerical_reconciliation": "All original main means/CIs/win fractions, secondary numeric rows, runtime cells and empirical paragraphs inventoried; ambiguous original secondary estimands explicitly insufficient rather than assigned invented differences.",
+  "interpretation": "Statuses are descriptive evidence adjudications, not significance tests. Weak EO reliability remains contradicted; n=23/24 ablations remain incomplete comparisons; Pareto omitted in its entirety before outcomes; manuscript replacement still requires evidence seal and all tests.",
+  "bibliography_review_complete": false,
+  "packaging_ready": false,
+  "limitations": "Missing authentic bibliography/style/toolchain and unconfirmed venue requirements prevent declaring submission readiness. Source empirics can be reconciled independently."
+}

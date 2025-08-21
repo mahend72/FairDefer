@@ -1,0 +1,983 @@
+{
+  "created_utc": "2026-10-05T20:15:08.703350+00:00",
+  "source_manifest_sha256": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+  "source_inputs": [
+    {
+      "source": "src/fairdefer/experts.py",
+      "sha256": "cfbc3609380c4b605d0bb64f2bdc6d60ef68eb20f147387bac7cb05c504313c3"
+    },
+    {
+      "source": "src/fairdefer/routing.py",
+      "sha256": "9462b16c041977a22c2647509799dc07c65a1301cb2691de55b6360363d67383"
+    },
+    {
+      "source": "src/fairdefer/experiments.py",
+      "sha256": "eabf04474a52bb36d63e61734ac564fd199f35f917207929d373c9d64f1fb6e8"
+    },
+    {
+      "source": "src/fairdefer/utils.py",
+      "sha256": "dc0a2d3005e46382226747601d1817804d3a1aab4d1ef1160a37c94573ca0a99"
+    },
+    {
+      "source": "src/fairdefer/models.py",
+      "sha256": "1087e5c3a052cf7e0c12905631171a77b2bf054fe29d80f85d5bbf34c81b80e7"
+    },
+    {
+      "source": "src/fairdefer/groups.py",
+      "sha256": "ac9f5cf21970bf71dc2e35b88251c01141991214eb435b5c07e221a1ebbcaf02"
+    },
+    {
+      "source": "src/fairdefer/metrics.py",
+      "sha256": "a11be13147e4fc74c985cd8e2d5566567bd47d2c9f4d4d80b548826d754d9c0d"
+    },
+    {
+      "source": "configs/manuscript.yaml",
+      "sha256": "eb64872dc8d1f2f23eaeae6b5a409d5c1ac6ea44b2e01bc42668aec534ad27e8"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/summary.csv",
+      "sha256": "03326198de6c02f93b0f4b0cbbcf5dd90e9bbd101d78d5eafe6e5763539b869a"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/paired_comparisons.csv",
+      "sha256": "3c78e2e951868a535b27a7da45b0f0ea7e927aff01a0efdad98906114ea25390"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/paired_tradeoffs.csv",
+      "sha256": "440d12a2f163077fca03ab9e612f66bc4da34fc5ace67b99934d38c94bf6c72f"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/unavailable_trials.csv",
+      "sha256": "da6b882a5aa7058703e2d85db1620ff709165ce54ce98bfc9b615f87f1147d7e"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/calibration_summary.csv",
+      "sha256": "69307f4a497deea681b5640c9ac043a318d6d3599e3d1671e208f5f61659190d"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/eo_correlations.csv",
+      "sha256": "19d9c0e985c589553cc7011821c5f246b287ca7cfec5fff9ca469f2b68897619"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/scalability.csv",
+      "sha256": "1fd86863dfc10c53125e82b23652bc5b740374d519d54c8cdb30ce9bd6948a33"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/solver_summary.csv",
+      "sha256": "d780bdfadb6a6b0f3569882c4e7a95040163906867bfcf448c902de0be469ba6"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/slack.csv",
+      "sha256": "c65d0c45e831b6a305434dd3c3f187be3e248d82271619d3142b47d9634404a1"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/capacity_summary.csv",
+      "sha256": "852d7141b1a179c289cf3fdbfd219b265ddfb5bd0dedf29db62c74221215b03e"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/capacity_batch_summary.csv",
+      "sha256": "2b943253fff0ac8df5b733081c5d3e5526bd58dc0136e289bb5c264d7977ff48"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/capacity_workloads.csv",
+      "sha256": "3447cbac45d00ee4cdf86f362936acc2b5259c94105f5a95c38cdc15a03c9957"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/group_sizes.csv",
+      "sha256": "a9020ce0bbe86b2b111fd854b502ca540096209a5d4cf5b92fdfb3faaa0c6f3a"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/completeness.csv",
+      "sha256": "62764f8a11976fcdeb5561657685e674271604cc56d41df3a8807e7065ab7b0b"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/monthly_counts.csv",
+      "sha256": "cd72cdbb2815a0255abc1a4e1dd4658504072fe103f1a95c6f0f281451164eda"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/alert_summary.csv",
+      "sha256": "d29ad963c92cc05dbc68ca568e40f7a1bad5645a244ed90c00d8d6248dd32b3e"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/trials.csv",
+      "sha256": "cd62aa1b092661240a0372117d0561d89fa16f6fd40ab9d8a1bbe5948b149b46"
+    },
+    {
+      "source": "results/baf_corrected/submission/processed/solver_inventory.csv",
+      "sha256": "fca78951024cabc3b8f6368606843b555853337fb5165f8bacac606fd963697e"
+    },
+    {
+      "source": "results/baf_corrected/submission/figures/eo_scatter_source.csv",
+      "sha256": "ba9d11824ef1e168995fe9d7a1a3b5123f4b89969da06fe18c1e246e7daf7058"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/expert_heterogeneity.csv",
+      "sha256": "d530ccccc6403c342cefa476e25afa28883631ca40f5dcc7893f357e4b87e342"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/expert_pool_summary.csv",
+      "sha256": "7e87224984420db9c4e72a9f735f58773d1990ab4c3a289b7d0b4c9784e998fd"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/eo_fairdefer_source.csv",
+      "sha256": "069baba16ef3a6301aef45cf18fc6df9b063791c1ac3206df71dc4fa51a5e7cb"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/fairness_paired/paired_trial_differences.csv",
+      "sha256": "4c2c758156da86ed0a02d98401fc7d5a90a88f2bd6f0f2a146544fd95cc06b6d"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/fairness_paired/paired_summary.csv",
+      "sha256": "7bd3631ecc28e5b70b897f0a1e0e28d035944287767423e0f9d1f5b01ed3a814"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/hem_diagnostics/hem_per_trial_regime.csv",
+      "sha256": "006169216f4306683de95ee1b98a7aa49ed2a341d92e6950df0e56698180bdd2"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/hem_diagnostics/hem_summary_overall.csv",
+      "sha256": "57b2f38f3a86491a58d4e1fe66713f58fad3f5b1985a4adf7fb6800241c2dbdc"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/hem_diagnostics/hem_summary_by_regime.csv",
+      "sha256": "e516eb056c01bee0419cd1e929a225a8f87bf2fa9ced3db5069003a65525adbf"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/capacity_utilisation/capacity_batch_level.csv",
+      "sha256": "3462b42bd1ef8bdf5b145144b4671d9b6c468da3c44723f611aa30e0c0cd0ece"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/capacity_utilisation/capacity_summary_by_method.csv",
+      "sha256": "a68b35368708247b95182e8f6a19b488e2a56220652a6bbf6e315f894b44026f"
+    },
+    {
+      "source": "packaging/aamas_revision/derived/capacity_utilisation/capacity_summary_by_regime.csv",
+      "sha256": "dfe5afa5291f0deed3e64fe497a16c3001b420d8c63152d39e10254d47b7d382"
+    },
+    {
+      "source": "results/baf_corrected/manifest.json",
+      "sha256": "8afe690297512f340f47578031868723d1b1e6395a5095d40fd0b536b3d2df69"
+    }
+  ],
+  "sanitized_copies": [
+    {
+      "target": "data/summary.csv",
+      "rows": 146,
+      "columns": [
+        "experiment",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "trials_observed",
+        "trials_required",
+        "trials_complete",
+        "publication_complete",
+        "cost_per100_mean",
+        "cost_per100_ci95_half",
+        "cost_per100_n",
+        "cost_per100_missing_n",
+        "delta_eo_mean",
+        "delta_eo_ci95_half",
+        "delta_eo_n",
+        "delta_eo_missing_n",
+        "delta_def_mean",
+        "delta_def_ci95_half",
+        "delta_def_n",
+        "delta_def_missing_n",
+        "delta_cost_mean",
+        "delta_cost_ci95_half",
+        "delta_cost_n",
+        "delta_cost_missing_n",
+        "delta_conc_mean",
+        "delta_conc_ci95_half",
+        "delta_conc_n",
+        "delta_conc_missing_n",
+        "expected_eo_mean",
+        "expected_eo_ci95_half",
+        "expected_eo_n",
+        "expected_eo_missing_n",
+        "realised_eo_mean",
+        "realised_eo_ci95_half",
+        "realised_eo_n",
+        "realised_eo_missing_n",
+        "solver_runtime_mean",
+        "solver_runtime_ci95_half",
+        "solver_runtime_n",
+        "solver_runtime_missing_n",
+        "optimality_gap_mean",
+        "optimality_gap_ci95_half",
+        "optimality_gap_n",
+        "optimality_gap_missing_n",
+        "slack_eo_mean",
+        "slack_eo_ci95_half",
+        "slack_eo_n",
+        "slack_eo_missing_n",
+        "slack_def_mean",
+        "slack_def_ci95_half",
+        "slack_def_n",
+        "slack_def_missing_n",
+        "slack_cost_mean",
+        "slack_cost_ci95_half",
+        "slack_cost_n",
+        "slack_cost_missing_n",
+        "stream_cost_per100_mean",
+        "stream_cost_per100_ci95_half",
+        "stream_cost_per100_n",
+        "stream_cost_per100_missing_n"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/paired_comparisons.csv",
+      "rows": 72,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "baseline",
+        "paired_trials",
+        "trial_ids",
+        "win_rate",
+        "ties",
+        "cost_difference_mean",
+        "cost_difference_ci95_half",
+        "cost_difference_n",
+        "cost_difference_missing_n"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/paired_tradeoffs.csv",
+      "rows": 24,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "baseline",
+        "planned_trials",
+        "observed_pairs",
+        "complete_pairs",
+        "comparison_valid",
+        "status",
+        "cost_per100_difference_mean",
+        "cost_per100_difference_ci95_half",
+        "cost_per100_difference_n",
+        "cost_per100_difference_missing_n",
+        "delta_eo_difference_mean",
+        "delta_eo_difference_ci95_half",
+        "delta_eo_difference_n",
+        "delta_eo_difference_missing_n",
+        "delta_def_difference_mean",
+        "delta_def_difference_ci95_half",
+        "delta_def_difference_n",
+        "delta_def_difference_missing_n",
+        "delta_cost_difference_mean",
+        "delta_cost_difference_ci95_half",
+        "delta_cost_difference_n",
+        "delta_cost_difference_missing_n",
+        "delta_conc_difference_mean",
+        "delta_conc_difference_ci95_half",
+        "delta_conc_difference_n",
+        "delta_conc_difference_missing_n",
+        "relative_cost_difference_mean",
+        "relative_cost_difference_ci95_half",
+        "relative_cost_difference_n",
+        "relative_cost_difference_missing_n"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/unavailable_trials.csv",
+      "rows": 5,
+      "columns": [
+        "experiment",
+        "trial",
+        "seed",
+        "scenario",
+        "method",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "epsilon_eo",
+        "epsilon_def",
+        "epsilon_cost",
+        "alpha_consult",
+        "soft",
+        "achieved_alert_rate",
+        "cost_per100",
+        "delta_eo",
+        "delta_def",
+        "delta_cost",
+        "delta_conc",
+        "expected_eo",
+        "realised_eo",
+        "optimality_gap",
+        "slack_eo",
+        "slack_def",
+        "slack_cost",
+        "expected_assignment_cost",
+        "complete",
+        "n",
+        "feasible_fraction",
+        "optimal_fraction",
+        "solver_runtime",
+        "concentration_all_cases",
+        "deferral_rate",
+        "fraud_prevalence",
+        "stream_cost_per100"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/calibration_summary.csv",
+      "rows": 60,
+      "columns": [
+        "level",
+        "alert_rate",
+        "lambda",
+        "experts",
+        "grouping",
+        "scope",
+        "group",
+        "trials",
+        "sample_n_min",
+        "sample_n_max",
+        "ece_mean",
+        "ece_ci95_half",
+        "ece_n",
+        "ece_missing_n",
+        "brier_mean",
+        "brier_ci95_half",
+        "brier_n",
+        "brier_missing_n"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/eo_correlations.csv",
+      "rows": 48,
+      "columns": [
+        "experiment",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "n",
+        "pearson",
+        "spearman",
+        "total_batches",
+        "excluded_batches",
+        "exclusion_reasons",
+        "correlation_status"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/scalability.csv",
+      "rows": 20,
+      "columns": [
+        "batch_size",
+        "experts",
+        "routing_solves",
+        "optimal",
+        "feasible_not_proven_optimal",
+        "unknown_without_incumbent",
+        "infeasible",
+        "model_invalid",
+        "other_status",
+        "timed_out_by_runtime_rule",
+        "termination_reason_unknown",
+        "runtime_median",
+        "runtime_p95",
+        "runtime_max",
+        "gap_median",
+        "gap_p95",
+        "gap_max",
+        "gap_available_n",
+        "gap_unavailable_n"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/solver_summary.csv",
+      "rows": 6,
+      "columns": [
+        "experiment",
+        "routing_solves",
+        "optimal",
+        "feasible_not_proven_optimal",
+        "unknown_without_incumbent",
+        "infeasible",
+        "model_invalid",
+        "other_status",
+        "timed_out_by_runtime_rule",
+        "termination_reason_unknown",
+        "runtime_median",
+        "runtime_p95",
+        "runtime_max",
+        "gap_median",
+        "gap_p95",
+        "gap_max",
+        "gap_available_n",
+        "gap_unavailable_n"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/slack.csv",
+      "rows": 136,
+      "columns": [
+        "experiment",
+        "alert_rate",
+        "lambda",
+        "method",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "constraint",
+        "nominal_tolerance",
+        "batch_records",
+        "feasible_batches",
+        "failed_batches",
+        "positive_slack_batches",
+        "positive_slack_fraction",
+        "slack_mean",
+        "slack_median",
+        "slack_max",
+        "continuous_tolerance_exceedances",
+        "continuous_excess_max"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/capacity_summary.csv",
+      "rows": 24,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "capacity_regime",
+        "method",
+        "batches",
+        "total_capacity_min",
+        "total_capacity_max",
+        "utilization_mean",
+        "utilization_min",
+        "utilization_max",
+        "worker_capacity_min",
+        "worker_capacity_max"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/capacity_batch_summary.csv",
+      "rows": 5240,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "capacity_regime",
+        "method",
+        "trial",
+        "batch",
+        "total_capacity",
+        "human_load",
+        "min_capacity",
+        "max_capacity",
+        "sd_capacity",
+        "utilization"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/capacity_workloads.csv",
+      "rows": 136240,
+      "columns": [
+        "experiment",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "trial",
+        "batch",
+        "worker",
+        "load",
+        "capacity",
+        "utilization"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/group_sizes.csv",
+      "rows": 1200,
+      "columns": [
+        "scenario",
+        "trial",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "method",
+        "group",
+        "n",
+        "positive_n"
+      ],
+      "removed_columns": [
+        "source_artifact"
+      ]
+    },
+    {
+      "target": "data/completeness.csv",
+      "rows": 5,
+      "columns": [
+        "phase",
+        "planned_scenarios",
+        "accounted_scenarios",
+        "complete_scenarios",
+        "failed_scenarios"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/monthly_counts.csv",
+      "rows": 8,
+      "columns": [
+        "month",
+        "n",
+        "fraud_n",
+        "prevalence"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/alert_summary.csv",
+      "rows": 6,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "trials",
+        "realised_rate_min",
+        "realised_rate_max",
+        "alerts_min",
+        "alerts_max",
+        "fraud_min",
+        "fraud_max",
+        "prevalence_min",
+        "prevalence_max"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/trials.csv",
+      "rows": 3650,
+      "columns": [
+        "experiment",
+        "trial",
+        "seed",
+        "scenario",
+        "method",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "epsilon_eo",
+        "epsilon_def",
+        "epsilon_cost",
+        "alpha_consult",
+        "soft",
+        "achieved_alert_rate",
+        "cost_per100",
+        "delta_eo",
+        "delta_def",
+        "delta_cost",
+        "delta_conc",
+        "expected_eo",
+        "realised_eo",
+        "optimality_gap",
+        "slack_eo",
+        "slack_def",
+        "slack_cost",
+        "expected_assignment_cost",
+        "complete",
+        "n",
+        "feasible_fraction",
+        "optimal_fraction",
+        "solver_runtime",
+        "concentration_all_cases",
+        "deferral_rate",
+        "fraud_prevalence",
+        "stream_cost_per100"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/solver_inventory.csv",
+      "rows": 28010,
+      "columns": [
+        "experiment",
+        "scenario",
+        "batch",
+        "solver_status",
+        "feasible",
+        "optimal",
+        "runtime_seconds",
+        "time_limit_seconds",
+        "timeout_by_runtime_rule",
+        "termination_reason_unknown",
+        "nonoptimal_feasible",
+        "infeasible",
+        "slack_used",
+        "continuous_violation",
+        "slack_values",
+        "actual_violations",
+        "optimality_gap",
+        "best_bound",
+        "expected_assignment_cost",
+        "objective_including_penalty",
+        "has_trial_record",
+        "unknown_without_incumbent",
+        "model_invalid"
+      ],
+      "removed_columns": [
+        "artifact"
+      ]
+    },
+    {
+      "target": "data/eo_batches.csv",
+      "rows": 10480,
+      "columns": [
+        "experiment",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "trial",
+        "seed",
+        "scenario",
+        "batch",
+        "n",
+        "expected_eo",
+        "realised_eo",
+        "included",
+        "reason"
+      ],
+      "removed_columns": [
+        "source_artifact"
+      ]
+    },
+    {
+      "target": "data/expert_heterogeneity.csv",
+      "rows": 3750,
+      "columns": [
+        "trial",
+        "seed",
+        "alert_rate",
+        "lambda",
+        "cases",
+        "positives",
+        "negatives",
+        "expert",
+        "tpr",
+        "fpr",
+        "accuracy",
+        "realised_cost_per100"
+      ],
+      "removed_columns": [
+        "source"
+      ]
+    },
+    {
+      "target": "data/expert_pool_summary.csv",
+      "rows": 150,
+      "columns": [
+        "trial",
+        "seed",
+        "alert_rate",
+        "lambda",
+        "cases",
+        "positives",
+        "negatives",
+        "tpr_min",
+        "tpr_max",
+        "fpr_min",
+        "fpr_max",
+        "tpr_span",
+        "fpr_span",
+        "mean_pairwise_disagreement"
+      ],
+      "removed_columns": [
+        "source"
+      ]
+    },
+    {
+      "target": "data/eo_fairdefer_source.csv",
+      "rows": 2554,
+      "columns": [
+        "experiment",
+        "alert_rate",
+        "lambda",
+        "grouping",
+        "capacity_regime",
+        "batch_size",
+        "experts",
+        "method",
+        "trial",
+        "seed",
+        "scenario",
+        "batch",
+        "n",
+        "expected_eo",
+        "realised_eo",
+        "included",
+        "reason"
+      ],
+      "removed_columns": [
+        "source_artifact"
+      ]
+    },
+    {
+      "target": "data/paired_trial_differences.csv",
+      "rows": 300,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "epsilon_eo",
+        "trial",
+        "valid",
+        "deccaf_delta_eo",
+        "fairdefer_delta_eo",
+        "diff_delta_eo",
+        "deccaf_delta_def",
+        "fairdefer_delta_def",
+        "diff_delta_def"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/paired_summary.csv",
+      "rows": 24,
+      "columns": [
+        "alert_rate",
+        "lambda",
+        "epsilon_eo",
+        "metric",
+        "n_valid_pairs",
+        "mean_diff",
+        "sd_diff",
+        "ci_low",
+        "ci_high",
+        "ci_excludes_zero",
+        "win_fraction_fairdefer_lower",
+        "ties",
+        "mean_deccaf",
+        "mean_fairdefer"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/hem_per_trial_regime.csv",
+      "rows": 900,
+      "columns": [
+        "trial",
+        "alert_rate",
+        "lambda",
+        "head",
+        "group",
+        "n_cases",
+        "n_pairs",
+        "mean_pred",
+        "mean_target",
+        "brier",
+        "ece",
+        "auroc"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/hem_summary_overall.csv",
+      "rows": 6,
+      "columns": [
+        "head",
+        "group",
+        "n_records",
+        "brier_median",
+        "brier_q25",
+        "brier_q75",
+        "ece_median",
+        "ece_q25",
+        "ece_q75",
+        "auroc_median",
+        "auroc_q25",
+        "auroc_q75",
+        "mean_pred_median",
+        "mean_target_median",
+        "min_cases"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/hem_summary_by_regime.csv",
+      "rows": 12,
+      "columns": [
+        "head",
+        "alert_rate",
+        "lambda",
+        "n_records",
+        "brier_median",
+        "brier_q25",
+        "brier_q75",
+        "ece_median",
+        "ece_q25",
+        "ece_q75",
+        "auroc_median",
+        "auroc_q25",
+        "auroc_q75",
+        "mean_pred_median",
+        "mean_target_median",
+        "min_cases"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/capacity_batch_level.csv",
+      "rows": 3930,
+      "columns": [
+        "method",
+        "alert_rate",
+        "lambda",
+        "trial",
+        "batch",
+        "n",
+        "human_capacity",
+        "human_assigned",
+        "total_utilisation",
+        "max_expert_utilisation",
+        "frac_experts_at_capacity",
+        "any_expert_at_capacity"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/capacity_summary_by_method.csv",
+      "rows": 3,
+      "columns": [
+        "method",
+        "n_batches",
+        "frac_batches_any_at_capacity",
+        "total_util_median",
+        "total_util_q25",
+        "total_util_q75",
+        "max_util_median",
+        "max_util_q25",
+        "max_util_q75",
+        "frac_experts_at_cap_mean",
+        "frac_experts_at_cap_median"
+      ],
+      "removed_columns": []
+    },
+    {
+      "target": "data/capacity_summary_by_regime.csv",
+      "rows": 18,
+      "columns": [
+        "method",
+        "alert_rate",
+        "lambda",
+        "n_batches",
+        "frac_batches_any_at_capacity",
+        "total_util_median",
+        "total_util_q25",
+        "total_util_q75",
+        "max_util_median",
+        "max_util_q25",
+        "max_util_q75",
+        "frac_experts_at_cap_mean",
+        "frac_experts_at_cap_median"
+      ],
+      "removed_columns": []
+    }
+  ],
+  "explicit_allowlist": [
+    "CONTENTS_SHA256.json",
+    "README.md",
+    "ai_prompt_excerpts.txt",
+    "configuration.json",
+    "data/alert_summary.csv",
+    "data/calibration_summary.csv",
+    "data/capacity_batch_level.csv",
+    "data/capacity_batch_summary.csv",
+    "data/capacity_summary.csv",
+    "data/capacity_summary_by_method.csv",
+    "data/capacity_summary_by_regime.csv",
+    "data/capacity_workloads.csv",
+    "data/completeness.csv",
+    "data/eo_batches.csv",
+    "data/eo_correlations.csv",
+    "data/eo_fairdefer_source.csv",
+    "data/expert_heterogeneity.csv",
+    "data/expert_pool_summary.csv",
+    "data/group_sizes.csv",
+    "data/hem_per_trial_regime.csv",
+    "data/hem_summary_by_regime.csv",
+    "data/hem_summary_overall.csv",
+    "data/monthly_counts.csv",
+    "data/paired_comparisons.csv",
+    "data/paired_summary.csv",
+    "data/paired_tradeoffs.csv",
+    "data/paired_trial_differences.csv",
+    "data/scalability.csv",
+    "data/slack.csv",
+    "data/solver_inventory.csv",
+    "data/solver_summary.csv",
+    "data/summary.csv",
+    "data/trials.csv",
+    "data/unavailable_trials.csv",
+    "environment.json",
+    "figures/eo_fairdefer.pdf",
+    "supplement.pdf",
+    "supplement.tex",
+    "tables/ablation.tex",
+    "tables/calibration.tex",
+    "tables/capacities.tex",
+    "tables/completeness.tex",
+    "tables/eo.tex",
+    "tables/failures.tex",
+    "tables/groups.tex",
+    "tables/main.tex",
+    "tables/paired.tex",
+    "tables/posthoc_capacity.tex",
+    "tables/posthoc_expert.tex",
+    "tables/posthoc_hem.tex",
+    "tables/posthoc_paired.tex",
+    "tables/scalability.tex",
+    "tables/solver.tex",
+    "tables/utilisation.tex"
+  ],
+  "zip_sha256": "c3c85627c04bafe7beb63caba4d8fea96992ef5bb3b662f1045f197afcc398bd",
+  "zip_bytes": 2698627,
+  "pdf_sha256": "b3583cedac5c1abb58ef3fe640ee8cd8c8f1d2c3e1267e54d7164d4bb6eeb76f",
+  "main_sha256": "9d50bd5003b67f7ec045c6b83c2531c73d777e36dbd986ba3265bcb037348edb"
+}

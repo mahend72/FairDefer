@@ -1,0 +1,97 @@
+{
+  "protocol": "baf_corrected_0_7",
+  "dataset_kind": "baf",
+  "splits": {
+    "alert": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "downstream": [
+      4,
+      5
+    ],
+    "validation": [
+      6
+    ],
+    "test": [
+      7
+    ]
+  },
+  "seed": 20260924,
+  "trials": 25,
+  "alert_rates": [
+    0.05,
+    0.15
+  ],
+  "lambdas": [
+    0.0114,
+    0.057,
+    0.285
+  ],
+  "batch_size": 1000,
+  "experts": 25,
+  "capacity_regimes": [
+    "balanced",
+    "skewed"
+  ],
+  "groupings": [
+    "age",
+    "synthetic"
+  ],
+  "age_cutoff": 50,
+  "restricted_labels": true,
+  "optuna_trials": 20,
+  "model_threads": 2,
+  "training_workers": 2,
+  "evaluation_workers": 4,
+  "solver": {
+    "time_limit": 300,
+    "workers": 1,
+    "scale": 10000
+  },
+  "fairness": {
+    "eo": 0.05,
+    "deferral": 0.02,
+    "concentration": 0.7,
+    "cost": null,
+    "cost_reference": 1.0,
+    "delta": 1.0,
+    "min_mass": 5.0,
+    "soft": true,
+    "rho_eo": 100.0,
+    "rho_def": 100.0,
+    "rho_cost": 100.0
+  },
+  "scalability": {
+    "batch_sizes": [
+      50,
+      100,
+      200,
+      500,
+      1000
+    ],
+    "experts": [
+      5,
+      10,
+      25,
+      50
+    ]
+  },
+  "submission_scope": {
+    "included": [
+      "main",
+      "ablation",
+      "groups",
+      "capacities",
+      "scalability",
+      "EO reliability",
+      "available calibration"
+    ],
+    "omitted": [
+      "full Pareto sweep"
+    ],
+    "omission_reason": "Computationally incomplete; excluded before evaluation for the submission deadline."
+  }
+}

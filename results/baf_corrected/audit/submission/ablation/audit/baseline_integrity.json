@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checked_batches": {
+    "DeCCaF": 1310
+  },
+  "pointwise_check": "Exact deterministic replay on the same candidate costs, case order, seed and capacities",
+  "global_check": "Frozen routing source plus fairness-disabled logs; no CP-SAT re-solve performed",
+  "worker_rates_check": "Shared observations and bundle; constant human estimates; automation unchanged",
+  "pairing_artifact": "paired_input_fingerprints.csv",
+  "errors": []
+}

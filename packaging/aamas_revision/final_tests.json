@@ -1,0 +1,13 @@
+{
+  "tests": 129,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 129,
+  "original_test_sha256": "6fc8f17282712e0de2da8d816c68c3b7bb84ff18763002358fc3c9effc8a6e7d",
+  "adaptation": {
+    "Fairdefer-manuscript.tex": "AAMAS-manuscript.tex"
+  },
+  "identical_assertions_and_logic": true,
+  "returncode": 0
+}

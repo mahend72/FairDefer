@@ -1,0 +1,24 @@
+{
+  "aamas_revision_checks_passed": true,
+  "submission_manifest_sha256": "2b60245a3b1f1737822f8a51292af329785a92f0abed9bb4c564fa95751e7154",
+  "numeric_table_cells_checked": 168,
+  "matching_citations": 10,
+  "duplicate_labels": 0,
+  "eo_eligible_all": 10216,
+  "eo_excluded_all": 264,
+  "eo_eligible_fairdefer": 2554,
+  "original_aggregate_replay": {
+    "created_utc": "2026-10-05T20:15:56.010834+00:00",
+    "passed": true,
+    "issues": [],
+    "trials": 3650,
+    "failed_trials": 5,
+    "claims_reviewed": 187,
+    "manuscript_sha256": null,
+    "interpretation": "Exact derived-file replay, numeric source hashes and stale/structural checks; semantic claims additionally require documented human/agent review"
+  },
+  "aamas_manuscript_checker_passed": true,
+  "checker_contract": "All original derived-output protections retained; current embedded AAMAS tables compared directly to sealed evidence; only actual document labels checked. Sealed legacy checker retained unchanged for provenance.",
+  "empirical_prose_source_checks_passed": true,
+  "manuscript_sha256": "9d50bd5003b67f7ec045c6b83c2531c73d777e36dbd986ba3265bcb037348edb"
+}

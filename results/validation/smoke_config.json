@@ -1,0 +1,87 @@
+{
+  "protocol": "synthetic_fixture_only",
+  "dataset_kind": "toy",
+  "data": "results/validation/TOY_NOT_BAF.csv",
+  "output": "results/validation",
+  "splits": {
+    "alert": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "downstream": [
+      4,
+      5,
+      6
+    ],
+    "validation": [
+      7
+    ],
+    "test": [
+      8
+    ]
+  },
+  "seed": 20260924,
+  "trials": 2,
+  "alert_rates": [
+    0.15
+  ],
+  "lambdas": [
+    0.057
+  ],
+  "batch_size": 50,
+  "experts": 3,
+  "capacity_regimes": [
+    "balanced",
+    "skewed"
+  ],
+  "groupings": [
+    "age",
+    "synthetic"
+  ],
+  "age_cutoff": 50,
+  "restricted_labels": true,
+  "optuna_trials": 1,
+  "model_threads": 1,
+  "solver": {
+    "time_limit": 20,
+    "workers": 1,
+    "scale": 10000
+  },
+  "fairness": {
+    "eo": 0.05,
+    "deferral": 0.02,
+    "concentration": 0.7,
+    "cost": null,
+    "cost_reference": 1.0,
+    "delta": 1.0,
+    "min_mass": 1,
+    "soft": true,
+    "rho_eo": 100.0,
+    "rho_def": 100.0,
+    "rho_cost": 100.0
+  },
+  "pareto": {
+    "deferral": [
+      0,
+      0.1
+    ],
+    "cost": [
+      0,
+      0.1
+    ],
+    "concentration": [
+      0.5,
+      1.0
+    ]
+  },
+  "scalability": {
+    "batch_sizes": [
+      50
+    ],
+    "experts": [
+      3
+    ]
+  }
+}

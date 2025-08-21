@@ -1,0 +1,13 @@
+{
+  "attempted": false,
+  "compiled": false,
+  "missing_assets": [
+    "ijcai19.sty",
+    "named.bst",
+    "ijcai19.bib"
+  ],
+  "venue_requirements_confirmed": false,
+  "page_limit_verified": false,
+  "note": "Target venue/track/page limit and bibliography authenticity require confirmation; no fabricated references or replacement style",
+  "missing_toolchain": "latexmk"
+}

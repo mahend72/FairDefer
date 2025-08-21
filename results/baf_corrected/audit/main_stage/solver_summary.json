@@ -1,0 +1,17 @@
+{
+  "routing_solves": 5240,
+  "non_solver_baseline_batches": 5240,
+  "optimal": 5200,
+  "feasible_not_proven_optimal": 40,
+  "infeasible": 0,
+  "failed_no_incumbent": 0,
+  "timeouts_by_runtime_rule": 40,
+  "termination_reason_unknown": 0,
+  "runtime_median": 25.9909848815,
+  "runtime_p95": 91.32589265925004,
+  "gap_observed": 5240,
+  "gap_missing": 0,
+  "gap_median": 0.0,
+  "gap_p95": 0.0,
+  "gap_max": 0.2557387151440456
+}

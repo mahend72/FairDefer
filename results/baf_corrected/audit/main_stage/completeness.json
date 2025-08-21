@@ -1,0 +1,10 @@
+{
+  "planned": 1200,
+  "actual": 1200,
+  "completed": 1200,
+  "failed": 0,
+  "duplicates": 0,
+  "missing": 0,
+  "unexpected": [],
+  "missing_keys": []
+}

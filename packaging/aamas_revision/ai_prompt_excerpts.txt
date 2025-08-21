@@ -1,0 +1,102 @@
+Retained AI-assistance instructions — anonymous excerpts
+
+These are verbatim excerpts from retained user instructions, not a complete
+prompt archive and not reconstructed prompts. Project/file names in these
+excerpts are generic paper names, not author identities. No system prompts,
+account identifiers, usernames, private paths or session identifiers are included.
+Exact historical AI model snapshots/versions are unavailable in the retained
+project artifacts. The known tool is OpenAI Codex; that product name is not an
+exact model-version identifier. No missing version is inferred here.
+
+1. Original implementation specification (excerpt)
+
+"The LaTeX manuscript is the specification, but do not blindly assume that
+numerical results currently written in the manuscript are correct. The
+implementation and generated experimental artifacts are the source of truth."
+
+"Do not fabricate experimental results."
+
+"Do not hard-code manuscript result numbers simply to reproduce the tables."
+
+"Implement the instance-conditional human expertise models specified in the
+manuscript."
+
+"Expert identity must be included as a categorical/input feature."
+
+"If it is not specified, use an academically defensible method, document it
+explicitly, and do not conceal the choice."
+
+2. Corrected temporal protocol (excerpt)
+
+"Yes. Correct the temporal protocol to:
+
+* Months 0–3: upstream alert/risk-model training
+* Months 4–5: downstream automated-worker and human-expertise-model training
+* Month 6: validation, hyperparameter tuning, calibration, threshold/fairness-parameter selection
+* Month 7: final held-out test"
+
+"The downloaded BAF dataset contains months 0–7 only, so the manuscript's
+current reference to month 8 is an error."
+
+"Apply the frozen upstream model to months 4–5 when constructing the downstream
+training/alert data. Do not retrain it using months 4–5."
+
+3. Statistical and methodological verification (excerpt)
+
+"Make clear that these intervals quantify variation across the simulated
+experimental trials, not necessarily population-level uncertainty over
+independently sampled BAF datasets."
+
+"The previous toy check reporting identical assignments across paired runs
+should be treated only as a software sanity check, not as empirical evidence."
+
+"Do not accidentally report the CP-SAT expected objective as the realised
+test cost."
+
+4. Freeze and evidence reconciliation (excerpt)
+
+"The experiment determines the paper. The paper must never determine the experiment."
+
+"If the evidence contradicts the current manuscript, change the manuscript—not
+the experiment."
+
+5. Submission-scope amendment (excerpt)
+
+"State that, because the predefined full Pareto sweep contains 9,750 evaluations
+and is projected to require approximately one month of additional computation,
+it will not be part of the current submission evidence set."
+
+"This decision is based solely on computational feasibility and the submission
+deadline, not on Pareto outcomes."
+
+"Do not call this a Pareto analysis."
+
+6. Descriptive heterogeneity and EO presentation (excerpt)
+
+"Do NOT run a new experiment."
+
+"Use only quantities derivable from already-generated simulator/expert outputs."
+
+"Do NOT attach naive IID p-values or ordinary IID confidence intervals to the
+batch correlations."
+
+"A method may reduce average realised EO while the expected-EO proxy still has
+weak batchwise predictive reliability."
+
+7. Supplement packaging instruction (excerpt)
+
+"Do NOT rerun experiments."
+"Do NOT modify sealed empirical artifacts."
+"Use only existing frozen outputs and derived analyses."
+"Supplement must remain fully anonymous."
+"Build the supplement from an explicit allowlist."
+"Do not reconstruct or invent missing prompts or version information."
+
+Scope of this record
+
+These excerpts preserve available directions concerning implementation,
+methodological constraints, uncertainty interpretation, freeze discipline and
+presentation. They do not establish a complete history of every model response,
+earlier drafting session or initial hypothesis-development step. Missing history
+is disclosed, not represented as known. Human authors remain accountable for
+methodology, numerical accuracy, bias, citations and the final submission.

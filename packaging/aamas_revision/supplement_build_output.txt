@@ -1,0 +1,228 @@
+warning: libertine.sty:308: 
+Requested font "[LinLibertine_R.otf]/OT" at 9.99997pt
+warning: libertine.sty:308: Requested font "[LinLibertine_R.otf]/OT" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_RBI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_R.otf]/OT" at 9.99997pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_R.otf]/OT" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_RI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_RBO.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZ.otf]/OT" at 9.99997pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZ.otf]/OT" at 10.00003pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZ.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:361: Requested font "[LinLibertine_DR.otf]/OT" at 9.99997pt
+warning: libertine.sty:361: Requested font "[LinLibertine_DR.otf]/OT" at 10.00003pt
+warning: libertine.sty:361: Requested font "[LinLibertine_DR.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_M.otf]/OT" at 9.99997pt
+warning: libertine.sty:427: Requested font "[LinLibertine_M.otf]/OT" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_M.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_MB.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_MO.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_MBO.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:436: Requested font "[LinBiolinum_K.otf]/OT" at 9.99997pt
+warning: libertine.sty:436: Requested font "[LinBiolinum_K.otf]/OT" at 10.00003pt
+warning: libertine.sty:436: Requested font "[LinBiolinum_K.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:437: Requested font "[LinLibertine_I.otf]/OT" at 9.99997pt
+warning: libertine.sty:437: Requested font "[LinLibertine_I.otf]/OT" at 10.00003pt
+warning: libertine.sty:437: Requested font "[LinLibertine_I.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 6.0pt
+warning: supplement.tex:11: Requested font "cmmi12" at 12.0pt
+warning: supplement.tex:11:  -> cmmi12
+warning: supplement.tex:11: Requested font "cmmi8" at 8.0pt
+warning: supplement.tex:11:  -> cmmi8
+warning: supplement.tex:11: Requested font "cmmi6" at 6.0pt
+warning: supplement.tex:11:  -> cmmi6
+warning: supplement.tex:11: Requested font "cmsy10" at 12.0pt
+warning: supplement.tex:11:  -> cmsy10
+warning: supplement.tex:11: Requested font "cmsy8" at 8.0pt
+warning: supplement.tex:11:  -> cmsy8
+warning: supplement.tex:11: Requested font "cmsy6" at 6.0pt
+warning: supplement.tex:11:  -> cmsy6
+warning: supplement.tex:11: Requested font "cmex10" at 12.0pt
+warning: supplement.tex:11:  -> cmex10
+warning: supplement.tex:11: Requested font "cmex8" at 8.0pt
+warning: supplement.tex:11:  -> cmex8
+warning: supplement.tex:11: Requested font "cmex7" at 6.0pt
+warning: supplement.tex:11:  -> cmex7
+warning: supplement.tex:11: 
+Requested font "msam10" at 12.0pt
+warning: supplement.tex:11:  -> msam10
+warning: supplement.tex:11: Requested font "msam10" at 8.0pt
+warning: supplement.tex:11:  -> msam10
+warning: supplement.tex:11: Requested font "msam7" at 6.0pt
+warning: supplement.tex:11:  -> msam7
+warning: supplement.tex:11: 
+Requested font "msbm10" at 12.0pt
+warning: supplement.tex:11:  -> msbm10
+warning: supplement.tex:11: Requested font "msbm10" at 8.0pt
+warning: supplement.tex:11:  -> msbm10
+warning: supplement.tex:11: Requested font "msbm7" at 6.0pt
+warning: supplement.tex:11:  -> msbm7
+warning: supplement.tex:11: Requested font "cmr12" at 12.0pt
+warning: supplement.tex:11:  -> cmr12
+warning: supplement.tex:11: Requested font "cmr8" at 8.0pt
+warning: supplement.tex:11:  -> cmr8
+warning: supplement.tex:11: Requested font "cmr6" at 6.0pt
+warning: supplement.tex:11:  -> cmr6
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:11: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:17: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:23: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: supplement.tex:23: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 5.0pt
+warning: supplement.tex:23: Requested font "cmex7" at 7.0pt
+warning: supplement.tex:23:  -> cmex7
+warning: supplement.tex:23: Requested font "cmex7" at 5.0pt
+warning: supplement.tex:23:  -> cmex7
+warning: supplement.tex:23: Requested font "msam10" at 10.0pt
+warning: supplement.tex:23:  -> msam10
+warning: supplement.tex:23: Requested font "msam7" at 7.0pt
+warning: supplement.tex:23:  -> msam7
+warning: supplement.tex:23: Requested font "msam5" at 5.0pt
+warning: supplement.tex:23:  -> msam5
+warning: supplement.tex:23: Requested font "msbm10" at 10.0pt
+warning: supplement.tex:23:  -> msbm10
+warning: supplement.tex:23: Requested font "msbm7" at 7.0pt
+warning: supplement.tex:23:  -> msbm7
+warning: supplement.tex:23: Requested font "msbm5" at 5.0pt
+warning: supplement.tex:23:  -> msbm5
+warning: tables/main.tex:1: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: tables/main.tex:5: Requested font "cmmi9" at 9.0pt
+warning: tables/main.tex:5:  -> cmmi9
+warning: tables/main.tex:5: Requested font "cmsy9" at 9.0pt
+warning: tables/main.tex:5:  -> cmsy9
+warning: tables/main.tex:5: Requested font "cmex9" at 9.0pt
+warning: tables/main.tex:5:  -> cmex9
+warning: tables/main.tex:5: Requested font "msam10" at 9.0pt
+warning: tables/main.tex:5:  -> msam10
+warning: tables/main.tex:5: Requested font "msbm10" at 9.0pt
+warning: tables/main.tex:5:  -> msbm10
+warning: tables/main.tex:5: Requested font "cmr9" at 9.0pt
+warning: tables/main.tex:5:  -> cmr9
+warning: supplement.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:255: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:294: Requested font "[LinLibertine_M.otf]/OT:script=latn;language=dflt;" at 10.0pt
+warning: libertine.sty:308: 
+Requested font "[LinLibertine_R.otf]/OT" at 9.99997pt
+warning: libertine.sty:308: Requested font "[LinLibertine_R.otf]/OT" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_RBI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:308: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_R.otf]/OT" at 9.99997pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_R.otf]/OT" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_RI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:319: Requested font "[LinBiolinum_RBO.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZ.otf]/OT" at 9.99997pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZ.otf]/OT" at 10.00003pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZ.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:338: Requested font "[LinLibertine_RZI.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:361: Requested font "[LinLibertine_DR.otf]/OT" at 9.99997pt
+warning: libertine.sty:361: Requested font "[LinLibertine_DR.otf]/OT" at 10.00003pt
+warning: libertine.sty:361: Requested font "[LinLibertine_DR.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_M.otf]/OT" at 9.99997pt
+warning: libertine.sty:427: Requested font "[LinLibertine_M.otf]/OT" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_M.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_MB.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_MO.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:427: Requested font "[LinLibertine_MBO.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:436: Requested font "[LinBiolinum_K.otf]/OT" at 9.99997pt
+warning: libertine.sty:436: Requested font "[LinBiolinum_K.otf]/OT" at 10.00003pt
+warning: libertine.sty:436: Requested font "[LinBiolinum_K.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: libertine.sty:437: Requested font "[LinLibertine_I.otf]/OT" at 9.99997pt
+warning: libertine.sty:437: Requested font "[LinLibertine_I.otf]/OT" at 10.00003pt
+warning: libertine.sty:437: Requested font "[LinLibertine_I.otf]/OT:script=latn;language=dflt;" at 10.00003pt
+warning: hyperref.sty:4873: Requested font "pzdr" at 0.00002pt
+warning: hyperref.sty:4873:  -> pzdr
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 6.0pt
+warning: supplement.tex:11: Requested font "cmmi12" at 12.0pt
+warning: supplement.tex:11:  -> cmmi12
+warning: supplement.tex:11: Requested font "cmmi8" at 8.0pt
+warning: supplement.tex:11:  -> cmmi8
+warning: supplement.tex:11: Requested font "cmmi6" at 6.0pt
+warning: supplement.tex:11:  -> cmmi6
+warning: supplement.tex:11: Requested font "cmsy10" at 12.0pt
+warning: supplement.tex:11:  -> cmsy10
+warning: supplement.tex:11: Requested font "cmsy8" at 8.0pt
+warning: supplement.tex:11:  -> cmsy8
+warning: supplement.tex:11: Requested font "cmsy6" at 6.0pt
+warning: supplement.tex:11:  -> cmsy6
+warning: supplement.tex:11: Requested font "cmex10" at 12.0pt
+warning: supplement.tex:11:  -> cmex10
+warning: supplement.tex:11: Requested font "cmex8" at 8.0pt
+warning: supplement.tex:11:  -> cmex8
+warning: supplement.tex:11: Requested font "cmex7" at 6.0pt
+warning: supplement.tex:11:  -> cmex7
+warning: supplement.tex:11: 
+Requested font "msam10" at 12.0pt
+warning: supplement.tex:11:  -> msam10
+warning: supplement.tex:11: Requested font "msam10" at 8.0pt
+warning: supplement.tex:11:  -> msam10
+warning: supplement.tex:11: Requested font "msam7" at 6.0pt
+warning: supplement.tex:11:  -> msam7
+warning: supplement.tex:11: 
+Requested font "msbm10" at 12.0pt
+warning: supplement.tex:11:  -> msbm10
+warning: supplement.tex:11: Requested font "msbm10" at 8.0pt
+warning: supplement.tex:11:  -> msbm10
+warning: supplement.tex:11: Requested font "msbm7" at 6.0pt
+warning: supplement.tex:11:  -> msbm7
+warning: supplement.tex:11: Requested font "cmr12" at 12.0pt
+warning: supplement.tex:11:  -> cmr12
+warning: supplement.tex:11: Requested font "cmr8" at 8.0pt
+warning: supplement.tex:11:  -> cmr8
+warning: supplement.tex:11: Requested font "cmr6" at 6.0pt
+warning: supplement.tex:11:  -> cmr6
+warning: supplement.tex:11: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:11: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 14.4pt
+warning: supplement.tex:17: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: supplement.tex:23: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: supplement.tex:23: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 5.0pt
+warning: supplement.tex:23: Requested font "cmex7" at 7.0pt
+warning: supplement.tex:23:  -> cmex7
+warning: supplement.tex:23: Requested font "cmex7" at 5.0pt
+warning: supplement.tex:23:  -> cmex7
+warning: supplement.tex:23: Requested font "msam10" at 10.0pt
+warning: supplement.tex:23:  -> msam10
+warning: supplement.tex:23: Requested font "msam7" at 7.0pt
+warning: supplement.tex:23:  -> msam7
+warning: supplement.tex:23: Requested font "msam5" at 5.0pt
+warning: supplement.tex:23:  -> msam5
+warning: supplement.tex:23: Requested font "msbm10" at 10.0pt
+warning: supplement.tex:23:  -> msbm10
+warning: supplement.tex:23: Requested font "msbm7" at 7.0pt
+warning: supplement.tex:23:  -> msbm7
+warning: supplement.tex:23: Requested font "msbm5" at 5.0pt
+warning: supplement.tex:23:  -> msbm5
+warning: tables/main.tex:1: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: tables/main.tex:5: Requested font "cmmi9" at 9.0pt
+warning: tables/main.tex:5:  -> cmmi9
+warning: tables/main.tex:5: Requested font "cmsy9" at 9.0pt
+warning: tables/main.tex:5:  -> cmsy9
+warning: tables/main.tex:5: Requested font "cmex9" at 9.0pt
+warning: tables/main.tex:5:  -> cmex9
+warning: tables/main.tex:5: Requested font "msam10" at 9.0pt
+warning: tables/main.tex:5:  -> msam10
+warning: tables/main.tex:5: Requested font "msbm10" at 9.0pt
+warning: tables/main.tex:5:  -> msbm10
+warning: tables/main.tex:5: Requested font "cmr9" at 9.0pt
+warning: tables/main.tex:5:  -> cmr9
+warning: supplement.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: supplement.tex:294: Requested font "[LinLibertine_M.otf]/OT:script=latn;language=dflt;" at 10.0pt
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

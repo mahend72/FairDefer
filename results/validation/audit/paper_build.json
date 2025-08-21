@@ -1,0 +1,16 @@
+{
+  "ready": false,
+  "issues": [
+    "Toy/synthetic fixture results cannot enter the BAF manuscript",
+    "Publication requires 25 trials, not reduced smoke coverage",
+    "Incomplete main: 8 scenario summaries; need 48 complete 25-trial scenarios",
+    "Incomplete groups: 4 scenario summaries; need 24 complete 25-trial scenarios",
+    "Incomplete ablation: 5 scenario summaries; need 30 complete 25-trial scenarios",
+    "Incomplete pareto: 9 scenario summaries; need 390 complete 25-trial scenarios",
+    "Incomplete scalability: 1 scenario summaries; need 20 complete 25-trial scenarios",
+    "Missing original publication asset: ijcai19.sty",
+    "Missing original publication asset: named.bst",
+    "Missing original publication asset: ijcai19.bib",
+    "No latexmk or pdflatex installation"
+  ]
+}

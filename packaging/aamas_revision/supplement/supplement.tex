@@ -1,0 +1,358 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{libertine,amsmath,amssymb,booktabs,longtable,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={FairDefer: Anonymous Supplementary Material},pdfauthor={},pdfsubject={},pdfkeywords={}}
+\title{FairDefer: Anonymous Supplementary Material}
+\author{Anonymous submission}
+\date{}
+\begin{document}
+\maketitle
+\section{Additional Experimental Details}
+This technical supplement expands the completed, frozen evaluation. It is not
+an extended replacement for the main paper. No new experiment, model fitting,
+routing evaluation or parameter selection was performed to prepare it.
+All numerical tables below are read from retained submission outputs.
+
+\subsection{Synthetic experts and restricted observations}
+The reviewers are controlled simulated error processes, not observed humans.
+Their inputs are customer age, income, credit-risk score, name/email similarity,
+24-hour application velocity, and session length in minutes. Feature medians,
+means and standard deviations are fitted on downstream training data only.
+Non-finite inputs are replaced with the corresponding median; standard
+deviations are floored at $10^{-6}$ and standardised values are clipped to
+$[-4,4]$. For each expert, independent standard normal draws define FN and FP
+intercepts $-1.1+0.65Z$ and $-2.3+0.65Z$, a threshold tendency $0.4Z$, and
+separate feature coefficients $0.5Z$. The sigmoid of the feature score plus
+intercept and threshold gives the FN probability; the FP score subtracts the
+threshold tendency. A SplitMix64 uniform draw keyed by case ID, expert and
+simulation seed determines the realised decision conditional on the true label.
+Repeated queries and reordering do not redraw that decision.
+
+One uniformly selected expert $o(j)$ supplies the observed decision for each
+downstream/validation case. HEM-FN uses positive alerted training cases with
+target $\mathbb I[\hat y_{o(j)}=0]$; HEM-FP uses negative cases with target
+$\mathbb I[\hat y_{o(j)}=1]$. Expert identity is categorical. Error/non-error
+rebalancing is followed by odds correction and validation calibration.
+WorkerRates uses Jeffreys-smoothed per-worker constants from the same restricted
+training observations, not extra labels. Routing never receives simulator
+probabilities, test labels or realised expert decisions. Those decisions and
+labels are used at the simulation/evaluation boundary only.
+
+\subsection{Capacities, groups and batch construction}
+For actual batch size $N$ and $J$ humans, the total budget is
+$H=\lfloor NJ/(J+1)\rfloor$. Balanced weights are independent
+$\mathrm{Uniform}(0.75,1.25)$ draws; skewed weights are
+$\mathrm{LogNormal}(0,1)$ draws. Normalise weights to sum to $H$, take floors,
+then allocate remaining units to the largest fractional remainders, breaking
+ties by stable worker order. Thus both regimes have the same total budget.
+Automation is unconstrained. Main batches contain at most 1,000 alerts and
+25 humans; the final batch may be smaller. Seeded permutations define batch order.
+Age groups use $<50$ versus $\geq50$. The fixed synthetic stress grouping uses
+a keyed Bernoulli draw with probability
+$0.03+0.20\mathbb I[\mathrm{age}\geq50]+0.08\mathbb I[\mathrm{income}<0.3]$.
+These rules are label-free and were not chosen from held-out results.
+
+\subsection{Exact expected-cost parity (F3)}\label{supp:f3}
+Let $\ell_{ij}=\hat p_j\hat e^{\rm FN}_{ij}+
+(1-\hat p_j)\lambda\hat e^{\rm FP}_{ij}$ and
+$L_g=\sum_{j\in g,i}\ell_{ij}a_{ij}$, $L=\sum_{j,i}\ell_{ij}a_{ij}$.
+The continuous target is
+\[
+ \left|\frac{L_g}{N_g}-\frac{L}{N}\right|
+ \leq\epsilon_{\rm cost} C_{\rm ref}+s_g,
+ \qquad C_{\rm ref}=1.
+\]
+The reference is a fixed unit false-negative cost: it is not a test-dependent
+baseline, a group-specific estimate, or a normalisation by realised loss.
+F3 is disabled in the main comparison. In the Only Cost and All routing
+ablations, $\epsilon_{\rm cost}=0.02$.
+
+For CP-SAT, $S=10^4$, $c_{ij}=\operatorname{rint}(S\ell_{ij})$,
+$G_g=\sum_{j\in g,i}c_{ij}a_{ij}$ and $C=\sum_{j,i}c_{ij}a_{ij}$.
+Writing $D=SNN_g$, the implemented pair of inequalities is
+\[
+ \pm(NG_g-N_gC)\leq
+ \lfloor\epsilon_{\rm cost} C_{\rm ref}D+10^{-9}\rfloor+u z_g,
+ \quad u=\max(1,\lceil D/S\rceil),\quad z_g\in\mathbb Z_{\geq0}.
+\]
+Reported natural-unit slack is $s_g=u z_g/D$. Its scaled objective coefficient
+is $\max(1,\operatorname{round}(\rho_{\rm cost}Su/D))$ when the penalty is
+positive (zero when the configured penalty is zero). The integer upper bound
+is $\lceil\max(1,\lambda)D/u\rceil+1$. The strict variant sets the slack term
+to zero. Rounding follows the frozen numerical implementation, including
+nearest-even rounding for cost coefficients. The objective is scaled total
+expected assignment cost plus the three enabled slack penalties, not a product.
+
+\subsection{Other constraints and solver settings}
+Every case has exactly one worker; human capacities and F2 are hard.
+F0 compares expected TPRs only for groups with expected positive mass at least
+$m=5$, using denominator floor $\delta=1$. Expected TP contributions and
+denominators are scaled/rounded; denominator greatest common divisors reduce
+cross-product coefficients. F1 uses the group-to-batch deferral cross product
+$N D_g-N_gD_{\rm all}$ with denominator $NN_g$. F2 caps each human's group
+assignments at $\lfloor\alpha N_g+10^{-9}\rfloor$. The reported concentration
+metric instead divides by that group's human deferrals, so it is not F2 itself.
+
+CP-SAT uses one search worker, a 300-second limit per batch and a purpose-derived
+seed. Main FairDefer uses EO tolerances .02/.05, deferral tolerance .02 and
+$\alpha=.7$; all three slack penalties are 100 and soft mode is enabled.
+Wall-clock limits can make incumbents hardware-dependent despite fixed seeds.
+OPTIMAL, FEASIBLE and UNKNOWN without an incumbent are distinct outcomes;
+UNKNOWN does not establish infeasibility. Zero recorded slack does not imply
+exact satisfaction of unrounded continuous constraints.
+
+\section{Expert Heterogeneity}\label{supp:heterogeneity}
+Across 150 frozen main trial--regime alert populations, the 3,750 human-expert
+records have TPR range 0.1475--0.9931 and FPR range 0.0082--0.7598. Median
+within-pool mean pairwise disagreement is 29.34\%. These are descriptive
+properties of controlled simulated experts, not estimates of variation in
+human-reviewer populations. The retained test bundles already contained all
+25 simulated decisions per alert. No expert was resimulated for this analysis.
+
+TPR/FPR use each expert's decisions on the same full alert population,
+not only cases assigned to that expert. Disagreement averages all 300 unordered
+human pairs per pool: if $k$ humans predict positive on a case, its fraction
+is $k(25-k)/300$. The reported median is over the 150 pool means. Reused test
+examples and pools mean these records are not independent population samples.
+The two heterogeneity CSVs retain every expert/pool row, with identifying
+source-path fields removed from the submission copies only.
+
+\section{Full Main Comparisons}\label{supp:main}
+Cost/100 is realised cost per 100 alerts from final routed decisions, not the
+CP-SAT objective. EO, deferral, realised-cost and consultation-concentration
+disparities remain separate. Tables give mean $\pm$ the predefined Student-$t$
+95\% CI half-width, followed by the available trial count in brackets. An NA
+is not replaced with zero; in particular all-automated concentration is undefined.
+Table values are rounded for display only; CSVs retain the stored precision.
+The main paper calls the implemented pointwise OvA policy OvA-Greedy.
+\input{tables/main.tex}
+
+\subsection{Paired comparisons}\label{supp:paired}
+Differences are FairDefer minus the named baseline. Negative cost differences
+favour FairDefer in realised cost, not necessarily in every fairness dimension.
+All paired methods share verified inputs: seed, alerts, expert pools and
+observations, batches, capacities, groups and risk predictions. Strictly
+lower cost counts as a win; ties do not. CIs use trial-level paired differences,
+not separate marginal intervals or batches as independent replicates.
+The relative-cost column in the supporting paired-tradeoff CSV is a fraction,
+not a percentage. No new hypothesis test was introduced for this supplement.
+\input{tables/paired.tex}
+
+\section{Routing-Constraint Ablations}\label{supp:ablation}
+These ablations disable EO (F0). None/DeCCaF, Only Def, Only Cost, Only Conc and
+All mean the independent combinations of F1--F3; All is not the main FairDefer
+configuration. Five of 750 planned trial-policy results are unavailable because
+at least one required batch returned UNKNOWN without an incumbent. No full-trial
+metric is inferred for those records. Their identities and batch diagnostics
+are retained below and in the supporting CSVs. Available $n$ appears with every
+estimate: incomplete aggregates are not represented as complete 25-trial
+comparisons, and unequal 23-, 24- or 25-trial coverage is not treated as matched.
+\input{tables/ablation.tex}
+\input{tables/failures.tex}
+
+\section{Group-Definition Sensitivity}\label{supp:groups}
+Both fixed group constructions use the same frozen pipeline. The tables retain
+all regimes and both routing methods; the group-size CSV supplies all observed
+group counts and positive counts. No grouping was redesigned after evaluation.
+\input{tables/groups.tex}
+
+\section{Capacity Sensitivity}\label{supp:capacities}
+Balanced and skewed allocations preserve the same total human budget.
+Utilisation is assigned human load divided by available human capacity.
+Workload summaries are descriptive batch statistics, not trial-level CIs.
+The workload CSV retains per-worker observations, including unused capacity.
+\input{tables/capacities.tex}
+\input{tables/utilisation.tex}
+
+\section{Calibration and EO Reliability}\label{supp:eo}
+Calibration uses ten fixed equal-width bins and the frozen validation-fitted
+calibrator. ECE is weighted by bin sample count; Brier is mean squared error.
+No test-period recalibration was performed. Whole-test overall ECE is
+\emph{not available from retained frozen outputs}: group ECEs cannot simply be
+averaged to recover it. The complete table distinguishes group/overall,
+all-test/alerted scope, sample ranges and available metric counts. Overall
+whole-test Brier can be recovered by sample-weighting retained group Briers.
+
+Expected EO uses estimated positive mass and predicted worker TPR, with the
+same eligible groups used for realised EO. All observed exclusions record
+fewer than two expected-mass-eligible groups. The audit retains 10,216 eligible
+records and 264 exclusions across all main methods. Twelve FairDefer strata
+contain 2,554 eligible records. Pearson correlations range from $-0.1544$ to
+$0.0908$ and Spearman from $-0.1892$ to $0.1774$ for these strata.
+No eligibility rule, denominator, pooling or filtering changed after observing
+these results. Constant-series correlations remain undefined where recorded.
+
+These are descriptive regime--method correlations. Trials reuse fixed BAF test
+cases; batches are not independent samples, and no naive IID p-values or
+correlation CIs are attached. Weak batchwise predictive agreement is distinct
+from lower mean realised EO relative to a baseline. No overall pooled
+correlation is substituted for the predefined strata.
+\input{tables/calibration.tex}
+\input{tables/eo.tex}
+\begin{figure}[htbp]
+\centering\includegraphics[width=.98\linewidth]{figures/eo_fairdefer.pdf}
+\caption{The two pre-specified FairDefer settings on all 2,554 eligible frozen
+batch records, stratified by operating regime. This is the retained main-paper
+figure, not a new routing experiment or a post-hoc filtered correlation analysis.}
+\end{figure}
+
+\section{Scalability, Solver Behaviour and Slack}\label{supp:solver}
+The complete grid uses 25 trials per combination, with FairDefer-.05 at
+nominal alert rate .15 and $\lambda=.057$. It does not establish performance
+for untested configurations. Reported runtime is actual solver wall time.
+Gap is $(\mathrm{objective}-\mathrm{bound})/\max(|\mathrm{objective}|,10^{-12})$;
+the objective includes enabled slack penalties. Runtime-based time-limit flags
+are distinct from solver status and are not inferred optimality proofs.
+No high-runtime or non-optimal outcome is excluded.
+\input{tables/scalability.tex}
+\input{tables/solver.tex}
+No feasible constrained batch required positive recorded slack. All enabled
+constraint summaries, including zero-slack rows and missing failed-batch
+values, are retained in the slack CSV. In the main stage, 257 batches exceeded
+the unrounded EO tolerance within recorded rounding bounds; maximum excess
+was about $8.84\times10^{-5}$. This is not exact continuous fairness satisfaction.
+Fourteen UNKNOWN batch records across the included audits are not fourteen
+failed full trials: the unavailable full-trial denominator remains five.
+
+\section{Post-hoc Analyses After Evidence Freeze}\label{supp:posthoc}
+These analyses were added after the submission evidence was frozen. They only
+read already-retained trial summaries, held-out prediction bundles and routing
+records, each checked against the sealed checksum inventory before use. No model
+was retrained, no routing/experiment was rerun, no seed, configuration or
+routing parameter changed, no failed trial was retried or imputed, and the sealed
+raw artifacts were not modified. Every trial reuses the same fixed BAF test
+month, so records are not independent samples. Intervals below are descriptive
+and are not multiplicity-adjusted; no $p$-values are reported.
+
+\subsection{Paired fairness differences}\label{supp:posthoc_paired}
+For each of the six regimes and each EO tolerance, the paired difference for a
+trial is FairDefer minus DeCCaF in realised $\Delta_{\mathrm{EO}}$ or
+$\Delta_{\mathrm{def}}$, computed from the two trial-level results of the same
+trial, regime, seed, alerts, experts and capacity realisations. The CI is the
+Student-$t$ interval $\bar d\pm t_{.975,24}s_d/\sqrt{25}$ over the 25 trial
+differences; marginal intervals are not used. All 300 trial-regime-setting
+pairs were valid, so $n=25$ in every comparison. A win is a strictly lower
+disparity under FairDefer; ties (mostly exact zeros of $\Delta_{\mathrm{EO}}$
+in the lowest-cost, low-alert regime) are reported separately. The CI excludes
+zero for 9 of 12 EO comparisons and for all 12 deferral comparisons.
+\input{tables/posthoc_paired.tex}
+
+\subsection{HEM-FN/FP quality}\label{supp:posthoc_hem}
+The retained test bundle stores the held-out HEM-FN and HEM-FP probabilities
+for every alert and each of the 25 simulated experts, together with the
+true label and each expert's retained decision. HEM-FN is scored on fraud
+alerts against the target ``expert answered negative'' and HEM-FP on
+legitimate alerts against ``expert answered positive'', pooling all 25 experts
+within each trial-regime record. The automated worker (a deterministic
+column) is excluded. These targets are the simulated experts' realised
+decisions on the same alert population, not only cases routed to them.
+Age groups follow the main age~50 split. Brier score, 10-bin equal-width ECE
+(the same ECE definition as the risk-model diagnostics) and AUROC are
+descriptive; because the same cases recur across the 150 records, spreads are
+not sampling uncertainty. Predicted mean error rates match the target rates
+closely (ECE about 0.03 for HEM-FN and 0.01 for HEM-FP), but discrimination is
+only moderate (median AUROC 0.72 and 0.78). Together with the EO reliability analysis (Section~\ref{supp:eo}), this indicates that the weak expected--realised EO association is
+not simply gross component miscalibration; it does not isolate which
+other factors dominate.
+\input{tables/posthoc_hem.tex}
+
+\subsection{Capacity binding and utilisation}\label{supp:posthoc_capacity}
+For batch $b$ and human expert $i$, utilisation is $a_{b,i}/H_{b,i}$, where
+$a_{b,i}$ is the number of cases assigned to expert $i$ and $H_{b,i}$ the
+batch capacity from the retained solver records; total human utilisation is
+$\sum_i a_{b,i}/\sum_i H_{b,i}$. Automation is not counted as capacity. An expert
+``is at capacity'' when $a_{b,i}=H_{b,i}>0$. Only batches with feasible recorded assignments in the 150 completed
+trial-regime runs per policy are used; all
+assignments were verified to respect $a_{b,i}\le H_{b,i}$. Policies are the
+capacity-constrained DeCCaF and the two FairDefer settings in the balanced,
+age-grouped main study; unconstrained baselines are not summarised. Final
+partial batches are included. Total utilisation below one means some human capacity is
+unused because the remaining cases go to automation; the reasons for the
+regime differences were not separately analysed.
+\input{tables/posthoc_capacity.tex}
+
+\subsection{Central ranges of the simulated expert pools}\label{supp:posthoc_expert}
+The TPR/FPR extremes and 29.34\% median disagreement in the main paper
+document the controlled heterogeneity of simulated stress-test populations.
+They are not estimates of real fraud-analyst performance. The percentiles
+below are descriptive summaries of the same retained expert records, with the
+verified extremes unchanged.
+\input{tables/posthoc_expert.tex}
+
+\section{Reproducibility and Submission Scope}\label{supp:repro}
+Months 0--3 train the upstream model; months 4--5 train the automated worker
+and HEMs; month 6 selects/calibrates components; month 7 is the final test.
+The upstream model is frozen before constructing downstream alerts. Month-7
+labels were parsed for validity checks but excluded from audited fitting,
+tuning, calibration and configuration/threshold/fairness selection.
+The threshold is the selection-half month-6 quantile with ``higher'' interpolation,
+including ties at inference; nominal 5\%/15\% rates are not test quotas.
+The monthly and alert CSVs preserve actual counts/rates/prevalence.
+
+Root seed is 20260924; trial IDs are 0--24. Derivation serialises
+\texttt{[root, "trial", trial]} with standard JSON spacing and sorted keys,
+takes the first four SHA256 digest bytes as a little-endian integer, then
+reduces modulo $2^{31}-1$. Purpose labels derive validation, model, expert,
+observation, grouping, batch, capacity, routing and solver streams. Trials
+vary model/simulation conditions on the same dataset, not independent BAF samples.
+The CI is $\bar x\pm t_{.975,n-1}s/\sqrt n$ over finite trial values; $n$ is
+explicit for every metric. Unavailable values are not imputed.
+
+The included completed phases are main, EO reliability, available calibration,
+ablations with explicit failures, groups, capacities, scalability and solver/slack
+audits. The full Pareto sweep is omitted from this submission and was not run;
+the two main EO settings are operating points, not a Pareto frontier. The
+submission scope is not completion of the originally planned full study.
+\input{tables/completeness.tex}
+
+The anonymous configuration and environment files contain only whitelisted
+scientific settings and software versions, not platform/user metadata. CSVs
+retain trial seeds and all included trial records. Historical entry points,
+documented here for an independent clean reproduction rather than execution
+against the sealed study, are:
+\begin{verbatim}
+python scripts/run_experiments.py freeze --config configs/manuscript.yaml
+python scripts/run_experiments.py main --config configs/manuscript.yaml
+python scripts/run_experiments.py ablation --config configs/manuscript.yaml
+python scripts/run_experiments.py groups --config configs/manuscript.yaml
+python scripts/run_experiments.py capacities --config configs/manuscript.yaml
+python scripts/run_experiments.py scalability --config configs/manuscript.yaml
+\end{verbatim}
+The original gate/checkpoint scripts and acquired BAF data are not bundled in
+this compact supporting-data package. Therefore the ZIP is not a standalone
+training-code distribution. It supports inspection of the reported evidence;
+the full implementation remains separately retained. No Pareto command belongs
+to the amended submission protocol. The archived numerical columns are copied,
+not regenerated by invoking these commands.
+
+\section{AI-Assistance Disclosure}\label{supp:ai}
+OpenAI Codex, an AI coding assistant, assisted implementation and debugging,
+operational-method clarification, verification and analysis scripts, evidence
+reconciliation, manuscript drafting/editing and submission packaging. The
+methodological specification and subsequent protocol/scope instructions were
+provided in the project manuscript and user requests. The assistance was not
+limited to spelling corrections. This supplement and its QA scripts were also
+prepared with AI assistance. AI is not listed as an author.
+
+The tool name Codex is recorded. Exact model snapshot identifiers and versions
+for earlier sessions were not retained in the available project artifacts;
+no version is inferred from the product name. This is a disclosure limitation,
+not a claim that the missing history can be reconstructed. Retained instruction
+excerpts are supplied in \texttt{ai\_prompt\_excerpts.txt}, clearly marked as
+excerpts rather than a complete prompt archive. Earlier unretained prompts and
+any pre-existing AI role in originating the initial manuscript hypothesis
+cannot be verified from the available records.
+
+The current AAMAS 2027 AI-assistance policy (Submission Instructions, checked
+5 October 2026) permits coding and text assistance but requires disclosure of
+method/design assistance, prompts and tool/version information, and places
+responsibility for accuracy, bias, citations and plagiarism on the human
+authors. This disclosure reports what is actually retained and does not invent
+missing versions or prompts. Human authors remain responsible for the submitted
+work; automated tests and AI-assisted review are not independent peer review.
+The EO plot is drawn programmatically from frozen numerical data, not generated
+by an image-generation model. No AI-generated empirical observation is substituted
+for measured software outputs or represented as real human review.
+
+\end{document}
