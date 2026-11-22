@@ -1,0 +1,29 @@
+{
+  "all_numerical_checks_passed": true,
+  "analysis_status": "NEW rebuttal analysis (not a sealed/published result)",
+  "assignments_verified": 1200,
+  "base_seed": 20261122,
+  "case_level_reference_sims": 5000,
+  "cluster_bootstrap_reps": 1000,
+  "created_utc": "2026-11-22T03:50:48.201093+00:00",
+  "eo_reference_reps": 200,
+  "input_sha256": {
+    "audit/main_results_manifest.json": "0836fe30f18d1e1731dc00c306cca4523c11fe9ed0652f049bab7845090c2d34",
+    "audit/prediction_validation/calibration_group_trials.csv": "bc61ae2cf25b792efe9396006eb3bc11f70aebd282639715c1836fb8313b9d3a",
+    "results/rebuttal_2026/eo_bootstrap/eo_observed_vs_bootstrap.csv": "3fcc5095b2ef661bf9c940fb942726606c2d3553c4aafe91a09f497bf0599aae",
+    "results/rebuttal_2026/eo_bootstrap/eo_positive_counts.csv": "7e1e8a923d9a5a3c4fda54f8339c9806bfddd5de08cd2c1d3ee7fa04dff0209b"
+  },
+  "integrity": {
+    "accepted_evidence_seal": "NOT VERIFIED: ModuleNotFoundError: No module named 'ortools'"
+  },
+  "limit": null,
+  "source_sha256": {
+    "eo_calibration_audit.py": "21115e75236462c31fde219b28375fbc37df27da9c19c81e1cda45cffdd954cb",
+    "eo_conditional_core.py": "bd282dc05fd1291775d004da4ed67653b7ec728b943102d07af3f3a079a996c2"
+  },
+  "versions": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "python": "3.14.4"
+  }
+}
