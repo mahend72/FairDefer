@@ -1,0 +1,17 @@
+check,passed,detail
+assignment_parquet_hashes_match_manifest,True,1200 files
+alerted_case_table_identical_across_8_methods,True,mismatching methods: 0
+ece_reproduces_saved_alerted_ece,True,max abs diff 9.89e-17 over 300 rows
+brier_reproduces_saved_alerted_brier,True,max abs diff 9.71e-17
+alerted_n_matches_saved_n,True,max abs diff 0.0
+positive_counts_match_saved_eo_positive_counts,True,"max |dP| 0.0, max |dE| 1.14e-13, rows 300"
+F0_expected_tpr_matches_saved_0.05_0.0114,True,"max diff 1.44e-15, rows 218"
+F0_expected_tpr_matches_saved_0.05_0.057,True,"max diff 2.89e-15, rows 232"
+F0_expected_tpr_matches_saved_0.05_0.285,True,"max diff 1.89e-15, rows 246"
+F0_expected_tpr_matches_saved_0.15_0.0114,True,"max diff 2.66e-15, rows 630"
+F0_expected_tpr_matches_saved_0.15_0.057,True,"max diff 2.78e-15, rows 638"
+F0_expected_tpr_matches_saved_0.15_0.285,True,"max diff 2.78e-15, rows 656"
+observed_batch_pearson_matches_prior_bootstrap_table,True,max abs diff 2.1947721418058563e-14 over 18 strata
+F0_expected_tpr_scale_invariant,True,max abs change 3.55e-15
+"machine_route_is_deterministic_fn_in_{0,1}_and_matches_decision",True,"{""machine_positive_instances"": 540268, ""machine_misses"": 62219.0, ""machine_expected_misses"": 62219.0}"
+all_probabilities_in_unit_interval,True,p_hat and estimated_fn

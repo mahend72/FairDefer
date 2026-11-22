@@ -1,0 +1,46 @@
+{
+  "all_numerical_checks_passed": true,
+  "analysis_status": "NEW follow-up analysis (not a sealed/published result)",
+  "assignments_parquet_aggregate_sha256": "3bee4d689bbd62536761602d6636877ac659bbf53bb7f4ab2c36d81e47d3723a",
+  "base_seed": 20261122,
+  "created_utc": "2026-11-22T03:28:13.356134+00:00",
+  "eligible_batches": 10216,
+  "failure_accounting": {
+    "excluded_batches_reason_counts": {
+      "fewer than two expected-mass-eligible groups": 264
+    },
+    "scenarios_completed": 1200,
+    "scenarios_failed": 0,
+    "scenarios_requested": 1200
+  },
+  "limit": null,
+  "original_outputs_sha256": {
+    "eo_bootstrap_provenance.json": "9158f9fd0119e55628f26727cf673ecd14e87bfe97cea0ebeaad231659d5c2c7",
+    "eo_bootstrap_summary.csv": "50c9f0716e6e19c219a2b39554c4043268b23d89e5ee41b85efb0ed2a2cacffa",
+    "eo_observed_vs_bootstrap.csv": "3fcc5095b2ef661bf9c940fb942726606c2d3553c4aafe91a09f497bf0599aae"
+  },
+  "reps": 500,
+  "seed_rules": {
+    "decision_independent": "SeedSequence([base, crc32(scenario), batch, 1]) (identical to original decision_only)",
+    "decision_paired": "splitmix64 counter hash of (base, stream=0, case_id, worker, replicate)",
+    "full": "SeedSequence([base, crc32(scenario), batch, 0]) (identical to original run)"
+  },
+  "source_sha256": {
+    "eo_bootstrap_analysis.py": "1fd1685d1f810b566b22cdc3e2e84754d8bd0237b34bd9e34b6e6b7da1e5f3bb",
+    "eo_bootstrap_core.py": "cda6185d3eacd6c6289488c2c2e7aa218c3f662e10c6f037301251a8e2865988",
+    "eo_conditional_bootstrap.py": "b352f43743f588d58de47b3ced190891a93c3d5486b3386d515d6fa00bfe95bc",
+    "eo_conditional_core.py": "bd282dc05fd1291775d004da4ed67653b7ec728b943102d07af3f3a079a996c2"
+  },
+  "total_batches": 10480,
+  "undefined_batch_replicates": {
+    "decision_independent": 0,
+    "decision_paired": 0,
+    "full": 79
+  },
+  "versions": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "python": "3.14.4"
+  },
+  "workers": 2
+}
