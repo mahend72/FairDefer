@@ -1,0 +1,33 @@
+# Final verification: F1-only (C) vs Full FairDefer (E), sealed paired trials
+
+Read-only; no CP-SAT run; sealed results and manuscript untouched. E - C: negative EO difference = full FairDefer has the smaller realised EO gap. Cost is per 100 alerts. Intervals: paired Student-t 95% over trials (descriptive, not a guarantee).
+
+**Definitions.** *Structurally implied*: `max_i H[b,i] <= floor(0.7 N[b,g])` for every group, so every assignment feasible under capacity C2 is feasible under F2 and F2 cannot alter the feasible set or the optimum. *Satisfied*: the saved assignment happens to meet F2; this does **not** show F2 had no effect on the optimum. *OPTIMAL-only*: trials in which every batch of both C and E is OPTIMAL (denominator shown per regime out of 25).
+
+## Reviewer table (EO gap: E - C)
+
+| ar | lambda | F2 structurally implied (batch rows, C+E) | pairs | all pairs: EO diff [95% CI] | % of C gap | OPTIMAL-only pairs | OPTIMAL-only: EO diff [95% CI] | cost diff [95% CI] | OPTIMAL-only cost diff [95% CI] |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.05 | 0.0114 | yes (218/218) | 25/25 | +0.0000 [-0.0009, +0.0009] | +0.1% | 25/25 | +0.0000 [-0.0009, +0.0009] | +0.000 [-0.007, +0.007] | +0.000 [-0.007, +0.007] |
+| 0.05 | 0.057 | yes (232/232) | 25/25 | -0.0033 [-0.0067, +0.0002] | -9.6% | 23/25 | -0.0031 [-0.0067, +0.0004] | +0.024 [-0.015, +0.063] | +0.021 [-0.021, +0.064] |
+| 0.05 | 0.285* | yes (236/236) | 24/25 | -0.0162 [-0.0257, -0.0066] | -29.2% | 21/25 | -0.0101 [-0.0163, -0.0039] | +0.039 [+0.005, +0.074] | +0.029 [-0.001, +0.058] |
+| 0.15 | 0.0114 | yes (630/630) | 25/25 | -0.0011 [-0.0019, -0.0003] | -5.7% | 25/25 | -0.0011 [-0.0019, -0.0003] | +0.001 [-0.003, +0.004] | +0.001 [-0.003, +0.004] |
+| 0.15 | 0.057 | yes (638/638) | 25/25 | -0.0140 [-0.0200, -0.0080] | -34.2% | 24/25 | -0.0143 [-0.0206, -0.0081] | +0.011 [-0.005, +0.027] | +0.011 [-0.006, +0.028] |
+| 0.15 | 0.285 | yes (656/656) | 25/25 | -0.0288 [-0.0389, -0.0188] | -45.4% | 20/25 | -0.0266 [-0.0380, -0.0152] | +0.017 [-0.004, +0.037] | +0.007 [-0.006, +0.020] |
+
+\* `ar=0.05, lambda=0.285`: trial 14 excluded because its 4-case final batch is not structurally implied (max H = 1 > floor(0.7*1) = 0). **Excluding trial 14: n = 24, mean EO difference = -0.0162, 95% CI [-0.0257, -0.0066]**; with trial 14 included (n = 25) the value is -0.0160 [-0.0252, -0.0069] but F2 is then not implied in every batch. OPTIMAL-only and excluding trial 14: n = 21, -0.0101 [-0.0163, -0.0039]. The exclusion rule is structural (not outcome-based), but it was applied after the full-sample results had been seen, so it is post hoc.
+
+## What the evidence supports
+
+- **Isolation.** In the five regimes where F2 is implied in every paired batch (and in `ar=0.05, lambda=0.285` once trial 14 is excluded), sealed C and E share data, predictions, capacities, seeds, hints, penalty weights and solver settings and differ only in F0 and a constraint that cannot restrict the feasible set. The E - C contrast is therefore the F0 increment over F1 up to (i) solver search/tie-breaking differences that redundant constraints may induce, (ii) finite-time solves, and (iii) the fact that F0 is the *soft* constraint with slack penalty (rho=100). Directly solving E vs D (F1+F2) was not done.
+- **Solver limits.** 4 regimes lose pairs under OPTIMAL-only (denominators 20-25 of 25). EO conclusions are unchanged: CI excludes zero in 4/6 regimes on all pairs and 4/6 OPTIMAL-only.
+- **Practically small / inconclusive.** `ar=0.15, lambda=0.0114`: -0.0011 (-5.7% of C's gap) - CI excludes zero but the effect is small. `ar=0.05, lambda=0.057`: -0.0033 [-0.0067, +0.0002] - inconclusive (CI includes zero, also OPTIMAL-only). `ar=0.05, lambda=0.0114`: +0.0000 [-0.0009, +0.0009] - no detectable effect.
+- **Cost.** Cost CI excludes zero in 1/6 regimes on all pairs (`ar=0.05, lambda=0.285`: +0.039 [+0.005, +0.074] per 100 alerts) and in 0/6 OPTIMAL-only. A cost increase is therefore not robustly established, and neither is its absence: intervals are wide relative to the mean.
+
+## Satisfied vs structurally redundant (trial 14, batch 4, `ar=0.05, lambda=0.285`)
+
+The batch has 4 cases (group sizes 3/1). F2 caps the single case of the smaller group at floor(0.7*1) = 0 per expert, while some experts have capacity 1, so F2 is **not** implied by capacity and genuinely forbids routing that case to a human. The saved C and E assignments send no case to a human, hence satisfy F2 (0 violations). That shows only that these particular solutions are F2-feasible. It does not show F2 is without effect on the optimum: for E, an F0+F1-feasible assignment with lower objective that violates F2 cannot be ruled out from saved evidence. (For C alone: because C's saved solution is OPTIMAL and F2-feasible, the C and D optima coincide in this batch; this says nothing about E vs F0+F1.) We therefore exclude the trial rather than argue it is harmless.
+
+## Draft rebuttal paragraph (not added to the manuscript)
+
+> To test whether the expected-EO constraint F0 contributes beyond deferral parity (F1) and the group-to-expert cap (F2), we re-analysed our sealed paired trials comparing an F1-only router (deferral tolerance 0.02) with full FairDefer (F0 = F1 = 0.02, F2 = 0.7). Both use the same frozen month-7 predictions, simulated expert decisions, batches, capacities, seeds and CP-SAT settings, and differ only in F0 and F2. F2 is implied by expert capacity (max_i H <= floor(0.7 N_g)) in 1,309 of 1,310 paired batches and so cannot restrict the feasible set there; the one exception is a 4-case final batch (`ar=0.05, lambda=0.285`, trial 14), whose trial we exclude (n = 24 for that regime). The 95% paired-t interval for the realised EO-disparity difference excludes zero in 4 of 6 regimes, where full FairDefer is lower than F1-only by 0.001 to 0.029 (absolute; e.g. `ar=0.15, lambda=0.285`: -0.029 [-0.039, -0.019]); the effect is small at `ar=0.15, lambda=0.0114` (-0.0011) and inconclusive or null in the two lowest-lambda `ar=0.05` regimes. The conclusions are unchanged when restricted to trials in which every batch solved to proven optimality (20-25 of 25 pairs per regime). The cost difference is non-negative in every regime but its interval excludes zero in only one regime on all pairs and in none under the OPTIMAL-only restriction, so we do not claim F0 is cost-free. These are descriptive paired differences over 25 trials on one fixed test month with simulated experts, not statistical guarantees; F0 is the soft constraint with slack penalty; and we did not solve the F1+F2 arm directly, so the contrast is F0's increment over F1 given that F2 is redundant by capacity, not a direct E vs D test.

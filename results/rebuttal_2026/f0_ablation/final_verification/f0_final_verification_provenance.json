@@ -1,0 +1,9 @@
+{
+  "command": "python scripts/rebuttal_f0_final_verification.py",
+  "inputs_sha256": {
+    "f2_redundancy_batches.csv": "0e1d3859d8626710b584f3151a65b285f4240b96acf3824bc04a2613405e833e"
+  },
+  "optimal_only_definition": "a paired trial is kept iff every batch of that trial is OPTIMAL under BOTH C and E; the denominator is n_pairs out of 25 for each regime",
+  "script_sha256": "28856ddd10bd7c8421799616dc5a2651b1e793c00931908e4a2a827e72d426b5",
+  "solver_run": false
+}
