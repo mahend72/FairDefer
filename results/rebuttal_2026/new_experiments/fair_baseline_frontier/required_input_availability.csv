@@ -1,0 +1,10 @@
+checkout,requirement,found,paths_checked
+FairDefer,per-worker fn/fp/cost matrices (N x (J+1)),False,results/baf_corrected/models;results/baf_corrected/bundles
+FairDefer,fitted risk models and calibrations,False,results/baf_corrected/models
+FairDefer,raw BAF data,False,data/raw/Base.csv
+FairDefer-eoboot,per-worker fn/fp/cost matrices (N x (J+1)),False,results/baf_corrected/models;results/baf_corrected/bundles
+FairDefer-eoboot,fitted risk models and calibrations,False,results/baf_corrected/models
+FairDefer-eoboot,raw BAF data,False,data/raw/Base.csv
+FairDefer-f0,per-worker fn/fp/cost matrices (N x (J+1)),False,results/baf_corrected/models;results/baf_corrected/bundles
+FairDefer-f0,fitted risk models and calibrations,False,results/baf_corrected/models
+FairDefer-f0,raw BAF data,False,data/raw/Base.csv
