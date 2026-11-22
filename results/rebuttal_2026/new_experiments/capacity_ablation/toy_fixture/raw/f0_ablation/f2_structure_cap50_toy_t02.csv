@@ -1,0 +1,3 @@
+capacity,trial,alert_rate,lambda,trial_seed,batch,max_capacity,smallest_group_n,f2_cap_smallest_group,f2_structurally_redundant
+cap50,2,0.15,0.285,206170068,0,12,57,39,True
+cap50,2,0.15,0.285,206170068,1,12,55,38,True

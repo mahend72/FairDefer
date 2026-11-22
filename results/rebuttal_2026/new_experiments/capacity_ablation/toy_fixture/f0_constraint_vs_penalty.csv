@@ -1,0 +1,10 @@
+capacity,alert_rate,lambda,policy,trials,mean_expected_eo,frac_trials_expected_eo_gt_tol,mean_slack_eo,max_slack_eo,frac_batches_slack_eo_pos,reading
+cap25,0.15,0.285,B,3,0.00843708364066468,0.0,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+cap25,0.15,0.285,E,3,0.0202698782225386,0.6666666666666666,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+cap25,0.15,0.285,F,3,0.0202698782225386,0.6666666666666666,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+cap50,0.15,0.285,B,3,0.011288862437989508,0.0,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+cap50,0.15,0.285,E,3,0.019979123364694058,0.6666666666666666,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+cap50,0.15,0.285,F,3,0.019979123364694058,0.6666666666666666,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+reference,0.15,0.285,B,3,0.01849303281972962,0.0,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+reference,0.15,0.285,E,3,0.019987005499797705,0.0,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint
+reference,0.15,0.285,F,3,0.019987005499797705,0.0,0.0,0.0,0.0,penalty never paid: F0 acted as a hard constraint

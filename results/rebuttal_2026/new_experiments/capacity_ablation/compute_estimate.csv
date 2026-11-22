@@ -1,0 +1,3 @@
+stage,regimes,trials,capacity_levels,policies,approx_batches_per_policy_per_level,cpu_hours_low,cpu_hours_high,wall_hours_1_worker_low,wall_hours_2_workers_high
+pilot,2,3,3,6,52,11.237336417777069,14.430635100346269,11.237336417777069,7.215317550173134
+full,6,25,3,6,1310,280.9334104444267,360.76587750865673,280.9334104444267,180.38293875432836

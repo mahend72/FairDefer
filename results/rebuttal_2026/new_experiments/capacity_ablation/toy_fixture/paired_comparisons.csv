@@ -1,0 +1,469 @@
+capacity,comparison,role,alert_rate,lambda,metric,n_pairs,trials_planned,full_denominator,mean_diff,ci95_lo,ci95_hi,ci_excludes_zero,n_treatment_lower,n_treatment_higher,ci_basis,ci_reported
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.007575757575757569,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.007575757575757569,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.007575757575757569,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.017393661783082697,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,0.027837771658596633,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.020138888888887745,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.0020138888888886855,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.07761622435535474,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.07761622435535474,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.15007999247129683,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.1413012308964653,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.27848226796095327,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.3770833333333326,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.037708333333333156,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.016095997188006868,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.07761622435535474,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.07761622435535474,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.15007999247129683,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.1413012308964653,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.27848226796095327,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.3770833333333326,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.037708333333333156,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.016095997188006868,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,0.011643692564745178,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,0.011643692564745178,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,0.011643692564745178,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.0055608672012087785,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.27848226796095327,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,1.8652777777777765,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.18652777777777763,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.007496427166507942,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,0.011643692564745178,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,0.011643692564745178,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,0.011643692564745178,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.0055608672012087785,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.27848226796095327,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,1.8652777777777765,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.18652777777777763,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.007496427166507942,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.07761622435535474,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.07761622435535474,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.15007999247129683,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.1413012308964653,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.27848226796095327,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.3770833333333326,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.037708333333333156,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.016095997188006868,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.07004046677959717,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.07004046677959717,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.14250423489553926,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.15869489267954798,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.30632003961954996,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.3569444444444449,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.03569444444444447,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.016095997188006868,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.161723685036042,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.14686209809767406,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,1.488194444444444,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.14881944444444448,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498927,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.161723685036042,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.14686209809767406,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,1.488194444444444,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.14881944444444448,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498927,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,delta_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,realised_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.161723685036042,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,expected_eo,3,3,True,-0.14686209809767406,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,cost_per100,3,3,True,1.488194444444444,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.14881944444444448,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498927,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,delta_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,realised_eo,3,3,True,0.08925991692009992,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,signed_tpr_gap,3,3,True,0.161723685036042,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,expected_eo,3,3,True,-0.14686209809767406,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,cost_per100,3,3,True,1.488194444444444,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,stream_cost_per100,3,3,True,0.14881944444444448,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498927,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,delta_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,realised_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,signed_tpr_gap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,expected_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,stream_cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap25,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.010101010101010091,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.010101010101010091,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,0.010101010101010091,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.005438184672980702,,,False,2,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,0.016706148040990892,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,-0.09930555555555554,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,-0.009930555555555479,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.03595740008783488,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.03595740008783488,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.1193456302151954,,,False,2,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.12385009664949613,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.38979850413701084,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.49583333333333357,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.04958333333333335,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.009928747140802238,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.03595740008783488,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.03595740008783488,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.1193456302151954,,,False,2,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.12385009664949613,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.38979850413701084,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.49583333333333357,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.04958333333333335,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.009928747140802238,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.051907395299843784,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.051907395299843784,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.010379002512869792,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.0032520762537238492,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.38979850413701084,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.9722222222222235,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.09722222222222232,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.0013291771193033135,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.051907395299843784,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.051907395299843784,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.010379002512869792,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.0032520762537238492,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.38979850413701084,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.9722222222222235,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.09722222222222232,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.0013291771193033135,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.03595740008783488,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.03595740008783488,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.1193456302151954,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.12385009664949613,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.38979850413701084,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.49583333333333357,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.04958333333333335,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.009928747140802238,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.025856389986824786,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.025856389986824786,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.12944664031620548,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.12928828132247683,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.40650465217800164,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.5951388888888891,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.05951388888888883,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.009928747140802238,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.10896662770232561,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.12059802039577228,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,0.4763888888888899,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.047638888888888974,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498923,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.10896662770232561,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.12059802039577228,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,0.4763888888888899,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.047638888888888974,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498923,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,delta_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,realised_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.10896662770232561,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,expected_eo,3,3,True,-0.12059802039577228,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,cost_per100,3,3,True,0.4763888888888899,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.047638888888888974,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498923,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,delta_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,realised_eo,3,3,True,-0.015949995212008905,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,signed_tpr_gap,3,3,True,0.10896662770232561,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,expected_eo,3,3,True,-0.12059802039577228,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,cost_per100,3,3,True,0.4763888888888899,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,stream_cost_per100,3,3,True,0.047638888888888974,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,concentration_all_cases,3,3,True,0.008599570021498923,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,delta_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,realised_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,signed_tpr_gap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,expected_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,stream_cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+cap50,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,0.017707311757655015,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,0.017707311757655015,,,False,1,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.04026370273509864,,,False,2,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.02994311306689849,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,-0.6749999999999999,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,-0.06749999999999996,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,0.027977715610153414,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,0.009594143461420365,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,0.009594143461420365,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.05345379258422737,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.03452079392480464,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.27580532035744926,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,-0.001388888888888884,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.5750000000000002,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.057500000000000016,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,-0.0016339869281045694,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,-0.027777777777777752,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.00557452442338513,,,False,2,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,0.009594143461420365,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,0.009594143461420365,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.05345379258422737,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,0.03452079392480464,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.27580532035744926,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,-0.001388888888888884,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.5750000000000002,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.057500000000000016,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,-0.0016339869281045694,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,-0.027777777777777752,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,D_F1+F2 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,-0.00557452442338513,,,False,2,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.003682419157247504,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.003682419157247504,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.03140530014099807,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.028449140386830402,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.2731806484414388,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,-0.002777777777777768,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.515277777777778,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.05152777777777778,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,-0.0032679738562091387,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,-0.055555555555555546,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,0.02732735442742514,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_eo,3,3,True,-0.003682419157247504,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,realised_eo,3,3,True,-0.003682419157247504,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,signed_tpr_gap,3,3,True,-0.03140530014099807,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,expected_eo,3,3,True,-0.028449140386830402,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,delta_def,3,3,True,-0.2731806484414388,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,deferral_rate,3,3,True,-0.002777777777777768,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,cost_per100,3,3,True,0.515277777777778,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,stream_cost_per100,3,3,True,0.05152777777777778,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,human_util,3,3,True,-0.0032679738562091387,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,frac_experts_at_cap,3,3,True,-0.055555555555555546,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - A_DeCCaF,vs DeCCaF,0.15,0.285,concentration_all_cases,3,3,True,0.02732735442742514,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,-0.009594143461420365,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,-0.009594143461420365,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.05345379258422737,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.03452079392480464,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.27580532035744926,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.001388888888888884,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.5750000000000002,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.057500000000000016,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0016339869281045694,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.027777777777777752,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,A_DeCCaF - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.00557452442338513,,,False,0,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.008113168296234652,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.008113168296234652,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.013190089849128728,,,False,1,2,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.06446390699170312,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.27580532035744926,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.001388888888888884,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-1.2500000000000002,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.12499999999999999,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0016339869281045694,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.027777777777777752,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,B_F0 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.033552240033538544,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,C_F1 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.0220484924432293,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.06296993431163504,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.002624671916010494,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,-0.001388888888888884,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.05972222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.00597222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,-0.0016339869281045694,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,-0.02777777777777779,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.03290187885081027,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,realised_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.0220484924432293,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,expected_eo,3,3,True,-0.06296993431163504,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,delta_def,3,3,True,0.002624671916010494,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,deferral_rate,3,3,True,-0.001388888888888884,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,cost_per100,3,3,True,-0.05972222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.00597222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,human_util,3,3,True,-0.0016339869281045694,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,-0.02777777777777779,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - D_F1+F2,vs F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.03290187885081027,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,delta_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,realised_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,signed_tpr_gap,3,3,True,0.0220484924432293,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,expected_eo,3,3,True,-0.06296993431163504,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,delta_def,3,3,True,0.002624671916010494,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,deferral_rate,3,3,True,-0.001388888888888884,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,cost_per100,3,3,True,-0.05972222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,stream_cost_per100,3,3,True,-0.00597222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,human_util,3,3,True,-0.0016339869281045694,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,frac_experts_at_cap,3,3,True,-0.02777777777777779,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - D_F1+F2,PRIMARY: F0 increment given F1+F2,0.15,0.285,concentration_all_cases,3,3,True,0.03290187885081027,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,delta_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,realised_eo,3,3,True,-0.013276562618667867,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,signed_tpr_gap,3,3,True,0.0220484924432293,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,expected_eo,3,3,True,-0.06296993431163504,,,False,3,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,delta_def,3,3,True,0.002624671916010494,,,False,0,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,deferral_rate,3,3,True,-0.001388888888888884,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,cost_per100,3,3,True,-0.05972222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,stream_cost_per100,3,3,True,-0.00597222222222223,,,False,2,1,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,human_util,3,3,True,-0.0016339869281045694,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,frac_experts_at_cap,3,3,True,-0.02777777777777779,,,False,1,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,F_F0+F1 - C_F1,F0 increment given F1 (no F2),0.15,0.285,concentration_all_cases,3,3,True,0.03290187885081027,,,False,0,3,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,delta_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,realised_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,signed_tpr_gap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,expected_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,slack_eo,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,delta_def,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,deferral_rate,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,stream_cost_per100,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,human_util,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,frac_experts_at_cap,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False
+reference,E_Full - F_F0+F1,F2 increment given F0+F1,0.15,0.285,concentration_all_cases,3,3,True,0.0,,,False,0,0,"paired Student-t, complete cases only; descriptive, not a guarantee",False

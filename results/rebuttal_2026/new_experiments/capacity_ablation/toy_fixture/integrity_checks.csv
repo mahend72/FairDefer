@@ -1,0 +1,10 @@
+capacity,trial,alert_rate,lambda,policies,seed_unique,budget_identical_across_policies,total_capacity
+cap25,0,0.15,0.285,6,True,True,60
+cap25,1,0.15,0.285,6,True,True,60
+cap25,2,0.15,0.285,6,True,True,60
+cap50,0,0.15,0.285,6,True,True,120
+cap50,1,0.15,0.285,6,True,True,120
+cap50,2,0.15,0.285,6,True,True,120
+reference,0,0.15,0.285,6,True,True,204
+reference,1,0.15,0.285,6,True,True,204
+reference,2,0.15,0.285,6,True,True,204

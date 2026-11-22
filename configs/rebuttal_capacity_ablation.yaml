@@ -1,0 +1,17 @@
+# New rebuttal experiments (capacity scarcity + exact F0/F1/F2 ablation).
+# Everything not listed here (seed, solver, fairness base config, splits, trials, regimes) is read
+# UNCHANGED from configs/manuscript.yaml; the runner asserts this at start-up.
+base_config: configs/manuscript.yaml
+output: results/rebuttal_2026/new_experiments/capacity_ablation
+frozen_roots: [results/baf_corrected]          # plus sibling FairDefer* checkouts searched automatically
+policies: [A, B, C, D, E, F]                   # A DeCCaF, B F0, C F1, D F1+F2, E full, F F0+F1
+tolerances: {eo: 0.02, deferral: 0.02, concentration: 0.7}
+capacity:
+  # fraction of alerts that humans may take per batch; null = original generator (reference).
+  levels: {reference: null, cap50: 0.50, cap25: 0.25}
+  scaling: largest_remainder_preserving_proportions   # see scale_capacities() docstring
+pilot:
+  regimes: [[0.15, 0.285], [0.05, 0.0114]]     # high-effect and near-zero-effect regimes
+  trials: 3
+max_workers: 2                                  # hard cap; default run uses 1
+min_trials_for_ci: 10                           # no interval is reported below this paired n

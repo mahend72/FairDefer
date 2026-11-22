@@ -1,0 +1,46 @@
+{
+  "basis": "mean solver_runtime per batch (n=1000) of sealed main/ablation runs; B and F bracketed by the C and E means; D by C..E; assumes scarcity does not change solve times (UNKNOWN: untested). An ESTIMATE, not a measurement.",
+  "mean_seconds_per_batch": {
+    "A": 13.418121098919848,
+    "B": [
+      43.90982703328779,
+      68.28615285442672
+    ],
+    "C": 43.90982703328779,
+    "D": [
+      43.90982703328779,
+      68.28615285442672
+    ],
+    "E": 68.28615285442672,
+    "F": [
+      43.90982703328779,
+      68.28615285442672
+    ]
+  },
+  "table": [
+    {
+      "stage": "pilot",
+      "regimes": 2,
+      "trials": 3,
+      "capacity_levels": 3,
+      "policies": 6,
+      "approx_batches_per_policy_per_level": 52,
+      "cpu_hours_low": 11.237336417777069,
+      "cpu_hours_high": 14.430635100346269,
+      "wall_hours_1_worker_low": 11.237336417777069,
+      "wall_hours_2_workers_high": 7.215317550173134
+    },
+    {
+      "stage": "full",
+      "regimes": 6,
+      "trials": 25,
+      "capacity_levels": 3,
+      "policies": 6,
+      "approx_batches_per_policy_per_level": 1310,
+      "cpu_hours_low": 280.9334104444267,
+      "cpu_hours_high": 360.76587750865673,
+      "wall_hours_1_worker_low": 280.9334104444267,
+      "wall_hours_2_workers_high": 180.38293875432836
+    }
+  ]
+}

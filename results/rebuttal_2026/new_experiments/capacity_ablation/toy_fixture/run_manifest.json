@@ -1,0 +1,150 @@
+{
+  "status": "TOY FIXTURE - not scientific evidence",
+  "label": "TOY FIXTURE",
+  "command": "python scripts/rebuttal_capacity_ablation.py toy",
+  "git_commit": "c2503e44d996db69797120c633bc3dc20f4f9d4e",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "optuna": "5.1.0",
+      "ortools": "9.15.6755",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0",
+      "pytest": "9.2.0"
+    }
+  },
+  "python": "3.14.4",
+  "root_seed": 20260924,
+  "solver": {
+    "time_limit": 20,
+    "workers": 1,
+    "scale": 10000
+  },
+  "fairness_base": {
+    "eo": 0.05,
+    "deferral": 0.02,
+    "concentration": 0.7,
+    "cost": null,
+    "cost_reference": 1.0,
+    "delta": 1.0,
+    "min_mass": 5.0,
+    "soft": true,
+    "rho_eo": 100.0,
+    "rho_def": 100.0,
+    "rho_cost": 100.0
+  },
+  "policies": {
+    "A_DeCCaF": {
+      "eo": null,
+      "deferral": null,
+      "concentration": null,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "B_F0": {
+      "eo": 0.02,
+      "deferral": null,
+      "concentration": null,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "C_F1": {
+      "eo": null,
+      "deferral": 0.02,
+      "concentration": null,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "D_F1+F2": {
+      "eo": null,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "E_Full": {
+      "eo": 0.02,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "F_F0+F1": {
+      "eo": 0.02,
+      "deferral": 0.02,
+      "concentration": null,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    }
+  },
+  "capacity_levels": {
+    "levels": {
+      "reference": null,
+      "cap50": 0.5,
+      "cap25": 0.25
+    },
+    "scaling": "largest_remainder_preserving_proportions"
+  },
+  "input_file_hashes": {
+    "configs/rebuttal_capacity_ablation.yaml": "ff163d64a216d0ab14e1229ee8e7409bd6e077eab63272b3e0be4ab46135e9e0",
+    "configs/manuscript.yaml": "eb64872dc8d1f2f23eaeae6b5a409d5c1ac6ea44b2e01bc42668aec534ad27e8",
+    "scripts/rebuttal_capacity_ablation.py": "eb8091bf620095fbbc5fa7ac8908107320aed486cf2349ed65244c65997ef388",
+    "scripts/rebuttal_f0_ablation.py": "70eeacb1abc5a503eab5352258498619e121789c6328b533295e241a0633fdaf",
+    "src/fairdefer/__init__.py": "cfde200207695d2b94ef01af2835dcfb5518ae4223dd07cf794fa16e4507c4ea",
+    "src/fairdefer/baselines.py": "5c0674720ec28ed3a0bcef1b7d8959213871676d540320c14a6395e0e20342d9",
+    "src/fairdefer/data.py": "b1b37766bf34a472588925136f5a4491b0524e35a6356bed75d7edbc17456be6",
+    "src/fairdefer/experiments.py": "eabf04474a52bb36d63e61734ac564fd199f35f917207929d373c9d64f1fb6e8",
+    "src/fairdefer/experts.py": "cfbc3609380c4b605d0bb64f2bdc6d60ef68eb20f147387bac7cb05c504313c3",
+    "src/fairdefer/groups.py": "ac9f5cf21970bf71dc2e35b88251c01141991214eb435b5c07e221a1ebbcaf02",
+    "src/fairdefer/metrics.py": "a11be13147e4fc74c985cd8e2d5566567bd47d2c9f4d4d80b548826d754d9c0d",
+    "src/fairdefer/models.py": "1087e5c3a052cf7e0c12905631171a77b2bf054fe29d80f85d5bbf34c81b80e7",
+    "src/fairdefer/reporting.py": "f02e7c852e21a49ce873d0d6281ea7d1238a33aa54d2fa2095b0af1283ecb22d",
+    "src/fairdefer/routing.py": "9462b16c041977a22c2647509799dc07c65a1301cb2691de55b6360363d67383",
+    "src/fairdefer/utils.py": "dc0a2d3005e46382226747601d1817804d3a1aab4d1ef1160a37c94573ca0a99"
+  },
+  "preflight": null,
+  "wall_s": 6.451597399980528
+}

@@ -1,0 +1,4 @@
+capacity,alert_rate,lambda,batches,f2_implied
+cap25,0.15,0.285,6,6
+cap50,0.15,0.285,6,6
+reference,0.15,0.285,6,6
