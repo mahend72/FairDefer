@@ -1,0 +1,19 @@
+check,passed,n,max_abs_diff
+batch population identical to eo_batches.csv,True,10480,
+expected_eo equals published eo_batches.csv,True,10480,9.985502008591496e-17
+realised_eo equals published eo_batches.csv,True,10480,9.8879238130678e-17
+inclusion flags/reasons equal published,True,10480,
+group n equals published eo_group_counts_mass.csv,True,20960,
+group positive_n equals published,True,20960,
+group expected_positive_mass equals published,True,20960,1.4210854715202004e-14
+group expected_tpr equals published,True,20960,1.1102230246251565e-16
+group realised_tpr equals published,True,20960,1.1102230246251565e-16
+recomputed stream_delta_eo vs trial.csv saved_delta_eo (all 1200 scenarios),True,1200,9.974659986866641e-17
+recomputed delta_def vs trial.csv saved_delta_def (all 1200 scenarios),True,1200,9.974659986866641e-17
+recomputed delta_cost vs trial.csv saved_delta_cost (all 1200 scenarios),True,1200,9.974659986866641e-17
+recomputed deferral_rate vs trial.csv saved_deferral_rate (all 1200 scenarios),True,1200,1.1102230246251565e-16
+recomputed cost_per100 vs trial.csv saved_cost_per100 (all 1200 scenarios),True,1200,3.552713678800501e-15
+recomputed stream_realised_eo_eligible vs trial.csv saved_realised_eo (all 1200 scenarios),True,1200,9.974659986866641e-17
+mean paired (method - DeCCaF) stream_delta_eo vs paired_tradeoffs.csv delta_eo_difference_mean,True,12,1.0061396160665481e-16
+mean paired (method - DeCCaF) delta_def vs paired_tradeoffs.csv delta_def_difference_mean,True,12,9.71445146547012e-17
+mean paired (method - DeCCaF) delta_cost vs paired_tradeoffs.csv delta_cost_difference_mean,True,12,9.324138683375338e-17

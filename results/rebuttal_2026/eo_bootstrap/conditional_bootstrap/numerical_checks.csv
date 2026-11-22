@@ -1,0 +1,12 @@
+check,max_abs_diff,passed,n
+reproduces original full: observed,9.71445146547012e-17,True,178
+reproduces original full: boot_mean,9.71445146547012e-17,True,178
+reproduces original full: boot_q025,9.80118763926896e-17,True,178
+reproduces original full: boot_q975,9.71445146547012e-17,True,178
+reproduces original decision_only: observed,9.71445146547012e-17,True,178
+reproduces original decision_only: boot_mean,9.71445146547012e-17,True,178
+reproduces original decision_only: boot_q025,9.71445146547012e-17,True,178
+reproduces original decision_only: boot_q975,9.71445146547012e-17,True,178
+expected_eo equals published eo_batches.csv,9.985502008591496e-17,True,10480
+realised_eo equals published eo_batches.csv,9.8879238130678e-17,True,10480
+"TP <= P and cond expectation within [0,P]",,True,20960
