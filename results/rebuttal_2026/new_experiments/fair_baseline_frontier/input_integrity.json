@@ -1,0 +1,29 @@
+{
+  "artifacts_hashed": 4800,
+  "counterfactual_rerouting_supported": false,
+  "created_utc": "2026-11-22T03:57:01.828765+00:00",
+  "hash_mismatches_or_missing": 0,
+  "manifest_sha256": "0836fe30f18d1e1731dc00c306cca4523c11fe9ed0652f049bab7845090c2d34",
+  "ortools_importable": false,
+  "reason": "Saved records contain only the selected worker's estimated fn/fp/cost per case; per-worker matrices, fitted models and raw data are absent in every checked checkout. Rerouting (new baseline or tolerance sweep) cannot be evaluated without fabricating expert predictions or retraining, both prohibited.",
+  "scenarios_in_manifest": 1200,
+  "status": "BLOCKED",
+  "structure": {
+    "max_rows_per_case_in_a_batch_file": 1,
+    "saved_columns": [
+      "case_id",
+      "batch",
+      "group",
+      "worker",
+      "decision",
+      "label_eval",
+      "p_hat",
+      "estimated_fn",
+      "estimated_fp",
+      "expected_cost"
+    ],
+    "worker_specific_columns_hold_only_selected_worker": true,
+    "workers_in_example_file": 16
+  },
+  "toy_validation_artifact_present_but_not_BAF": true
+}
