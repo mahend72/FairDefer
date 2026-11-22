@@ -1,0 +1,34 @@
+claim,recomputed,in_manuscript,n
+"E-A EO diff, ar=0.05, lambda=0.0114","-0.0000\ [-0.0015,\ 0.0015]",True,25
+"E-A deferral diff, ar=0.05, lambda=0.0114","-0.0458\ [-0.0686,\ -0.0231]",True,25
+"E-A EO diff, ar=0.05, lambda=0.057","-0.0070\ [-0.0112,\ -0.0028]",True,25
+"E-A deferral diff, ar=0.05, lambda=0.057","-0.0336\ [-0.0463,\ -0.0210]",True,25
+"E-A EO diff, ar=0.05, lambda=0.285","-0.0217\ [-0.0332,\ -0.0102]",True,25
+"E-A deferral diff, ar=0.05, lambda=0.285","-0.0217\ [-0.0350,\ -0.0084]",True,25
+"E-A EO diff, ar=0.15, lambda=0.0114","-0.0055\ [-0.0073,\ -0.0037]",True,25
+"E-A deferral diff, ar=0.15, lambda=0.0114","-0.0690\ [-0.0875,\ -0.0505]",True,25
+"E-A EO diff, ar=0.15, lambda=0.057","-0.0133\ [-0.0204,\ -0.0062]",True,25
+"E-A deferral diff, ar=0.15, lambda=0.057","-0.0120\ [-0.0178,\ -0.0062]",True,25
+"E-A EO diff, ar=0.15, lambda=0.285","-0.0417\ [-0.0538,\ -0.0296]",True,25
+"E-A deferral diff, ar=0.15, lambda=0.285","-0.0616\ [-0.0824,\ -0.0407]",True,25
+"DeCCaF cost/100 mean +- CI, ar=0.05, lambda=0.0114",0.9497 \pm 0.0382,True,25
+"FairDefer-.02 cost/100 mean +- CI, ar=0.05, lambda=0.0114",0.9413 \pm 0.0348,True,25
+"DeCCaF cost/100 mean +- CI, ar=0.05, lambda=0.057",2.9414 \pm 0.1234,True,25
+"FairDefer-.02 cost/100 mean +- CI, ar=0.05, lambda=0.057",2.9626 \pm 0.1230,True,25
+"DeCCaF cost/100 mean +- CI, ar=0.05, lambda=0.285",5.4689 \pm 0.2292,True,25
+"FairDefer-.02 cost/100 mean +- CI, ar=0.05, lambda=0.285",5.4989 \pm 0.2295,True,25
+"DeCCaF cost/100 mean +- CI, ar=0.15, lambda=0.0114",0.7511 \pm 0.0328,True,25
+"FairDefer-.02 cost/100 mean +- CI, ar=0.15, lambda=0.0114",0.7451 \pm 0.0353,True,25
+"DeCCaF cost/100 mean +- CI, ar=0.15, lambda=0.057",1.6008 \pm 0.0689,True,25
+"FairDefer-.02 cost/100 mean +- CI, ar=0.15, lambda=0.057",1.6206 \pm 0.0679,True,25
+"DeCCaF cost/100 mean +- CI, ar=0.15, lambda=0.285",2.6121 \pm 0.1230,True,25
+"FairDefer-.02 cost/100 mean +- CI, ar=0.15, lambda=0.285",2.6320 \pm 0.1269,True,25
+registry:ea_cost_min,-0.0084,True,
+registry:ea_cost_max,+0.0301,True,
+registry:solves_total,"22,770",True,
+registry:solves_OPTIMAL,"22,570",True,
+registry:solves_FEASIBLE,186,True,
+registry:solves_UNKNOWN,14,True,
+registry:scal_total,500,True,
+registry:scal_opt,459,True,
+registry:scal_feas,41,True,

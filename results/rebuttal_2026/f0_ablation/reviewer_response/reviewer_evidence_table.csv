@@ -1,0 +1,190 @@
+block,alert_rate,lambda,policy_or_comparison,metric,n_valid,n_planned,value,ci_lo,ci_hi,ci_excludes_zero
+regime_level_mean_original_25_trials,0.05,0.0114,A,delta_eo,25.0,25.0,0.00782604383165967,0.004635625969014651,0.011016461694304688,
+regime_level_mean_original_25_trials,0.05,0.0114,A,delta_def,25.0,25.0,0.0688771752394457,0.043845656545354564,0.09390869393353683,
+regime_level_mean_original_25_trials,0.05,0.0114,A,cost_per100,25.0,25.0,0.9497440306029256,0.9115930386120605,0.9878950225937906,
+regime_level_mean_original_25_trials,0.05,0.0114,C,delta_eo,25.0,25.0,0.007789086864953836,0.004802397698408661,0.01077577603149901,
+regime_level_mean_original_25_trials,0.05,0.0114,C,delta_def,25.0,25.0,0.023335400088231907,0.020375678780887432,0.026295121395576382,
+regime_level_mean_original_25_trials,0.05,0.0114,C,cost_per100,25.0,25.0,0.9412851776939232,0.9054353702269048,0.9771349851609415,
+regime_level_mean_original_25_trials,0.05,0.0114,E,delta_eo,25.0,25.0,0.007794114074704086,0.004938623154471794,0.010649604994936378,
+regime_level_mean_original_25_trials,0.05,0.0114,E,delta_def,25.0,25.0,0.023047357961058647,0.01995371076103189,0.026141005161085404,
+regime_level_mean_original_25_trials,0.05,0.0114,E,cost_per100,25.0,25.0,0.9413114457693905,0.9064912247528822,0.9761316667858988,
+regime_level_mean_original_25_trials,0.05,0.057,A,delta_eo,25.0,25.0,0.03799361791549161,0.028459796249123537,0.04752743958185969,
+regime_level_mean_original_25_trials,0.05,0.057,A,delta_def,25.0,25.0,0.05767497420766153,0.04311448992129378,0.07223545849402928,
+regime_level_mean_original_25_trials,0.05,0.057,A,cost_per100,25.0,25.0,2.9414489835288133,2.8180021520320744,3.0648958150255523,
+regime_level_mean_original_25_trials,0.05,0.057,C,delta_eo,25.0,25.0,0.034286869450281615,0.024581747476007863,0.04399199142455537,
+regime_level_mean_original_25_trials,0.05,0.057,C,delta_def,25.0,25.0,0.024823558676546304,0.02187704078614536,0.027770076566947247,
+regime_level_mean_original_25_trials,0.05,0.057,C,cost_per100,25.0,25.0,2.938622702237835,2.8190678832201566,3.0581775212555136,
+regime_level_mean_original_25_trials,0.05,0.057,E,delta_eo,25.0,25.0,0.031000811045021393,0.02200811876857013,0.039993503321472654,
+regime_level_mean_original_25_trials,0.05,0.057,E,delta_def,25.0,25.0,0.024030614801032586,0.020464434236847826,0.027596795365217346,
+regime_level_mean_original_25_trials,0.05,0.057,E,cost_per100,25.0,25.0,2.9625697188640743,2.839609391781253,3.0855300459468955,
+regime_level_mean_original_25_trials,0.05,0.285,A,delta_eo,25.0,25.0,0.061398003140061934,0.04690055692674811,0.07589544935337575,
+regime_level_mean_original_25_trials,0.05,0.285,A,delta_def,25.0,25.0,0.040133386876147766,0.025850777771315496,0.054415995980980035,
+regime_level_mean_original_25_trials,0.05,0.285,A,cost_per100,25.0,25.0,5.4688656780838905,5.2396750238291965,5.698056332338584,
+regime_level_mean_original_25_trials,0.05,0.285,C,delta_eo,25.0,25.0,0.05569241477640638,0.04201285877384079,0.06937197077897196,
+regime_level_mean_original_25_trials,0.05,0.285,C,delta_def,25.0,25.0,0.019860451378255338,0.016093782561871814,0.023627120194638862,
+regime_level_mean_original_25_trials,0.05,0.285,C,cost_per100,25.0,25.0,5.460834609729494,5.226855733340108,5.694813486118879,
+regime_level_mean_original_25_trials,0.05,0.285,E,delta_eo,25.0,25.0,0.03968659256981519,0.027243313337880184,0.05212987180175019,
+regime_level_mean_original_25_trials,0.05,0.285,E,delta_def,25.0,25.0,0.018409812168529497,0.014653393972620403,0.022166230364438592,
+regime_level_mean_original_25_trials,0.05,0.285,E,cost_per100,25.0,25.0,5.498935719769963,5.269390818242986,5.72848062129694,
+regime_level_mean_original_25_trials,0.15,0.0114,A,delta_eo,25.0,25.0,0.023287623757895944,0.017255183765473057,0.029320063750318832,
+regime_level_mean_original_25_trials,0.15,0.0114,A,delta_def,25.0,25.0,0.09280291125304027,0.07225429550116565,0.1133515270049149,
+regime_level_mean_original_25_trials,0.15,0.0114,A,cost_per100,25.0,25.0,0.7510590520566189,0.718228120393486,0.7838899837197518,
+regime_level_mean_original_25_trials,0.15,0.0114,C,delta_eo,25.0,25.0,0.018903041138676996,0.012708633207922183,0.02509744906943181,
+regime_level_mean_original_25_trials,0.15,0.0114,C,delta_def,25.0,25.0,0.023365635620251207,0.02021477905949656,0.026516492181005855,
+regime_level_mean_original_25_trials,0.15,0.0114,C,cost_per100,25.0,25.0,0.7445505584088717,0.7097668072754151,0.7793343095423284,
+regime_level_mean_original_25_trials,0.15,0.0114,E,delta_eo,25.0,25.0,0.017824883214822153,0.01165824211124137,0.023991524318402936,
+regime_level_mean_original_25_trials,0.15,0.0114,E,delta_def,25.0,25.0,0.02383508126270422,0.020949149726541716,0.026721012798866725,
+regime_level_mean_original_25_trials,0.15,0.0114,E,cost_per100,25.0,25.0,0.7451038799939544,0.709797578544667,0.7804101814432419,
+regime_level_mean_original_25_trials,0.15,0.057,A,delta_eo,25.0,25.0,0.040180143793781084,0.03137475479743885,0.04898553279012332,
+regime_level_mean_original_25_trials,0.15,0.057,A,delta_def,25.0,25.0,0.03058414308750472,0.02287251364240176,0.03829577253260768,
+regime_level_mean_original_25_trials,0.15,0.057,A,cost_per100,25.0,25.0,1.6007994768877252,1.5319200532475317,1.6696789005279187,
+regime_level_mean_original_25_trials,0.15,0.057,C,delta_eo,25.0,25.0,0.04089761466788789,0.03250214167319072,0.04929308766258506,
+regime_level_mean_original_25_trials,0.15,0.057,C,delta_def,25.0,25.0,0.018468643851929093,0.015596390961341822,0.021340896742516362,
+regime_level_mean_original_25_trials,0.15,0.057,C,cost_per100,25.0,25.0,1.609522702133597,1.5365161667420892,1.6825292375251046,
+regime_level_mean_original_25_trials,0.15,0.057,E,delta_eo,25.0,25.0,0.02690117096342572,0.018614971541176847,0.03518737038567459,
+regime_level_mean_original_25_trials,0.15,0.057,E,delta_def,25.0,25.0,0.01857727658620781,0.015574534847006284,0.021580018325409338,
+regime_level_mean_original_25_trials,0.15,0.057,E,cost_per100,25.0,25.0,1.620624400939917,1.5527071940004777,1.6885416078793565,
+regime_level_mean_original_25_trials,0.15,0.285,A,delta_eo,25.0,25.0,0.07630123420883134,0.06136405258681477,0.09123841583084791,
+regime_level_mean_original_25_trials,0.15,0.285,A,delta_def,25.0,25.0,0.07812405447235053,0.05742264133035049,0.09882546761435057,
+regime_level_mean_original_25_trials,0.15,0.285,A,cost_per100,25.0,25.0,2.6121445963156127,2.4891721359388312,2.735117056692394,
+regime_level_mean_original_25_trials,0.15,0.285,C,delta_eo,25.0,25.0,0.06346849298534395,0.04966008876198068,0.07727689720870722,
+regime_level_mean_original_25_trials,0.15,0.285,C,delta_def,25.0,25.0,0.021942760403612666,0.018833779728750753,0.02505174107847458,
+regime_level_mean_original_25_trials,0.15,0.285,C,cost_per100,25.0,25.0,2.615063655631435,2.490366479726385,2.739760831536485,
+regime_level_mean_original_25_trials,0.15,0.285,E,delta_eo,25.0,25.0,0.03463843778257508,0.023365507668739946,0.04591136789641022,
+regime_level_mean_original_25_trials,0.15,0.285,E,delta_def,25.0,25.0,0.016573166084856785,0.013094065992402159,0.02005226617731141,
+regime_level_mean_original_25_trials,0.15,0.285,E,cost_per100,25.0,25.0,2.631980121961432,2.5050448400970398,2.7589154038258243,
+paired_difference_original_25_trials,0.05,0.0114,C-A,delta_eo,25.0,25.0,-3.6956966705834485e-05,-0.0011419452747816923,0.0010680313413700235,False
+paired_difference_original_25_trials,0.05,0.0114,C-A,delta_def,25.0,25.0,-0.0455417751512138,-0.06837876347857638,-0.02270478682385121,True
+paired_difference_original_25_trials,0.05,0.0114,C-A,cost_per100,25.0,25.0,-0.008458852909002479,-0.018345667797538434,0.0014279619795334753,False
+paired_difference_original_25_trials,0.05,0.0114,E-A,delta_eo,25.0,25.0,-3.192975695558431e-05,-0.0015439411499812027,0.001480081636070034,False
+paired_difference_original_25_trials,0.05,0.0114,E-A,delta_def,25.0,25.0,-0.04582981727838705,-0.06859634919947977,-0.023063285357294343,True
+paired_difference_original_25_trials,0.05,0.0114,E-A,cost_per100,25.0,25.0,-0.00843258483353511,-0.01750947706347289,0.0006443073964026678,False
+paired_difference_original_25_trials,0.05,0.0114,E-C,delta_eo,25.0,25.0,5.027209750250172e-06,-0.0008773513993635568,0.0008874058188640571,False
+paired_difference_original_25_trials,0.05,0.0114,E-C,delta_def,25.0,25.0,-0.0002880421271732568,-0.000684732800209637,0.0001086485458631234,False
+paired_difference_original_25_trials,0.05,0.0114,E-C,cost_per100,25.0,25.0,2.6268075467368313e-05,-0.006662117183714526,0.0067146533346492615,False
+paired_difference_original_25_trials,0.05,0.057,C-A,delta_eo,25.0,25.0,-0.003706748465209997,-0.007232483237731372,-0.00018101369268862157,True
+paired_difference_original_25_trials,0.05,0.057,C-A,delta_def,25.0,25.0,-0.03285141553111523,-0.04561524846800957,-0.020087582594220884,True
+paired_difference_original_25_trials,0.05,0.057,C-A,cost_per100,25.0,25.0,-0.002826281290977928,-0.019390626522654643,0.013738063940698786,False
+paired_difference_original_25_trials,0.05,0.057,E-A,delta_eo,25.0,25.0,-0.006992806870470218,-0.011202060980526105,-0.002783552760414333,True
+paired_difference_original_25_trials,0.05,0.057,E-A,delta_def,25.0,25.0,-0.03364435940662895,-0.0462932607948935,-0.0209954580183644,True
+paired_difference_original_25_trials,0.05,0.057,E-A,cost_per100,25.0,25.0,0.02112073533526084,-0.015686801488141527,0.05792827215866321,False
+paired_difference_original_25_trials,0.05,0.057,E-C,delta_eo,25.0,25.0,-0.0032860584052602213,-0.006748933750396932,0.00017681693987648892,False
+paired_difference_original_25_trials,0.05,0.057,E-C,delta_def,25.0,25.0,-0.0007929438755137185,-0.0027189523242785456,0.0011330645732511085,False
+paired_difference_original_25_trials,0.05,0.057,E-C,cost_per100,25.0,25.0,0.02394701662623877,-0.015197216428649025,0.06309124968112656,False
+paired_difference_original_25_trials,0.05,0.285,C-A,delta_eo,25.0,25.0,-0.005705588363655556,-0.009269384800304961,-0.002141791927006151,True
+paired_difference_original_25_trials,0.05,0.285,C-A,delta_def,25.0,25.0,-0.020272935497892424,-0.03173937362534839,-0.008806497370436454,True
+paired_difference_original_25_trials,0.05,0.285,C-A,cost_per100,25.0,25.0,-0.008031068354395715,-0.029758438910475526,0.013696302201684099,False
+paired_difference_original_25_trials,0.05,0.285,E-A,delta_eo,25.0,25.0,-0.021711410570246746,-0.033216011073533794,-0.010206810066959702,True
+paired_difference_original_25_trials,0.05,0.285,E-A,delta_def,25.0,25.0,-0.02172357470761827,-0.035047299230230144,-0.008399850185006394,True
+paired_difference_original_25_trials,0.05,0.285,E-A,cost_per100,25.0,25.0,0.03007004168607324,-0.01327169769576713,0.0734117810679136,False
+paired_difference_original_25_trials,0.05,0.285,E-C,delta_eo,25.0,25.0,-0.01600582220659119,-0.02515793040649881,-0.006853714006683574,True
+paired_difference_original_25_trials,0.05,0.285,E-C,delta_def,25.0,25.0,-0.0014506392097258436,-0.005571931797285369,0.002670653377833682,False
+paired_difference_original_25_trials,0.05,0.285,E-C,cost_per100,25.0,25.0,0.038101110040468955,0.004876802853630104,0.07132541722730781,True
+paired_difference_original_25_trials,0.15,0.0114,C-A,delta_eo,25.0,25.0,-0.004384582619218947,-0.006294074922445204,-0.0024750903159926896,True
+paired_difference_original_25_trials,0.15,0.0114,C-A,delta_def,25.0,25.0,-0.06943727563278906,-0.08765678804939644,-0.05121776321618168,True
+paired_difference_original_25_trials,0.15,0.0114,C-A,cost_per100,25.0,25.0,-0.006508493647747291,-0.014206161458944364,0.00118917416344978,False
+paired_difference_original_25_trials,0.15,0.0114,E-A,delta_eo,25.0,25.0,-0.00546274054307379,-0.007265048234726116,-0.0036604328514214636,True
+paired_difference_original_25_trials,0.15,0.0114,E-A,delta_def,25.0,25.0,-0.06896782999033604,-0.08745955860373486,-0.05047610137693723,True
+paired_difference_original_25_trials,0.15,0.0114,E-A,cost_per100,25.0,25.0,-0.005955172062664564,-0.014660601411122838,0.002750257285793709,False
+paired_difference_original_25_trials,0.15,0.0114,E-C,delta_eo,25.0,25.0,-0.0010781579238548433,-0.0018864103495459927,-0.00026990549816369375,True
+paired_difference_original_25_trials,0.15,0.0114,E-C,delta_def,25.0,25.0,0.0004694456424530169,-0.0003236265505021574,0.0012625178354081913,False
+paired_difference_original_25_trials,0.15,0.0114,E-C,cost_per100,25.0,25.0,0.0005533215850827267,-0.0030700797559345553,0.004176722926100009,False
+paired_difference_original_25_trials,0.15,0.057,C-A,delta_eo,25.0,25.0,0.000717470874106807,-0.0013624046300212888,0.0027973463782349026,False
+paired_difference_original_25_trials,0.15,0.057,C-A,delta_def,25.0,25.0,-0.012115499235575627,-0.01732514735201411,-0.006905851119137143,True
+paired_difference_original_25_trials,0.15,0.057,C-A,cost_per100,25.0,25.0,0.008723225245872204,0.0014461460281643239,0.016000304463580084,True
+paired_difference_original_25_trials,0.15,0.057,E-A,delta_eo,25.0,25.0,-0.013278972830355364,-0.020380707621089664,-0.006177238039621065,True
+paired_difference_original_25_trials,0.15,0.057,E-A,delta_def,25.0,25.0,-0.012006866501296906,-0.017778958335039265,-0.0062347746675545474,True
+paired_difference_original_25_trials,0.15,0.057,E-A,cost_per100,25.0,25.0,0.019824924052192588,0.0050917289346085574,0.03455811916977662,True
+paired_difference_original_25_trials,0.15,0.057,E-C,delta_eo,25.0,25.0,-0.013996443704462172,-0.02001798696340844,-0.007974900445515902,True
+paired_difference_original_25_trials,0.15,0.057,E-C,delta_def,25.0,25.0,0.00010863273427871967,-0.002017536060065972,0.0022348015286234118,False
+paired_difference_original_25_trials,0.15,0.057,E-C,cost_per100,25.0,25.0,0.011101698806320384,-0.005198845109228559,0.02740224272186933,False
+paired_difference_original_25_trials,0.15,0.285,C-A,delta_eo,25.0,25.0,-0.012832741223487383,-0.01774312363825131,-0.007922358808723457,True
+paired_difference_original_25_trials,0.15,0.285,C-A,delta_def,25.0,25.0,-0.05618129406873786,-0.07457789979469309,-0.03778468834278263,True
+paired_difference_original_25_trials,0.15,0.285,C-A,cost_per100,25.0,25.0,0.0029190593158224766,-0.00646756897989357,0.012305687611538524,False
+paired_difference_original_25_trials,0.15,0.285,E-A,delta_eo,25.0,25.0,-0.04166279642625625,-0.05377087966584716,-0.029554713186665332,True
+paired_difference_original_25_trials,0.15,0.285,E-A,delta_def,25.0,25.0,-0.06155088838749375,-0.08242062073850369,-0.04068115603648381,True
+paired_difference_original_25_trials,0.15,0.285,E-A,cost_per100,25.0,25.0,0.019835525645819637,-0.0006395716649071834,0.04031062295654646,False
+paired_difference_original_25_trials,0.15,0.285,E-C,delta_eo,25.0,25.0,-0.02883005520276887,-0.038881413312028754,-0.018778697093508986,True
+paired_difference_original_25_trials,0.15,0.285,E-C,delta_def,25.0,25.0,-0.005369594318755881,-0.009935910921362794,-0.0008032777161489672,True
+paired_difference_original_25_trials,0.15,0.285,E-C,cost_per100,25.0,25.0,0.016916466329997163,-0.0035916192792620587,0.03742455193925638,False
+post_hoc_sensitivity_E_minus_C,0.05,0.0114,E-C | all complete pairs | none,delta_eo,25.0,25.0,5.027209750250172e-06,-0.0008773513993635568,0.0008874058188640571,False
+post_hoc_sensitivity_E_minus_C,0.05,0.0114,E-C | all complete pairs | none,cost_per100,25.0,25.0,2.6268075467368313e-05,-0.006662117183714526,0.0067146533346492615,False
+post_hoc_sensitivity_E_minus_C,0.05,0.0114,E-C | all complete pairs | OPTIMAL-only,delta_eo,25.0,25.0,5.027209750250172e-06,-0.0008773513993635568,0.0008874058188640571,False
+post_hoc_sensitivity_E_minus_C,0.05,0.0114,E-C | all complete pairs | OPTIMAL-only,cost_per100,25.0,25.0,2.6268075467368313e-05,-0.006662117183714526,0.0067146533346492615,False
+post_hoc_sensitivity_E_minus_C,0.05,0.057,E-C | all complete pairs | none,delta_eo,25.0,25.0,-0.0032860584052602213,-0.006748933750396932,0.00017681693987648892,False
+post_hoc_sensitivity_E_minus_C,0.05,0.057,E-C | all complete pairs | none,cost_per100,25.0,25.0,0.02394701662623877,-0.015197216428649025,0.06309124968112656,False
+post_hoc_sensitivity_E_minus_C,0.05,0.057,E-C | all complete pairs | OPTIMAL-only,delta_eo,23.0,25.0,-0.0031497498441092307,-0.006661187235332929,0.00036168754711446817,False
+post_hoc_sensitivity_E_minus_C,0.05,0.057,E-C | all complete pairs | OPTIMAL-only,cost_per100,23.0,25.0,0.02146028628426291,-0.020777456695409344,0.06369802926393517,False
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | all complete pairs (incl. non-implied batch) | none,delta_eo,25.0,25.0,-0.01600582220659119,-0.02515793040649881,-0.006853714006683574,True
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | all complete pairs (incl. non-implied batch) | none,cost_per100,25.0,25.0,0.038101110040468955,0.004876802853630104,0.07132541722730781,True
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | all complete pairs (incl. non-implied batch) | OPTIMAL-only,delta_eo,22.0,25.0,-0.010162679954123243,-0.016054774920311224,-0.004270584987935261,True
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | all complete pairs (incl. non-implied batch) | OPTIMAL-only,cost_per100,22.0,25.0,0.0277299079457619,-0.0003672344420403671,0.055827050333564165,False
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | excl. trial 14 (non-implied batch) | none,delta_eo,24.0,25.0,-0.016188905642495335,-0.025744485042253303,-0.006633326242737365,True
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | excl. trial 14 (non-implied batch) | none,cost_per100,24.0,25.0,0.03939207787057671,0.004785293447291429,0.07399886229386199,True
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | excl. trial 14 (non-implied batch) | OPTIMAL-only,delta_eo,21.0,25.0,-0.010093673297419978,-0.01629038401721912,-0.003896962577620837,True
+post_hoc_sensitivity_E_minus_C,0.05,0.285,E-C | excl. trial 14 (non-implied batch) | OPTIMAL-only,cost_per100,21.0,25.0,0.028711432985184717,-0.0007689701564179766,0.05819183612678741,False
+post_hoc_sensitivity_E_minus_C,0.15,0.0114,E-C | all complete pairs | none,delta_eo,25.0,25.0,-0.0010781579238548433,-0.0018864103495459927,-0.00026990549816369375,True
+post_hoc_sensitivity_E_minus_C,0.15,0.0114,E-C | all complete pairs | none,cost_per100,25.0,25.0,0.0005533215850827267,-0.0030700797559345553,0.004176722926100009,False
+post_hoc_sensitivity_E_minus_C,0.15,0.0114,E-C | all complete pairs | OPTIMAL-only,delta_eo,25.0,25.0,-0.0010781579238548433,-0.0018864103495459927,-0.00026990549816369375,True
+post_hoc_sensitivity_E_minus_C,0.15,0.0114,E-C | all complete pairs | OPTIMAL-only,cost_per100,25.0,25.0,0.0005533215850827267,-0.0030700797559345553,0.004176722926100009,False
+post_hoc_sensitivity_E_minus_C,0.15,0.057,E-C | all complete pairs | none,delta_eo,25.0,25.0,-0.013996443704462172,-0.02001798696340844,-0.007974900445515902,True
+post_hoc_sensitivity_E_minus_C,0.15,0.057,E-C | all complete pairs | none,cost_per100,25.0,25.0,0.011101698806320384,-0.005198845109228559,0.02740224272186933,False
+post_hoc_sensitivity_E_minus_C,0.15,0.057,E-C | all complete pairs | OPTIMAL-only,delta_eo,24.0,25.0,-0.01434288643457234,-0.02059073597502793,-0.008095036894116753,True
+post_hoc_sensitivity_E_minus_C,0.15,0.057,E-C | all complete pairs | OPTIMAL-only,cost_per100,24.0,25.0,0.010901818848146089,-0.006126403978702996,0.027930041674995174,False
+post_hoc_sensitivity_E_minus_C,0.15,0.285,E-C | all complete pairs | none,delta_eo,25.0,25.0,-0.02883005520276887,-0.038881413312028754,-0.018778697093508986,True
+post_hoc_sensitivity_E_minus_C,0.15,0.285,E-C | all complete pairs | none,cost_per100,25.0,25.0,0.016916466329997163,-0.0035916192792620587,0.03742455193925638,False
+post_hoc_sensitivity_E_minus_C,0.15,0.285,E-C | all complete pairs | OPTIMAL-only,delta_eo,20.0,25.0,-0.026597831607452837,-0.037968913557717254,-0.015226749657188416,True
+post_hoc_sensitivity_E_minus_C,0.15,0.285,E-C | all complete pairs | OPTIMAL-only,cost_per100,20.0,25.0,0.007199406596149527,-0.005539530410565176,0.019938343602864228,False
+solver_status_by_experiment,,,ablation,n_solves,,,6550.0,,,
+solver_status_by_experiment,,,ablation,n_OPTIMAL,,,6515.0,,,
+solver_status_by_experiment,,,ablation,n_FEASIBLE,,,21.0,,,
+solver_status_by_experiment,,,ablation,n_UNKNOWN,,,14.0,,,
+solver_status_by_experiment,,,ablation,n_INFEASIBLE,,,0.0,,,
+solver_runtime_by_experiment,,,ablation,median_s,,,41.78116612550001,,,
+solver_runtime_by_experiment,,,ablation,p90_s,,,165.1724252607,,,
+solver_status_by_experiment,,,capacities,n_solves,,,5240.0,,,
+solver_status_by_experiment,,,capacities,n_OPTIMAL,,,5179.0,,,
+solver_status_by_experiment,,,capacities,n_FEASIBLE,,,61.0,,,
+solver_status_by_experiment,,,capacities,n_UNKNOWN,,,0.0,,,
+solver_status_by_experiment,,,capacities,n_INFEASIBLE,,,0.0,,,
+solver_runtime_by_experiment,,,capacities,median_s,,,25.976068390500004,,,
+solver_runtime_by_experiment,,,capacities,p90_s,,,80.66789721440001,,,
+solver_status_by_experiment,,,groups,n_solves,,,5240.0,,,
+solver_status_by_experiment,,,groups,n_OPTIMAL,,,5217.0,,,
+solver_status_by_experiment,,,groups,n_FEASIBLE,,,23.0,,,
+solver_status_by_experiment,,,groups,n_UNKNOWN,,,0.0,,,
+solver_status_by_experiment,,,groups,n_INFEASIBLE,,,0.0,,,
+solver_runtime_by_experiment,,,groups,median_s,,,36.0776836635,,,
+solver_runtime_by_experiment,,,groups,p90_s,,,109.46090905540001,,,
+solver_status_by_experiment,,,main,n_solves,,,5240.0,,,
+solver_status_by_experiment,,,main,n_OPTIMAL,,,5200.0,,,
+solver_status_by_experiment,,,main,n_FEASIBLE,,,40.0,,,
+solver_status_by_experiment,,,main,n_UNKNOWN,,,0.0,,,
+solver_status_by_experiment,,,main,n_INFEASIBLE,,,0.0,,,
+solver_runtime_by_experiment,,,main,median_s,,,25.9909848815,,,
+solver_runtime_by_experiment,,,main,p90_s,,,76.66262245290004,,,
+solver_status_by_experiment,,,scalability,n_solves,,,500.0,,,
+solver_status_by_experiment,,,scalability,n_OPTIMAL,,,459.0,,,
+solver_status_by_experiment,,,scalability,n_FEASIBLE,,,41.0,,,
+solver_status_by_experiment,,,scalability,n_UNKNOWN,,,0.0,,,
+solver_status_by_experiment,,,scalability,n_INFEASIBLE,,,0.0,,,
+solver_runtime_by_experiment,,,scalability,median_s,,,4.0505364555000005,,,
+solver_runtime_by_experiment,,,scalability,p90_s,,,134.87018975160004,,,
+solver_runtime_by_method_n1000,,,ablation/All,median_s,1310.0,,138.33239162450002,,,
+solver_runtime_by_method_n1000,,,ablation/All,n_nonOPTIMAL,1310.0,,16.0,,,
+solver_runtime_by_method_n1000,,,ablation/DeCCaF,median_s,1310.0,,17.646341596,,,
+solver_runtime_by_method_n1000,,,ablation/DeCCaF,n_nonOPTIMAL,1310.0,,6.0,,,
+solver_runtime_by_method_n1000,,,ablation/Only Conc,median_s,1310.0,,18.2869145995,,,
+solver_runtime_by_method_n1000,,,ablation/Only Conc,n_nonOPTIMAL,1310.0,,6.0,,,
+solver_runtime_by_method_n1000,,,ablation/Only Cost,median_s,1310.0,,125.08561873650001,,,
+solver_runtime_by_method_n1000,,,ablation/Only Cost,n_nonOPTIMAL,1310.0,,3.0,,,
+solver_runtime_by_method_n1000,,,ablation/Only Def,median_s,1310.0,,41.776471272,,,
+solver_runtime_by_method_n1000,,,ablation/Only Def,n_nonOPTIMAL,1310.0,,4.0,,,
+solver_runtime_by_method_n1000,,,main/DeCCaF,median_s,1310.0,,10.47061841,,,
+solver_runtime_by_method_n1000,,,main/DeCCaF,n_nonOPTIMAL,1310.0,,5.0,,,
+solver_runtime_by_method_n1000,,,main/FairDefer-0.02,median_s,1310.0,,63.981502566,,,
+solver_runtime_by_method_n1000,,,main/FairDefer-0.02,n_nonOPTIMAL,1310.0,,12.0,,,
+solver_runtime_by_method_n1000,,,main/FairDefer-0.05,median_s,1310.0,,57.34712937500001,,,
+solver_runtime_by_method_n1000,,,main/FairDefer-0.05,n_nonOPTIMAL,1310.0,,7.0,,,
+solver_runtime_by_method_n1000,,,main/WorkerRates,median_s,1310.0,,8.090636225499999,,,
+solver_runtime_by_method_n1000,,,main/WorkerRates,n_nonOPTIMAL,1310.0,,16.0,,,
