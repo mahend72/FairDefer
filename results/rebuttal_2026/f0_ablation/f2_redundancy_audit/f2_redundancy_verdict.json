@@ -1,0 +1,220 @@
+{
+  "f2_implied_by_c2_in_all_paired_batches": false,
+  "paired_batch_rows_checked": 2620,
+  "paired_batch_rows_not_implied": 2,
+  "capacities_identical_between_C_and_E_batches": true,
+  "all_capacities_regenerated_ok": true,
+  "full_paired_coverage_25x6": true,
+  "solver_status_counts_paired_batches": {
+    "OPTIMAL": 2604,
+    "FEASIBLE": 16
+  },
+  "optimal_fraction": 0.9938931297709923,
+  "max_optimality_gap": 0.2557387151440456,
+  "config_fields_that_differ_C_vs_E": [
+    "concentration",
+    "eo"
+  ],
+  "stored_batch_fairness_configs": {
+    "C_F1": {
+      "eo": [
+        "nan"
+      ],
+      "deferral": [
+        "0.02"
+      ],
+      "concentration": [
+        "nan"
+      ],
+      "cost": [
+        "None"
+      ],
+      "cost_reference": [
+        "1.0"
+      ],
+      "delta": [
+        "1.0"
+      ],
+      "min_mass": [
+        "5.0"
+      ],
+      "soft": [
+        "True"
+      ],
+      "rho_eo": [
+        "100.0"
+      ],
+      "rho_def": [
+        "100.0"
+      ],
+      "rho_cost": [
+        "100.0"
+      ]
+    },
+    "E_Full": {
+      "eo": [
+        "0.02"
+      ],
+      "deferral": [
+        "0.02"
+      ],
+      "concentration": [
+        "0.7"
+      ],
+      "cost": [
+        "None"
+      ],
+      "cost_reference": [
+        "1.0"
+      ],
+      "delta": [
+        "1.0"
+      ],
+      "min_mass": [
+        "5.0"
+      ],
+      "soft": [
+        "True"
+      ],
+      "rho_eo": [
+        "100.0"
+      ],
+      "rho_def": [
+        "100.0"
+      ],
+      "rho_cost": [
+        "100.0"
+      ]
+    }
+  },
+  "source_files_match_sealed_manifest": true,
+  "min_margin_cap_minus_max_h": -1.0,
+  "not_implied_batches": [
+    {
+      "label": "E_Full",
+      "alert_rate": 0.05,
+      "lambda": 0.285,
+      "trial": 14,
+      "batch": 4,
+      "n_cases": 4,
+      "n_g0": 3,
+      "n_g1": 1,
+      "max_capacity": 1,
+      "min_f2_cap": 0
+    },
+    {
+      "label": "C_F1",
+      "alert_rate": 0.05,
+      "lambda": 0.285,
+      "trial": 14,
+      "batch": 4,
+      "n_cases": 4,
+      "n_g0": 3,
+      "n_g1": 1,
+      "max_capacity": 1,
+      "min_f2_cap": 0
+    }
+  ],
+  "f2_violations_in_any_saved_solution": 0,
+  "C_solutions_violating_f2_batches": 0,
+  "nonoptimal_trials": [
+    [
+      0.05,
+      0.057,
+      11.0
+    ],
+    [
+      0.05,
+      0.057,
+      17.0
+    ],
+    [
+      0.05,
+      0.285,
+      11.0
+    ],
+    [
+      0.05,
+      0.285,
+      21.0
+    ],
+    [
+      0.05,
+      0.285,
+      24.0
+    ],
+    [
+      0.15,
+      0.057,
+      12.0
+    ],
+    [
+      0.15,
+      0.285,
+      6.0
+    ],
+    [
+      0.15,
+      0.285,
+      11.0
+    ],
+    [
+      0.15,
+      0.285,
+      14.0
+    ],
+    [
+      0.15,
+      0.285,
+      22.0
+    ],
+    [
+      0.15,
+      0.285,
+      24.0
+    ]
+  ],
+  "config_equivalence": {
+    "derived_only_def": {
+      "eo": null,
+      "deferral": 0.02,
+      "concentration": null,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "derived_full": {
+      "eo": 0.02,
+      "deferral": 0.02,
+      "concentration": 0.7,
+      "cost": null,
+      "cost_reference": 1.0,
+      "delta": 1.0,
+      "min_mass": 5.0,
+      "soft": true,
+      "rho_eo": 100.0,
+      "rho_def": 100.0,
+      "rho_cost": 100.0
+    },
+    "fields_that_differ": [
+      "concentration",
+      "eo"
+    ],
+    "solver_settings_shared": {
+      "time_limit": 300,
+      "workers": 1,
+      "scale": 10000
+    },
+    "root_seed": 20260924,
+    "per_batch_seed": "seed_for(trial_seed,'solver',batch) in experiments.run_trial; no method dependence",
+    "hint": "pointwise(costs,h) in run_trial; same costs and h for both methods",
+    "objective": "cost_expr + sum(penalties); penalties exist only for enabled soft constraints (EO terms are therefore part of F0, deferral terms shared); F2 is hard and adds no penalty",
+    "source_files_match_sealed_manifest": true,
+    "source_mismatches": []
+  }
+}
