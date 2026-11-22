@@ -9,25 +9,25 @@ ec_eo_sig_rel_min,5.7,sealed raw/main + raw/ablation trial.csv,,True
 ec_eo_sig_rel_max,45.4,sealed raw/main + raw/ablation trial.csv,,True
 ec_eo_0.05_0.0114,"0.0000 [-0.0009, 0.0009]",sealed raw/main + raw/ablation trial.csv,n=25,True
 ec_eo_0.05_0.057,"-0.0033 [-0.0067, 0.0002]",sealed raw/main + raw/ablation trial.csv,n=25,True
-ec_eo_0.05_0.285,"-0.0160 [-0.0252, -0.0069]",sealed raw/main + raw/ablation trial.csv,n=25,False
+ec_eo_0.05_0.285,"-0.0160 [-0.0252, -0.0069]",sealed raw/main + raw/ablation trial.csv,n=25,True
 ec_eo_0.15_0.0114,"-0.0011 [-0.0019, -0.0003]",sealed raw/main + raw/ablation trial.csv,n=25,True
-ec_eo_0.15_0.057,"-0.0140 [-0.0200, -0.0080]",sealed raw/main + raw/ablation trial.csv,n=25,False
-ec_eo_0.15_0.285,"-0.0288 [-0.0389, -0.0188]",sealed raw/main + raw/ablation trial.csv,n=25,False
+ec_eo_0.15_0.057,"-0.0140 [-0.0200, -0.0080]",sealed raw/main + raw/ablation trial.csv,n=25,True
+ec_eo_0.15_0.285,"-0.0288 [-0.0389, -0.0188]",sealed raw/main + raw/ablation trial.csv,n=25,True
 ec_cost_min,+0.000,sealed raw/main + raw/ablation trial.csv,,True
 ec_cost_max,+0.038,sealed raw/main + raw/ablation trial.csv,,True
 ec_cost_rel_max,0.81,sealed raw/main + raw/ablation trial.csv,,True
 ec_cost_n_sig,1,sealed raw/main + raw/ablation trial.csv,,True
 ec_cost_max_regime,"ar=0.05, lambda=0.285",sealed raw/main + raw/ablation trial.csv,,True
 ec_cost_max_ci,"0.038 [0.005, 0.071]",sealed raw/main + raw/ablation trial.csv,,True
-ea_eo_n_sig,5,sealed raw/main + raw/ablation trial.csv,,True
-ea_def_n_sig,6,sealed raw/main + raw/ablation trial.csv,,True
+ea_eo_n_sig,5,sealed raw/main + raw/ablation trial.csv,,False
+ea_def_n_sig,6,sealed raw/main + raw/ablation trial.csv,,False
 ea_cost_min,-0.0084,sealed raw/main + raw/ablation trial.csv,,True
 ea_cost_max,+0.0301,sealed raw/main + raw/ablation trial.csv,,True
 slack_max,0,sealed raw/main + raw/ablation trial.csv,,True
 ca_def_n_sig,6,sealed raw/main + raw/ablation trial.csv,,True
 ca_eo_n_sig,4,sealed raw/main + raw/ablation trial.csv,,True
 ec_def_n_sig,1,sealed raw/main + raw/ablation trial.csv,,True
-ec_def_absmax,0.0054,sealed raw/main + raw/ablation trial.csv,,True
+ec_def_absmax,0.0054,sealed raw/main + raw/ablation trial.csv,,False
 ca_eo_0.05_0.0114,"-0.0000 [-0.0011, 0.0011]",sealed raw/main + raw/ablation trial.csv,,False
 f1share_0.05_0.0114,NA,sealed raw/main + raw/ablation trial.csv,"ratio of means C-A over E-A; descriptive, no interval",False
 ca_eo_0.05_0.057,"-0.0037 [-0.0072, -0.0002]",sealed raw/main + raw/ablation trial.csv,,False
@@ -36,7 +36,7 @@ ca_eo_0.05_0.285,"-0.0057 [-0.0093, -0.0021]",sealed raw/main + raw/ablation tri
 f1share_0.05_0.285,26,sealed raw/main + raw/ablation trial.csv,"ratio of means C-A over E-A; descriptive, no interval",True
 ca_eo_0.15_0.0114,"-0.0044 [-0.0063, -0.0025]",sealed raw/main + raw/ablation trial.csv,,False
 f1share_0.15_0.0114,80,sealed raw/main + raw/ablation trial.csv,"ratio of means C-A over E-A; descriptive, no interval",False
-ca_eo_0.15_0.057,"0.0007 [-0.0014, 0.0028]",sealed raw/main + raw/ablation trial.csv,,True
+ca_eo_0.15_0.057,"0.0007 [-0.0014, 0.0028]",sealed raw/main + raw/ablation trial.csv,,False
 f1share_0.15_0.057,-5,sealed raw/main + raw/ablation trial.csv,"ratio of means C-A over E-A; descriptive, no interval",False
 ca_eo_0.15_0.285,"-0.0128 [-0.0177, -0.0079]",sealed raw/main + raw/ablation trial.csv,,False
 f1share_0.15_0.285,31,sealed raw/main + raw/ablation trial.csv,"ratio of means C-A over E-A; descriptive, no interval",True
@@ -57,8 +57,8 @@ solves_OPTIMAL,"22,570",solver_batches_recomputed.csv,,True
 solves_FEASIBLE,186,solver_batches_recomputed.csv,,True
 solves_UNKNOWN,14,solver_batches_recomputed.csv,,True
 solves_INFEASIBLE,0,solver_batches_recomputed.csv,,True
-scal_total,500,solver_batches_recomputed.csv,,True
-scal_opt,459,solver_batches_recomputed.csv,,True
+scal_total,500,solver_batches_recomputed.csv,,False
+scal_opt,459,solver_batches_recomputed.csv,,False
 scal_feas,41,solver_batches_recomputed.csv,,False
 rt_med_deccaf,10.5,solver_batches_recomputed.csv,,True
 rt_p90_deccaf,21.8,solver_batches_recomputed.csv,,True
@@ -81,12 +81,50 @@ unknown_methods,"All, Only Cost",solver_batches_recomputed.csv,,True
 feas_gap_med,0.0039,solver_batches_recomputed.csv,,True
 feas_gap_max,0.565,solver_batches_recomputed.csv,,True
 feas_gap_p90,0.4095,solver_batches_recomputed.csv,,True
-opt_gap_max,0,solver_batches_recomputed.csv,,True
+opt_gap_max,0,solver_batches_recomputed.csv,,False
 cap_any,99.8,derived/capacity_utilisation/capacity_summary_pooled.csv,,True
 cap_util_med,0.82,derived/capacity_utilisation/capacity_summary_pooled.csv,,True
-cap_exp_at,71,derived/capacity_utilisation/capacity_summary_pooled.csv,,True
+cap_exp_at,71,derived/capacity_utilisation/capacity_summary_pooled.csv,,False
 cap_util_reg_min,0.21,derived/capacity_utilisation/capacity_summary_by_regime.csv,,True
 cap_util_reg_max,0.98,derived/capacity_utilisation/capacity_summary_by_regime.csv,,True
-gp_n_sig,5,derived/global_vs_pointwise/paired_summary.csv,,True
-gp_min,-1.174,derived/global_vs_pointwise/paired_summary.csv,,True
-gp_max,-0.004,derived/global_vs_pointwise/paired_summary.csv,,True
+gp_n_sig,5,derived/global_vs_pointwise/paired_summary.csv,,False
+gp_min,-1.174,derived/global_vs_pointwise/paired_summary.csv,,False
+gp_max,-0.004,derived/global_vs_pointwise/paired_summary.csv,,False
+pareto_evals,"9,750","configs/manuscript.yaml (planned grid, not run)",,True
+eo_records,"2,554",derived/eo_fairdefer_source.csv,,True
+eo_strata,12,derived/eo_fairdefer_source.csv,,True
+eo_pear_min,-0.1544,derived/eo_fairdefer_source.csv,,True
+eo_pear_max,0.0908,derived/eo_fairdefer_source.csv,,True
+eo_spear_min,-0.1892,derived/eo_fairdefer_source.csv,,True
+eo_spear_max,0.1774,derived/eo_fairdefer_source.csv,,True
+eo_all_eligible,"10,216",derived/summary.json,,True
+eps05_ea_0.05_0.0114,0.0002,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,False
+eps05_ea_0.05_0.057,-0.0034,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,False
+eps05_ea_0.05_0.285,-0.0097,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,False
+eps05_ea_0.15_0.0114,-0.0045,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,False
+eps05_ea_0.15_0.057,-0.0019,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,False
+eps05_ea_0.15_0.285,-0.0235,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,False
+eps02_lower_n,6,sealed raw/main + raw/ablation trial.csv (+ FairDefer-0.05),,True
+abs_eo_deccaf_min,0.0078,sealed raw/main + raw/ablation trial.csv,,True
+abs_eo_deccaf_max,0.0763,sealed raw/main + raw/ablation trial.csv,,True
+defrate_deccaf_min,22.3,sealed raw/main + raw/ablation trial.csv,,True
+defrate_deccaf_max,94.0,sealed raw/main + raw/ablation trial.csv,,True
+abs_eo_full_min,0.0078,sealed raw/main + raw/ablation trial.csv,,True
+abs_eo_full_max,0.0397,sealed raw/main + raw/ablation trial.csv,,True
+defrate_full_min,22.2,sealed raw/main + raw/ablation trial.csv,,False
+defrate_full_max,94.0,sealed raw/main + raw/ablation trial.csv,,False
+budget_1000,961,f2_redundancy_batches.csv (saved capacities),,True
+budget_pct,96.1,f2_redundancy_batches.csv (saved capacities),,True
+n_experts,25,configs/manuscript.yaml,,False
+n_atlimit,199,solver_batches_recomputed.csv,,True
+pct_atlimit,0.87,solver_batches_recomputed.csv,,True
+scal_50_50_med,300.0,solver_batches_recomputed.csv,,True
+scal_1000_50_med,123.448,solver_batches_recomputed.csv,,True
+scal_50_50_nonopt,25,solver_batches_recomputed.csv,,True
+scal_1000_50_nonopt,0,solver_batches_recomputed.csv,,True
+n_experts_big,50,solver_batches_recomputed.csv,,True
+scal_small_n,50,solver_batches_recomputed.csv,,True
+scal_large_n,1000,solver_batches_recomputed.csv,,True
+scal_cells,20,solver_batches_recomputed.csv,,True
+scal_cells_all_opt,17,solver_batches_recomputed.csv,,True
+e_rt_max,300.1,solver_batches_recomputed.csv,,True

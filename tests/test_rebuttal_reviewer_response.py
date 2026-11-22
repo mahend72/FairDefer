@@ -30,11 +30,29 @@ def test_no_unresolved_placeholders_or_sentinels():
 
 def test_guarded_claims():
     t = (OUT / "reviewer_response_draft.md").read_text()
-    assert "did **not** benchmark mixed-integer" in t
-    assert "an F1+F2 arm was not run" in t
+    assert "We did **not** benchmark MIP solvers" in t
+    assert "The F1+F2 arm was likewise not run" in t
     assert "not an independent" in t or "do not present F1-only as an independent" in t
     for bad in ("independently responsible", "state-of-the-art baseline is", "outperforms MIP", "faster than"):
         assert bad not in t.replace("faster or better than them", "")
+
+
+def test_reviewer_mapping_and_placeholders():
+    t = (OUT / "reviewer_response_draft.md").read_text()
+    assert "W?" not in t
+    for i in range(1, 8):
+        assert f"**W{i} (" in t
+    for r in ("8hAz", "6397", "d4vh", "Ln1K"):
+        assert f"## Reviewer {r}" in t
+    block = t.split("<!-- T2-INTEGRATION-START -->")[1].split("<!-- T2-INTEGRATION-END -->")[0]
+    assert "pending" in block.lower() and "PLACEHOLDER" in t
+    import re
+    stripped = re.sub(r"6397|8hAz|d4vh|Ln1K|T2-[AB]|W[0-9]|`[^`]*`|Terminal 2", "", block)
+    assert not re.findall(r"[0-9]", stripped)          # no bootstrap/calibration numbers yet
+    # open items must stay marked open
+    for key in ("F0-only and F0+F1 have not been run", "No external fairness-aware allocation method has been evaluated",
+                "tighter total budgets were not evaluated and no result is claimed", "Results for tolerances stricter than .02 are not available"):
+        assert key in t
 
 
 def test_classification_four_significant_two_inconclusive():

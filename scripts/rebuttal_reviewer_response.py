@@ -211,6 +211,74 @@ def build_registry(levels, pairs, fv, solver, verdict, tr):
     R.put("gp_n_sig", int(gp.ci_excludes_zero.sum()), "derived/global_vs_pointwise/paired_summary.csv")
     R.put("gp_min", f"{gp.mean_diff.min():.3f}", "derived/global_vs_pointwise/paired_summary.csv")
     R.put("gp_max", f"{gp.mean_diff.max():.3f}", "derived/global_vs_pointwise/paired_summary.csv")
+    # ---- additional registry entries for the corrected reviewer mapping
+    import yaml
+    cfg = yaml.safe_load((ROOT / "configs/manuscript.yaml").read_text())
+    pg = cfg["pareto"]
+    R.put("pareto_evals", f"{(1 + len(pg['deferral']) * len(pg['cost']) * len(pg['concentration'])) * len(cfg['alert_rates']) * len(cfg['lambdas']) * cfg['trials']:,}",
+          "configs/manuscript.yaml (planned grid, not run)")
+    # EO reliability (manuscript section 'Expected EO is not a reliable batch-level predictor')
+    src = pd.read_csv(DERIVED / "eo_fairdefer_source.csv")
+    fd = src[(src.included.astype(str) == "True") & src.method.isin(["FairDefer-0.02", "FairDefer-0.05"])]
+    pear, spear = [], []
+    for _, g in fd.groupby(["method", "alert_rate", "lambda"]):
+        pear.append(stats.pearsonr(g.expected_eo, g.realised_eo).statistic)
+        spear.append(stats.spearmanr(g.expected_eo, g.realised_eo).statistic)
+    R.put("eo_records", f"{len(fd):,}", "derived/eo_fairdefer_source.csv", manuscript_token="2,554")
+    R.put("eo_strata", len(pear), "derived/eo_fairdefer_source.csv")
+    R.put("eo_pear_min", f"{min(pear):.4f}", "derived/eo_fairdefer_source.csv", manuscript_token="-0.1544")
+    R.put("eo_pear_max", f"{max(pear):.4f}", "derived/eo_fairdefer_source.csv", manuscript_token="0.0908")
+    R.put("eo_spear_min", f"{min(spear):.4f}", "derived/eo_fairdefer_source.csv", manuscript_token="-0.1892")
+    R.put("eo_spear_max", f"{max(spear):.4f}", "derived/eo_fairdefer_source.csv", manuscript_token="0.1774")
+    summ = json.loads((DERIVED / "summary.json").read_text())
+    R.put("eo_all_eligible", f"{summ['eo']['all_eligible']:,}", "derived/summary.json", manuscript_token="10,216")
+    # epsilon_EO = .02 vs .05 versus DeCCaF (point estimates per regime)
+    t05 = []
+    for p_ in sorted((SEALED / "raw/main").glob("*_age_balanced_n1000_FairDefer-0.05/trial.csv")):
+        t05.append(pd.read_csv(p_))
+    t05 = pd.concat(t05, ignore_index=True)
+    lower02 = 0
+    for ar, lam in REG:
+        m05 = t05[(t05.alert_rate == ar) & (t05["lambda"] == lam)].set_index("trial").delta_eo
+        a_ = tr[(tr.policy == "A") & (tr.alert_rate == ar) & (tr["lambda"] == lam)].set_index("trial").delta_eo
+        e_ = tr[(tr.policy == "E") & (tr.alert_rate == ar) & (tr["lambda"] == lam)].set_index("trial").delta_eo
+        d05, d02 = (m05 - a_).mean(), (e_ - a_).mean()
+        lower02 += int(d02 < d05)
+        R.put(f"eps05_ea_{ar}_{lam}", f"{d05:.4f}", src_trials + " (+ FairDefer-0.05)")
+    R.put("eps02_lower_n", lower02, src_trials + " (+ FairDefer-0.05)")
+    # absolute levels and deferral rates
+    for k, nm in (("A", "deccaf"), ("E", "full")):
+        lv_eo = levels[(levels.policy == k) & (levels.metric == "delta_eo")]["mean"]
+        R.put(f"abs_eo_{nm}_min", f4(lv_eo.min()), src_trials)
+        R.put(f"abs_eo_{nm}_max", f4(lv_eo.max()), src_trials)
+        dr = tr[(tr.policy == k) & tr.complete.astype(bool)].groupby(["alert_rate", "lambda"]).deferral_rate.mean()
+        R.put(f"defrate_{nm}_min", f"{100 * dr.min():.1f}", src_trials)
+        R.put(f"defrate_{nm}_max", f"{100 * dr.max():.1f}", src_trials)
+    # capacity budget
+    f2b = pd.read_csv(RB / "f2_redundancy_audit/f2_redundancy_batches.csv")
+    full_b = f2b[f2b.n_cases == 1000]
+    assert full_b.sum_capacity.nunique() == 1
+    R.put("budget_1000", int(full_b.sum_capacity.iloc[0]), "f2_redundancy_batches.csv (saved capacities)")
+    R.put("budget_pct", f"{100 * full_b.sum_capacity.iloc[0] / 1000:.1f}", "f2_redundancy_batches.csv (saved capacities)")
+    R.put("n_experts", cfg["experts"], "configs/manuscript.yaml")
+    # time limit and scalability
+    lim = int((s.solver_runtime >= 299).sum())
+    R.put("n_atlimit", lim, "solver_batches_recomputed.csv")
+    R.put("pct_atlimit", f"{100 * lim / len(s):.2f}", "solver_batches_recomputed.csv")
+    sc = s[s.experiment == "scalability"]
+    cell = sc.groupby(["batch_size", "experts"]).solver_runtime.median()
+    R.put("scal_50_50_med", f"{cell[(50, 50)]:.1f}", "solver_batches_recomputed.csv", manuscript_token="300\\,s limit at the median")
+    R.put("scal_1000_50_med", f"{cell[(1000, 50)]:.3f}", "solver_batches_recomputed.csv", manuscript_token="123.448")
+    R.put("scal_50_50_nonopt", int(((sc.batch_size == 50) & (sc.experts == 50) & (sc.solver_status != "OPTIMAL")).sum()), "solver_batches_recomputed.csv")
+    R.put("scal_1000_50_nonopt", int(((sc.batch_size == 1000) & (sc.experts == 50) & (sc.solver_status != "OPTIMAL")).sum()), "solver_batches_recomputed.csv")
+    R.put("n_experts_big", int(sc.experts.max()), "solver_batches_recomputed.csv")
+    R.put("scal_small_n", int(sc.batch_size.min()), "solver_batches_recomputed.csv")
+    R.put("scal_large_n", int(sc.batch_size.max()), "solver_batches_recomputed.csv")
+    assert (sc.experts.max(), sc.batch_size.min(), sc.batch_size.max()) == (50, 50, 1000)
+    R.put("scal_cells", len(cell), "solver_batches_recomputed.csv")
+    R.put("scal_cells_all_opt", int((sc.groupby(["batch_size", "experts"]).solver_status.apply(lambda x: (x == "OPTIMAL").all())).sum()), "solver_batches_recomputed.csv")
+    mx = s[(s.experiment == "main") & (s.method == "FairDefer-0.02")].solver_runtime.max()
+    R.put("e_rt_max", f"{mx:.1f}", "solver_batches_recomputed.csv")
     return R
 
 
@@ -226,7 +294,7 @@ def render(template, R, used):
 
 ALLOWED_CONSTANTS = {"0.7", "0.02", "0.05", "300", "10000", "25", "6", "1", "2", "3", "4", "5", "7", "2026", "2027", "24", "1000", "50",
                      "0", "F0", "F1", "F2", "F3", "C1", "C2", "W1", "W7", "R1", "R2", "R3", "R4", "R5", "R6", "R7", "BAF", "E", "A", "C", "20260924",
-                     "0.0114", "0.057", "0.285", "0.15", "02", "05", "6397", "100", "90", "95", "8"}
+                     "0.0114", "0.057", "0.285", "0.15", "02", "05", "6397", "100", "90", "95", "8", "Ln1K", "d4vh", "8hAz", "T2", "T2-A", "T2-B", "50"}
 
 
 def scan_numbers(rendered):
@@ -307,6 +375,10 @@ def manuscript_checks(levels, pairs, R):
             token = f"{r.mean_diff:.4f}\\ [{r.ci95_lo:.4f},\\ {r.ci95_hi:.4f}]"
             rows.append({"claim": f"E-A {label} diff, ar={ar}, lambda={lam}", "recomputed": token, "in_manuscript": token in text,
                          "n": int(r.n_pairs)})
+    for ar, lam in REG:
+        v = R[f"eps05_ea_{ar}_{lam}"]["text"]
+        rows.append({"claim": f"FairDefer-.05 minus DeCCaF EO mean, ar={ar}, lambda={lam}", "recomputed": v,
+                     "in_manuscript": (v + "\\ [") in text, "n": 25})
     for ar, lam in REG:
         for k, name in (("A", "DeCCaF"), ("E", "FairDefer-.02")):
             r = levels[(levels.alert_rate == ar) & (levels["lambda"] == lam) & (levels.policy == k) & (levels.metric == "cost_per100")].iloc[0]
@@ -395,6 +467,20 @@ def main():
     for k in ("solves_total", "solves_OPTIMAL", "solves_FEASIBLE", "solves_UNKNOWN", "solves_INFEASIBLE", "scal_total", "scal_opt", "scal_feas",
               "n_sig", "n_inc", "f2_batches", "f2_implied", "cap_any", "cap_util_med"):
         V.append(f"- `{k}` = {R[k]['text']}  (source: {R[k]['source']})")
+    # ---- reviewer-mapping structure check
+    draft = clean
+    needed = [f"**W{i} (" for i in range(1, 8)] + [f"## Reviewer {r}" for r in ("8hAz", "6397", "d4vh", "Ln1K")]
+    missing = [n for n in needed if n not in draft]
+    tags = {t: draft.count(f"[{t}") for t in ("DONE-sealed", "DONE-post hoc", "TEXT", "OPEN", "PENDING-T2")}
+    t2 = draft.split("<!-- T2-INTEGRATION-START -->")[1].split("<!-- T2-INTEGRATION-END -->")[0] if "<!-- T2-INTEGRATION-START -->" in draft else None
+    V += ["", "## 6. Reviewer-mapping structure", "",
+          f"- Required headings (W1-W7 of 8hAz; sections for 8hAz, 6397, d4vh, Ln1K) missing: **{missing if missing else 'none'}**.",
+          f"- Remaining `W?` placeholders: **{draft.count('W?')}**.",
+          f"- Status-tag counts: {tags}.",
+          f"- Terminal 2 placeholder block present: **{t2 is not None}**; digits outside reviewer/section ids, W-codes and code spans: "
+          f"**{None if t2 is None else re.findall(r'[0-9]', re.sub(r'6397|8hAz|d4vh|Ln1K|T2-[AB]|W[0-9]|`[^`]*`|Terminal 2', '', t2))}** (must be empty).",
+          "- No external fairness-aware baseline, tighter-capacity run, expert-misspecification run or alternative-solver run is reported; "
+          "the draft marks each as OPEN."]
     (OUT / "evidence_verification.md").write_text("\n".join(V) + "\n")
     json.dump({"scan_problems": problems, "manuscript_missing": mc[~mc.in_manuscript].claim.tolist(),
                "used_keys": sorted(used)}, open(OUT / "verification_summary.json", "w"), indent=1)

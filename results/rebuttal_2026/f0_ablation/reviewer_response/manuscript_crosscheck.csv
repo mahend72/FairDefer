@@ -11,6 +11,12 @@ claim,recomputed,in_manuscript,n
 "E-A deferral diff, ar=0.15, lambda=0.057","-0.0120\ [-0.0178,\ -0.0062]",True,25
 "E-A EO diff, ar=0.15, lambda=0.285","-0.0417\ [-0.0538,\ -0.0296]",True,25
 "E-A deferral diff, ar=0.15, lambda=0.285","-0.0616\ [-0.0824,\ -0.0407]",True,25
+"FairDefer-.05 minus DeCCaF EO mean, ar=0.05, lambda=0.0114",0.0002,True,25
+"FairDefer-.05 minus DeCCaF EO mean, ar=0.05, lambda=0.057",-0.0034,True,25
+"FairDefer-.05 minus DeCCaF EO mean, ar=0.05, lambda=0.285",-0.0097,True,25
+"FairDefer-.05 minus DeCCaF EO mean, ar=0.15, lambda=0.0114",-0.0045,True,25
+"FairDefer-.05 minus DeCCaF EO mean, ar=0.15, lambda=0.057",-0.0019,True,25
+"FairDefer-.05 minus DeCCaF EO mean, ar=0.15, lambda=0.285",-0.0235,True,25
 "DeCCaF cost/100 mean +- CI, ar=0.05, lambda=0.0114",0.9497 \pm 0.0382,True,25
 "FairDefer-.02 cost/100 mean +- CI, ar=0.05, lambda=0.0114",0.9413 \pm 0.0348,True,25
 "DeCCaF cost/100 mean +- CI, ar=0.05, lambda=0.057",2.9414 \pm 0.1234,True,25
@@ -32,3 +38,11 @@ registry:solves_UNKNOWN,14,True,
 registry:scal_total,500,True,
 registry:scal_opt,459,True,
 registry:scal_feas,41,True,
+registry:eo_records,"2,554",True,
+registry:eo_pear_min,-0.1544,True,
+registry:eo_pear_max,0.0908,True,
+registry:eo_spear_min,-0.1892,True,
+registry:eo_spear_max,0.1774,True,
+registry:eo_all_eligible,"10,216",True,
+registry:scal_50_50_med,300.0,True,
+registry:scal_1000_50_med,123.448,True,
