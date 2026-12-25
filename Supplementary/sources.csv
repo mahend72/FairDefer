@@ -1,0 +1,8 @@
+local,source_path
+main.csv,results/baf_corrected/audit/main_stage/processed/trials.csv
+ablation.csv,results/baf_corrected/audit/submission/ablation/trials.csv
+batch.csv,results/baf_corrected/audit/prediction_validation/eo_group_counts_mass.csv
+absolute_fairness_trials.csv,results/rebuttal_2026/eo_bootstrap/absolute_fairness_trials.csv
+conditional_vs_original_bootstrap.csv,results/rebuttal_2026/eo_bootstrap/conditional_bootstrap/conditional_vs_original_bootstrap.csv
+f2_redundancy_groups.csv,results/rebuttal_2026/eo_bootstrap/f2_redundancy_groups.csv
+positive_mass_audit.csv,results/rebuttal_2026/eo_bootstrap/calibration_audit/positive_mass_audit.csv

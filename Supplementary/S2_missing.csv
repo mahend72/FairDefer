@@ -1,0 +1,6 @@
+alert_rate,lambda,trial,seed,method,scenario
+0.05,0.285,1,1525640088,All,t01_ar0.05_l0.285_j25_age_balanced_n1000_All
+0.15,0.285,9,823008364,All,t09_ar0.15_l0.285_j25_age_balanced_n1000_All
+0.05,0.285,10,632214293,All,t10_ar0.05_l0.285_j25_age_balanced_n1000_All
+0.15,0.285,12,1736143022,Only Cost,t12_ar0.15_l0.285_j25_age_balanced_n1000_Only-Cost
+0.05,0.0114,13,1970528507,Only Cost,t13_ar0.05_l0.0114_j25_age_balanced_n1000_Only-Cost
